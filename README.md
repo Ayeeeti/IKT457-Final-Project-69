@@ -10,7 +10,7 @@ Install the project's standard Python dependencies with:
 python -m pip install -r requirements.txt
 ```
 
-The CUDA training script (`vanilla_TM_cuda.py`) uses the
+The CUDA training script (`vanilla_TM.py`) uses the
 `PyHierarchicalTsetlinMachineCUDA` package. Install its dependencies separately
 with:
 
