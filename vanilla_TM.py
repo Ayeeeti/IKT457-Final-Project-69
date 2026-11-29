@@ -7,6 +7,8 @@ from sklearn.metrics import accuracy_score, confusion_matrix, f1_score
 
 import PyHierarchicalTsetlinMachineCUDA.tm as tm
 from PyHierarchicalTsetlinMachineCUDA.tm import MultiClassTsetlinMachine
+from sklearn.metrics import accuracy_score, confusion_matrix, f1_score, roc_auc_score
+
 
 
 def to_dense(x, dtype=np.uint32):
@@ -27,7 +29,7 @@ def main():
     parser = argparse.ArgumentParser(description="Vanilla Tsetlin Machine (hierarchical CUDA library)")
     parser.add_argument("--epochs", type=int, default=50)
     parser.add_argument("--clauses", type=int, default=256, help="Number of clauses per class")
-    parser.add_argument("--threshold", "--T", dest="threshold", type=int, default=128)
+    parser.add_argument("--threshold", "--T", dest="threshold", type=int, default=32)
     parser.add_argument("--s", type=float, default=1.0)
     parser.add_argument("--number-of-state-bits", type=int, default=8)
     parser.add_argument("--seed", type=int, default=42)
@@ -36,8 +38,9 @@ def main():
     parser.add_argument("--constant-update-p", action="store_true")
     parser.add_argument("--and-group-normalization", action="store_true")
     parser.add_argument("--no-clipping", action="store_true")
+    parser.add_argument("--diagnostics", action="store_true", help="Report training F1, validation AUC, and prediction counts each epoch")
     args = parser.parse_args()
-
+ 
     if min(args.epochs, args.clauses, args.threshold) < 1:
         parser.error("Epochs, clauses, and threshold must be positive.")
     if not math.isfinite(args.s) or args.s < 1:
@@ -99,6 +102,23 @@ def main():
         score = f1_score(y_val, val_predictions, average="macro")
         print(f"epoch {epoch}: Validation_macro_f1= {score:.4f}")
 
+        # Diagnostics: report training F1, validation AUC, and prediction counts each epoch
+        if args.diagnostics:
+            train_predictions = model.predict(X_train)
+            train_f1 = f1_score(y_train, train_predictions, average="macro")
+            # The library returns scores with shape (classes, examples).
+            # A larger class-1 minus class-0 score favors a same-category pair.
+            val_scores = np.asarray(model.score(X_val))
+            if val_scores.shape != (2, len(y_val)):
+                raise ValueError("Expected CUDA scores with shape (2, number of validation pairs).")
+            margin = val_scores[1].astype(np.float64) - val_scores[0]
+            val_auc = roc_auc_score(y_val, margin)
+            counts = np.bincount(val_predictions.astype(int), minlength=2)
+            print(
+                f"  train_macro_f1={train_f1:.4f}, validation_roc_auc={val_auc:.4f}, "
+                f"validation_predicted_0={counts[0]}, validation_predicted_1={counts[1]}"
+            )
+
         # Model selection uses validation only. Test predictions are just stored
         # at the best-validation epoch, so no save()/load() is needed.
         if score > best_f1:
@@ -110,8 +130,13 @@ def main():
     print(f"best_validation_macro_f1={best_f1:.4f}")
     print(f"test_accuracy={accuracy_score(y_test, best_test_predictions):.4f}")
     print(f"test_macro_f1={f1_score(y_test, best_test_predictions, average='macro'):.4f}")
+    print(f"test_roc_auc={roc_auc_score(y_test, best_test_predictions):.4f}")
     print(confusion_matrix(y_test, best_test_predictions, labels=[0, 1]))
 
 
 if __name__ == "__main__":
     main()
+
+
+# Run this:
+# & $env:ComSpec /c 'call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\VsDevCmd.bat" -arch=amd64 && "C:\Users\ayebe\AppData\Local\Python\pythoncore-3.14-64\python.exe" vanilla_TM.py'
