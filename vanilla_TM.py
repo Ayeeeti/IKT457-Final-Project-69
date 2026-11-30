@@ -40,13 +40,7 @@ def main():
     parser.add_argument("--no-clipping", action="store_true")
     parser.add_argument("--diagnostics", action="store_true", help="Report training F1, validation AUC, and prediction counts each epoch")
     args = parser.parse_args()
- 
-    if min(args.epochs, args.clauses, args.threshold) < 1:
-        parser.error("Epochs, clauses, and threshold must be positive.")
-    if not math.isfinite(args.s) or args.s < 1:
-        parser.error("s must be finite and at least 1.0.")
-    if not 0 <= args.seed < 2**32 - 1:
-        parser.error("Seed must be between 0 and 4294967294.")
+
 
     from pair_generation import (
         X_train_pairs,
@@ -120,7 +114,7 @@ def main():
             )
 
         # Model selection uses validation only. Test predictions are just stored
-        # at the best-validation epoch, so no save()/load() is needed.
+        # at the best-validation epoch
         if score > best_f1:
             best_f1 = score
             best_epoch = epoch
@@ -139,4 +133,4 @@ if __name__ == "__main__":
 
 
 # Run this:
-# & $env:ComSpec /c 'call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\VsDevCmd.bat" -arch=amd64 && "C:\Users\ayebe\AppData\Local\Python\pythoncore-3.14-64\python.exe" vanilla_TM.py'
+# & $env:ComSpec /c 'call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\VsDevCmd.bat" -arch=amd64 && "C:\Users\ayebe\AppData\Local\Python\pythoncore-3.14-64\python.exe" vanilla_TM.py
