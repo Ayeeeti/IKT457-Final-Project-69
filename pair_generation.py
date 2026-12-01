@@ -30,10 +30,12 @@ vectorizer = CountVectorizer(
 # Load the full training and testing documents
 train_data = fetch_20newsgroups(
     subset="train",
+    remove=("headers", "footers", "quotes"),
 )
 
 test_data = fetch_20newsgroups(
     subset="test",
+    remove=("headers", "footers", "quotes"),
 )
 
 
@@ -350,7 +352,7 @@ Preprocessing:
 - Lowercasing text
 - Removing URLs, punctuation, and extra whitespace
 - Removing non-alphanumeric characters
-- Keeping the original headers, footers, and quoted text
+- Removing headers, footers, and quoted text
 - Converting text into binary features using CountVectorizer
 - Using a 1000-word vocabulary
 - Removing English stop words

@@ -66,6 +66,7 @@ def main():
     )
 
     np.random.seed(args.seed)
+    boost_true_positive_feedback = 1
     model = MultiClassTsetlinMachine(
         args.clauses,
         args.threshold,
@@ -75,7 +76,7 @@ def main():
         and_group_normalization=args.and_group_normalization,
         seed=args.seed,
         number_of_state_bits=args.number_of_state_bits,
-        boost_true_positive_feedback=0,
+        boost_true_positive_feedback=boost_true_positive_feedback,
         no_clipping=args.no_clipping,
         append_negated=args.append_negated,
         hierarchy_structure=hierarchy,
@@ -83,6 +84,7 @@ def main():
     print(
         f"mode=vanilla, s={args.s}, threshold={args.threshold}, seed={args.seed}, "
         f"clauses_per_class={args.clauses}, state_bits={args.number_of_state_bits}, "
+        f"boost_true_positive_feedback={boost_true_positive_feedback}, "
         f"hierarchy={hierarchy}, append_negated={args.append_negated}"
     )
 
