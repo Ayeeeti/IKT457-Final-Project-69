@@ -1,971 +1,7300 @@
 feature,total_inclusions
-shared:subject,175
-shared:lines,169
-shared:organization,95
-shared:sale,39
-different:com,36
-different:writes,36
-shared:windows,33
-shared:god,30
-shared:gun,28
-different:windows,28
-shared:car,27
-shared:dod,27
-shared:clipper,27
-different:god,27
-shared:team,26
-different:nntp,25
-shared:space,24
-different:sale,24
-shared:bike,24
-shared:key,22
-different:rutgers,22
-shared:game,22
-shared:israeli,21
-different:university,21
-shared:encryption,20
-shared:rutgers,20
-shared:graphics,20
-shared:chip,20
-different:hockey,19
-different:space,19
-different:gun,18
-different:article,17
-different:host,17
-shared:government,17
-shared:bible,16
-shared:israel,16
-different:car,16
-different:team,16
-different:israel,16
-different:bike,15
-shared:edu,14
-shared:hockey,14
-different:encryption,14
-different:does,14
-shared:window,14
-shared:christian,14
-shared:christians,14
-shared:cars,13
-shared:keys,13
-different:clipper,13
-shared:clinton,13
-different:dod,13
-shared:guns,12
-shared:drive,12
-shared:season,12
-shared:jesus,12
-different:thanks,12
-shared:games,12
-shared:win,12
-shared:nasa,11
-shared:article,11
-shared:people,11
-shared:play,11
-different:people,11
-shared:apple,10
-shared:mac,10
-shared:price,10
-shared:players,9
-shared:pitt,9
-different:israeli,9
-shared:fact,9
-shared:earth,9
-shared:org,8
-different:edu,8
+NOT shared:game,43
+NOT shared:dod,37
+NOT shared:clipper,33
+NOT shared:team,31
+NOT shared:nhl,31
+NOT shared:bike,31
+different:god,30
+NOT shared:key,29
+shared:windows,27
+NOT shared:jesus,27
+shared:god,27
+NOT shared:christian,26
+shared:sale,26
+NOT shared:athens,26
+NOT shared:games,25
+NOT shared:sale,25
+NOT shared:chip,25
+NOT shared:israeli,25
+NOT shared:return,24
+NOT shared:writer,24
+NOT shared:mit,24
+NOT shared:moon,24
+NOT shared:windows,24
+NOT shared:traffic,23
+NOT shared:nsa,23
+NOT shared:circumstances,23
+NOT shared:christians,23
+NOT shared:jeff,23
+shared:team,23
+NOT shared:proud,23
+NOT shared:situations,23
+NOT shared:keys,23
+NOT shared:helped,22
+NOT shared:friday,22
+NOT shared:exists,22
+NOT shared:francisco,22
+NOT shared:wars,22
+NOT shared:israel,22
+NOT shared:vision,22
+NOT shared:drink,22
+NOT shared:sentence,22
+NOT shared:ass,22
+NOT shared:responsibility,22
+NOT shared:profit,22
+NOT shared:encrypted,22
+NOT shared:christ,22
+NOT shared:brad,22
+NOT shared:algorithms,22
+NOT shared:afraid,22
+NOT shared:listed,22
+NOT shared:account,22
+NOT shared:intended,22
+NOT shared:thoughts,22
+NOT shared:vary,22
+NOT shared:120,21
+shared:gun,21
+shared:dod,21
+NOT different:allan,21
+NOT shared:85,21
+NOT shared:tv,21
+NOT shared:convince,21
+NOT shared:teams,21
+NOT shared:global,21
+NOT shared:eating,21
+NOT shared:facilities,21
+NOT shared:uchicago,21
+NOT shared:foundation,21
+NOT shared:fidonet,21
+NOT shared:constitution,21
+NOT shared:house,21
+NOT shared:hope,21
+NOT shared:hole,21
+NOT shared:copy,21
+NOT shared:84,21
+NOT shared:61,21
+NOT shared:thanx,21
+NOT shared:speeds,21
+NOT shared:names,21
+NOT shared:centris,21
+NOT shared:adam,21
+NOT shared:laboratory,21
+NOT shared:knowing,21
+NOT shared:maintain,21
+NOT shared:accident,21
+NOT shared:price,21
+NOT shared:authority,21
+NOT shared:remember,21
+NOT shared:attacks,21
+NOT shared:reasonably,21
+NOT shared:reach,21
+NOT shared:protected,21
+NOT shared:bikes,21
+NOT shared:rider,21
+NOT shared:duke,21
+NOT shared:rise,21
+shared:space,21
+NOT shared:warning,21
+NOT shared:easier,21
+NOT shared:window,21
+different:sale,21
+NOT shared:weekend,20
+NOT shared:vnet,20
+NOT different:capabilities,20
+NOT different:burns,20
+NOT shared:09,20
+NOT shared:rick,20
+NOT shared:audio,20
+NOT shared:returned,20
+NOT shared:revealed,20
+NOT shared:athos,20
+NOT shared:slower,20
+NOT shared:somewhat,20
+NOT shared:social,20
+NOT shared:society,20
+NOT shared:organizations,20
+NOT shared:brothers,20
+NOT shared:offered,20
+NOT shared:players,20
+NOT shared:break,20
+NOT shared:box,20
+NOT shared:played,20
+NOT shared:bet,20
+NOT shared:modem,20
+NOT shared:night,20
+NOT shared:cars,20
+NOT shared:generate,20
+NOT shared:determined,20
+NOT shared:times,20
+NOT shared:ic,20
+NOT shared:image,20
+NOT shared:defense,20
+NOT shared:encryption,20
+NOT shared:unless,20
+NOT shared:extremely,20
+NOT shared:ensure,20
+NOT shared:denver,20
+NOT shared:foot,20
+NOT shared:forces,20
+NOT shared:heaven,20
+NOT shared:happy,20
+NOT shared:gotten,20
+NOT shared:concept,20
+NOT shared:88,20
+NOT shared:strongly,20
+NOT shared:loaded,20
+NOT shared:lie,20
+NOT shared:comp,20
+NOT shared:coach,20
+NOT shared:stanley,20
+NOT shared:remains,19
+NOT shared:shipping,19
+NOT shared:removed,19
+NOT shared:punishment,19
+NOT shared:na,19
+NOT shared:appears,19
+NOT shared:cd,19
+NOT shared:missing,19
+NOT shared:muslim,19
+NOT shared:card,19
+NOT shared:mellon,19
+NOT shared:produce,19
+NOT shared:projects,19
+NOT shared:busy,19
+NOT shared:bnr,19
+NOT shared:port,19
+NOT shared:bruce,19
+NOT shared:bible,19
+NOT shared:forever,19
+NOT shared:commands,19
+NOT shared:ide,19
+NOT shared:usenet,19
+NOT shared:1987,19
+NOT shared:turning,19
+NOT shared:truth,19
+NOT shared:elements,19
+shared:car,19
+NOT shared:eternal,19
+NOT shared:existing,19
+NOT shared:fri,19
+NOT shared:forget,19
+NOT shared:disease,19
+NOT shared:training,19
+NOT shared:hd,19
+NOT shared:feet,19
+NOT shared:des,19
+NOT shared:fellow,19
+NOT different:pl6,19
+NOT shared:94,19
+NOT shared:special,19
+NOT shared:spot,19
+NOT shared:companies,19
+NOT shared:78,19
+NOT shared:crazy,19
+NOT shared:increased,19
+NOT shared:massive,19
+NOT shared:situation,19
+NOT shared:solar,19
+NOT shared:address,19
+NOT shared:offer,19
+NOT shared:offers,19
+NOT shared:brown,19
+NOT shared:noticed,19
+NOT shared:possibility,19
+NOT shared:sgi,19
+NOT shared:session,19
+NOT shared:sell,19
+NOT shared:rutgers,19
+NOT shared:watching,19
+NOT shared:wings,19
+NOT shared:earlier,19
+NOT shared:backup,19
+NOT shared:attitude,19
+NOT shared:baltimore,19
+NOT shared:west,19
+NOT shared:saying,19
+NOT shared:vs,19
+NOT shared:1993apr6,19
+different:windows,19
+NOT shared:lock,19
+NOT shared:started,19
+NOT shared:hour,19
+NOT shared:57,19
+NOT shared:supposedly,19
+NOT shared:activity,19
+NOT shared:talked,19
+NOT shared:correctly,19
+NOT shared:interested,19
+NOT shared:american,18
+NOT shared:apc,18
+NOT shared:anti,18
+NOT shared:master,18
+NOT shared:math,18
+NOT shared:bug,18
+NOT different:turkish,18
+NOT shared:player,18
+NOT shared:bu,18
+NOT shared:bs,18
+NOT shared:shoot,18
+NOT shared:smaller,18
+NOT shared:charge,18
+NOT shared:son,18
+NOT shared:marc,18
+NOT shared:motor,18
+NOT shared:moved,18
+NOT shared:car,18
+NOT shared:capability,18
+NOT shared:sciences,18
+NOT different:printed,18
+NOT shared:armenians,18
+NOT different:randy,18
+NOT shared:push,18
+NOT shared:quadra,18
+NOT shared:quoted,18
+NOT shared:realize,18
+NOT shared:receive,18
+NOT shared:att,18
+NOT shared:severe,18
+NOT shared:woman,18
+NOT shared:save,18
+NOT shared:sc,18
+NOT different:broke,18
+NOT different:cryptography,18
+NOT shared:dsl,18
+NOT shared:dr,18
+NOT different:destroy,18
+NOT shared:attack,18
+NOT shared:selected,18
+NOT shared:sea,18
+NOT shared:purposes,18
+NOT shared:ones,18
+NOT shared:bay,18
+NOT shared:bbs,18
+NOT shared:proposed,18
+NOT shared:products,18
+NOT shared:perform,18
+NOT shared:owner,18
+NOT shared:scientist,18
+NOT shared:score,18
+NOT shared:compromise,18
+NOT shared:jose,18
+NOT shared:lewis,18
+NOT shared:liberty,18
+NOT shared:copies,18
+NOT shared:active,18
+NOT shared:sw,18
+NOT shared:surface,18
+NOT shared:court,18
+NOT shared:hockey,18
+NOT shared:hot,18
+NOT shared:49,18
+NOT shared:imply,18
+NOT shared:improvement,18
+NOT shared:including,18
+NOT shared:committee,18
+NOT shared:continues,18
+NOT shared:convert,18
+NOT shared:ignorant,18
+NOT shared:conflict,18
+NOT shared:status,18
+NOT shared:lab,18
+NOT shared:koresh,18
+NOT shared:male,18
+NOT shared:longer,18
+NOT shared:main,18
+NOT shared:allan,18
+NOT shared:sport,18
+NOT shared:justify,18
+NOT shared:keyboard,18
+NOT shared:chosen,18
+NOT shared:justified,18
+NOT shared:jew,18
+NOT shared:jobs,18
+NOT shared:forth,18
+NOT shared:freedom,18
+NOT shared:fan,18
+NOT shared:feeling,18
+NOT shared:fly,18
+NOT shared:flame,18
+NOT shared:deep,18
+NOT shared:demon,18
+NOT shared:fonts,18
+NOT shared:handling,18
+NOT shared:guess,18
+NOT shared:gun,18
+NOT shared:guns,18
+NOT shared:functions,18
+NOT shared:dangerous,18
+NOT shared:dec,18
+NOT shared:1993apr17,18
+NOT shared:faith,18
+NOT shared:tony,18
+NOT shared:treatment,18
+NOT shared:universal,18
+NOT shared:turkey,18
+NOT shared:export,18
+NOT shared:facts,18
+NOT shared:exception,18
+NOT shared:discussions,18
+NOT shared:enforcement,18
+NOT shared:evidence,18
+NOT shared:direction,18
+NOT shared:edition,18
+NOT shared:edge,18
+NOT shared:110,18
+NOT different:forth,18
+shared:clipper,18
+NOT shared:06,17
+NOT shared:driver,17
+NOT different:floppy,17
+NOT shared:zip,17
+NOT different:06,17
+NOT different:57,17
+NOT shared:basic,17
+NOT shared:beliefs,17
+NOT shared:bitnet,17
+NOT shared:prove,17
+NOT shared:published,17
+NOT shared:references,17
+NOT shared:fair,17
+NOT shared:faq,17
+NOT shared:escrow,17
+NOT shared:explicitly,17
+NOT different:summer,17
+NOT shared:watched,17
+NOT shared:week,17
+NOT shared:remain,17
+NOT shared:replacement,17
+NOT shared:require,17
+NOT shared:author,17
+NOT shared:boxes,17
+NOT shared:broke,17
+NOT shared:1st,17
+NOT shared:256,17
+NOT shared:300,17
+NOT shared:visit,17
+NOT shared:vms,17
+NOT shared:wanted,17
+NOT shared:wants,17
+NOT shared:document,17
+NOT shared:documentation,17
+NOT shared:external,17
+NOT shared:properly,17
+NOT shared:portable,17
+NOT shared:postings,17
+NOT shared:prime,17
+NOT shared:principles,17
+NOT shared:prior,17
+NOT shared:bodies,17
+NOT shared:away,17
+NOT shared:uga,17
+NOT shared:uk,17
+NOT shared:fear,17
+NOT shared:fell,17
+NOT shared:fighting,17
+NOT shared:figures,17
+NOT shared:restrictions,17
+NOT shared:rock,17
+NOT shared:philosophy,17
+NOT shared:playoffs,17
+NOT shared:plays,17
+NOT shared:running,17
+NOT shared:64,17
+NOT shared:77,17
+NOT shared:87,17
+NOT shared:trial,17
+NOT shared:trust,17
+NOT shared:tue,17
+NOT shared:turns,17
+NOT shared:desktop,17
+NOT shared:develop,17
+NOT shared:cross,17
+NOT shared:ought,17
+NOT different:remaining,17
+NOT shared:page,17
+NOT shared:percentage,17
+NOT shared:period,17
+NOT shared:personally,17
+NOT shared:budget,17
+NOT shared:button,17
+NOT shared:thomas,17
+NOT shared:tm,17
+NOT shared:415,17
+NOT shared:current,17
+NOT shared:dale,17
+NOT shared:dave,17
+NOT shared:gas,17
+NOT shared:generally,17
+NOT shared:ca,17
+NOT shared:okay,17
+NOT shared:operations,17
+NOT shared:opposed,17
+NOT shared:orbit,17
+NOT shared:organized,17
+NOT shared:assault,17
+NOT shared:assumption,17
+NOT shared:atheist,17
+NOT shared:atheists,17
+NOT shared:glad,17
+NOT shared:gordon,17
+NOT shared:graham,17
+NOT shared:terrorism,17
+NOT shared:thing,17
+NOT shared:search,17
+NOT shared:season,17
+NOT shared:norman,17
+NOT shared:official,17
+NOT shared:officials,17
+NOT shared:canada,17
+NOT shared:carleton,17
+NOT shared:suspect,17
+NOT shared:tank,17
+NOT shared:head,17
+NOT shared:henry,17
+NOT shared:hi,17
+NOT shared:cornell,17
+NOT shared:geneva,17
+NOT shared:allowed,17
+NOT shared:allowing,17
+NOT shared:alt,17
+NOT shared:minimum,17
+NOT shared:morality,17
+NOT shared:motorcycle,17
+NOT shared:cable,17
+NOT shared:answered,17
+NOT shared:ap,17
+NOT shared:shot,17
+NOT shared:shows,17
+NOT shared:sick,17
+NOT shared:signs,17
+NOT shared:charles,17
+NOT shared:material,17
+NOT shared:matthew,17
+NOT shared:cpr,17
+NOT shared:hoping,17
+NOT shared:condition,17
+NOT shared:9760,17
+NOT shared:academic,17
+NOT shared:acceptable,17
+NOT shared:activities,17
+NOT different:ph,17
+NOT shared:meg,17
+NOT shared:love,17
+NOT shared:lower,17
+NOT shared:manual,17
+NOT shared:catch,17
+NOT shared:catholic,17
+NOT shared:caused,17
+NOT shared:chances,17
+NOT shared:size,17
+NOT shared:considering,17
+NOT shared:important,17
+NOT shared:inch,17
+NOT shared:incorrect,17
+NOT shared:correct,17
+NOT shared:course,17
+NOT shared:acts,17
+NOT shared:lay,17
+NOT shared:led,17
+NOT shared:letting,17
+NOT shared:listening,17
+NOT shared:little,17
+NOT different:pl9,17
+NOT shared:suitable,17
+NOT shared:sun,17
+NOT shared:90,17
+NOT shared:closer,17
+NOT shared:compuserve,17
+NOT shared:islam,17
+NOT shared:location,17
+NOT shared:civilians,17
+NOT shared:class,17
+NOT shared:larry,17
+NOT shared:adobe,17
+NOT shared:advice,17
+NOT shared:al,17
+NOT shared:alive,17
+NOT shared:speech,17
+NOT shared:spencer,17
+NOT shared:japanese,17
+NOT shared:jet,17
+NOT shared:kent,17
+NOT shared:kevin,17
+NOT shared:chemistry,17
+NOT shared:statements,17
+different:car,17
+NOT different:800,17
+NOT shared:quotes,17
+NOT shared:race,17
+NOT shared:range,17
+NOT shared:reason,17
+NOT shared:reasons,17
+NOT shared:recognized,17
+NOT shared:wins,17
+NOT shared:early,17
+NOT shared:efforts,17
+NOT shared:electric,17
+NOT shared:electronic,17
+NOT shared:ended,17
+NOT different:gold,16
+NOT different:wright,16
+NOT shared:05,16
+different:rutgers,16
+NOT shared:effect,16
+NOT shared:east,16
+NOT shared:driving,16
+different:encryption,16
+NOT shared:works,16
+NOT shared:witness,16
+NOT shared:recommend,16
+NOT shared:rangers,16
+NOT different:armenia,16
+NOT different:argic,16
+NOT different:ancient,16
+NOT different:amounts,16
+NOT different:officials,16
+shared:government,16
+NOT shared:star,16
+NOT shared:justice,16
+NOT shared:journal,16
+NOT shared:jews,16
+NOT shared:island,16
+NOT shared:spacecraft,16
+NOT shared:algorithm,16
+NOT shared:age,16
+NOT shared:laboratories,16
+NOT shared:la,16
+NOT shared:known,16
+NOT shared:client,16
+NOT shared:circuit,16
+NOT shared:chuck,16
+NOT shared:choose,16
+NOT shared:looked,16
+NOT shared:isc,16
+NOT shared:interesting,16
+NOT shared:compared,16
+NOT shared:company,16
+NOT shared:stupid,16
+NOT shared:strong,16
+NOT shared:strange,16
+NOT shared:stories,16
+NOT shared:store,16
+NOT shared:lives,16
+NOT shared:license,16
+NOT shared:legal,16
+NOT shared:added,16
+NOT shared:southern,16
+NOT shared:sound,16
+NOT shared:solid,16
+NOT shared:software,16
+NOT different:portal,16
+NOT shared:slot,16
+NOT shared:cover,16
+NOT shared:couple,16
+NOT shared:indicate,16
+NOT shared:increase,16
+NOT shared:implemented,16
+NOT shared:controlled,16
+NOT shared:contrary,16
+NOT shared:contained,16
+NOT shared:conference,16
+NOT shared:conditions,16
+NOT shared:sitting,16
+NOT shared:site,16
+NOT shared:cat,16
+NOT shared:manuals,16
+NOT shared:lucky,16
+NOT shared:mi,16
+NOT shared:media,16
+NOT different:phones,16
+NOT shared:accepted,16
+NOT shared:absolutely,16
+NOT shared:96,16
+NOT shared:92,16
+NOT shared:hundreds,16
+NOT shared:huge,16
+NOT shared:honda,16
+NOT shared:mb,16
+NOT shared:mark,16
+NOT shared:checking,16
+NOT shared:sin,16
+NOT shared:significantly,16
+NOT shared:applies,16
+NOT shared:apple,16
+NOT shared:calgary,16
+NOT shared:cadre,16
+NOT shared:mount,16
+NOT shared:months,16
+NOT shared:mo,16
+NOT shared:mistake,16
+NOT shared:ancient,16
+NOT shared:settings,16
+NOT shared:serve,16
+NOT shared:genocide,16
+NOT shared:genesis,16
+NOT shared:highly,16
+NOT shared:heat,16
+NOT shared:hearing,16
+NOT shared:health,16
+NOT shared:happened,16
+NOT shared:takes,16
+NOT shared:switch,16
+NOT shared:seriously,16
+NOT shared:serial,16
+NOT shared:sera,16
+NOT shared:negative,16
+NOT shared:nazi,16
+NOT shared:natural,16
+NOT shared:nasa,16
+NOT shared:muslims,16
+NOT shared:music,16
+NOT shared:ms,16
+NOT shared:carrying,16
+NOT shared:carried,16
+NOT shared:canadian,16
+NOT different:typically,16
+NOT different:turkey,16
+NOT shared:obvious,16
+NOT shared:objects,16
+NOT shared:notion,16
+NOT shared:note,16
+NOT shared:north,16
+NOT shared:normal,16
+NOT shared:newsreader,16
+NOT shared:select,16
+NOT shared:seek,16
+NOT shared:seattle,16
+NOT shared:terms,16
+NOT shared:technology,16
+NOT shared:technologies,16
+NOT shared:tapped,16
+NOT shared:hall,16
+NOT shared:greg,16
+NOT shared:graphics,16
+NOT shared:goes,16
+NOT shared:gods,16
+NOT shared:god,16
+NOT shared:goals,16
+NOT shared:schools,16
+NOT shared:athena,16
+NOT shared:originally,16
+NOT shared:option,16
+NOT shared:operating,16
+NOT shared:oil,16
+NOT shared:42,16
+NOT shared:function,16
+NOT shared:dean,16
+NOT shared:dealing,16
+NOT shared:danger,16
+NOT shared:curious,16
+NOT shared:cup,16
+NOT shared:told,16
+NOT shared:personal,16
+NOT shared:path,16
+NOT shared:past,16
+NOT shared:owned,16
+NOT shared:asked,16
+NOT shared:articles,16
+NOT shared:art,16
+NOT shared:argic,16
+NOT shared:ftp,16
+NOT shared:format,16
+NOT shared:fool,16
+NOT shared:developing,16
+NOT shared:detroit,16
+NOT shared:types,16
+NOT shared:school,16
+NOT shared:said,16
+NOT shared:safety,16
+NOT shared:pm,16
+NOT shared:pictures,16
+NOT shared:persons,16
+NOT shared:rocket,16
+NOT shared:rid,16
+NOT shared:respond,16
+NOT shared:respect,16
+NOT shared:1993apr15,16
+NOT shared:decided,16
+NOT shared:flat,16
+NOT shared:fixed,16
+NOT shared:finished,16
+NOT shared:1982,16
+NOT shared:130,16
+NOT shared:views,16
+NOT shared:uxa,16
+NOT shared:utoronto,16
+NOT shared:resources,16
+NOT shared:research,16
+NOT shared:baseball,16
+NOT shared:ball,16
+NOT different:udel,16
+NOT shared:primarily,16
+NOT shared:popular,16
+NOT shared:proper,16
+NOT shared:fact,16
+NOT shared:eyes,16
+NOT shared:div,16
+NOT shared:distributed,16
+NOT shared:41,16
+NOT shared:3d,16
+NOT shared:programs,16
+NOT shared:program,16
+NOT shared:processor,16
+NOT shared:brain,16
+NOT shared:bound,16
+NOT shared:boot,16
+NOT shared:attached,16
+NOT shared:requirements,16
+NOT shared:repeat,16
+NOT shared:relative,16
+NOT shared:willing,16
+NOT shared:wear,16
+NOT shared:ways,16
+NOT shared:differences,16
+NOT shared:experienced,16
+NOT shared:exactly,16
+NOT shared:er,16
+NOT shared:eng,16
+NOT shared:fault,16
+NOT shared:registration,16
+NOT shared:referred,16
+NOT shared:record,16
+NOT shared:purchase,16
+NOT shared:providing,16
+NOT shared:proven,16
+NOT shared:billion,16
+NOT shared:berkeley,16
+NOT shared:bell,16
+NOT shared:proposal,16
+shared:chip,16
+NOT different:neighbor,16
+NOT different:ic,16
+NOT different:increased,16
+NOT different:iowa,16
+NOT shared:yeah,16
+NOT shared:xpert,16
+NOT different:learning,16
+NOT different:yale,16
+NOT different:academic,15
+shared:encryption,15
+NOT shared:08,15
+NOT shared:10,15
+NOT shared:125,15
+NOT different:x11,15
+NOT different:69,15
+different:hockey,15
+different:gun,15
+NOT shared:worry,15
+NOT shared:worried,15
+NOT shared:wire,15
+NOT shared:wide,15
+NOT shared:waste,15
+NOT shared:diamond,15
+NOT shared:expo,15
+NOT shared:experts,15
+NOT shared:experiment,15
+NOT shared:europe,15
+NOT shared:entry,15
+NOT shared:english,15
+NOT shared:property,15
+NOT shared:progress,15
+NOT shared:problems,15
+NOT shared:brings,15
+NOT shared:book,15
+NOT shared:body,15
+NOT shared:relevant,15
+NOT shared:relatively,15
+NOT shared:regards,15
+NOT different:purdue,15
+NOT shared:biblical,15
+NOT shared:begin,15
+NOT different:universal,15
+NOT shared:battle,15
+NOT shared:real,15
+NOT shared:reader,15
+NOT shared:picked,15
+NOT shared:physical,15
+NOT shared:phil,15
+NOT shared:perspective,15
+NOT shared:roman,15
+NOT shared:ring,15
+NOT shared:band,15
+NOT shared:ban,15
+NOT shared:aware,15
+NOT shared:boards,15
+NOT shared:blow,15
+NOT shared:private,15
+NOT shared:printing,15
+NOT shared:predictions,15
+NOT shared:prb,15
+NOT shared:posted,15
+NOT shared:pa,15
+NOT shared:owners,15
+NOT shared:artificial,15
+NOT shared:argue,15
+NOT shared:san,15
+NOT shared:ryan,15
+NOT shared:runs,15
+NOT shared:rule,15
+NOT shared:rpi,15
+NOT shared:room,15
+NOT shared:policies,15
+NOT shared:playing,15
+NOT shared:planned,15
+NOT shared:planet,15
+NOT shared:plain,15
+NOT shared:piece,15
+NOT shared:offense,15
+NOT shared:normally,15
+NOT shared:neighbor,15
+NOT shared:screen,15
+NOT shared:scott,15
+NOT shared:scientists,15
+NOT shared:scientific,15
+NOT shared:assume,15
+NOT shared:oregon,15
+NOT shared:bytes,15
+NOT shared:bureau,15
+NOT shared:buffalo,15
+NOT shared:paul,15
+NOT shared:patrick,15
+NOT shared:pasadena,15
+NOT shared:parties,15
+NOT shared:mountain,15
+NOT shared:motion,15
+NOT shared:motif,15
+NOT shared:minute,15
+NOT shared:announcement,15
+NOT shared:alternative,15
+NOT shared:sexual,15
+NOT shared:seven,15
+NOT shared:setup,15
+NOT shared:services,15
+NOT shared:sending,15
+NOT shared:nearly,15
+NOT shared:cards,15
+NOT different:truck,15
+NOT shared:called,15
+NOT shared:offensive,15
+NOT shared:lot,15
+NOT shared:meet,15
+NOT shared:maximum,15
+NOT shared:cheers,15
+NOT shared:checked,15
+NOT shared:characters,15
+NOT shared:character,15
+NOT shared:chapter,15
+NOT shared:simply,15
+NOT shared:sig,15
+NOT shared:short,15
+NOT shared:shooting,15
+NOT shared:area,15
+NOT shared:apparently,15
+NOT shared:california,15
+NOT shared:moving,15
+NOT shared:los,15
+NOT shared:logical,15
+NOT shared:limits,15
+NOT shared:life,15
+NOT shared:laws,15
+NOT shared:launch,15
+NOT shared:admit,15
+NOT shared:adams,15
+NOT shared:sorts,15
+NOT shared:sorry,15
+NOT shared:soldiers,15
+NOT shared:causes,15
+NOT shared:manufacturer,15
+NOT shared:manager,15
+NOT shared:making,15
+NOT shared:magic,15
+NOT different:serdar,15
+NOT shared:joe,15
+NOT shared:issues,15
+NOT shared:standing,15
+NOT shared:standards,15
+NOT shared:st,15
+NOT shared:speaker,15
+NOT shared:space,15
+NOT shared:soviet,15
+NOT shared:ago,15
+NOT shared:language,15
+NOT shared:knowledge,15
+NOT shared:kings,15
+NOT shared:kinds,15
+NOT shared:civilian,15
+NOT shared:city,15
+NOT shared:comments,15
+NOT shared:comment,15
+NOT different:thrown,15
+NOT shared:instruments,15
+NOT shared:instance,15
+NOT shared:inet,15
+NOT shared:indicates,15
+NOT shared:91,15
+NOT shared:suddenly,15
+NOT shared:straight,15
+NOT shared:states,15
+NOT shared:start,15
+NOT shared:child,15
+NOT shared:kid,15
+NOT shared:keeps,15
+NOT shared:jpl,15
+NOT shared:harm,15
+NOT shared:hardly,15
+NOT shared:systems,15
+NOT shared:sunday,15
+NOT shared:concern,15
+NOT shared:ice,15
+NOT shared:iastate,15
+NOT shared:huh,15
+NOT shared:hook,15
+NOT shared:covered,15
+NOT shared:controller,15
+NOT shared:contains,15
+NOT shared:contain,15
+NOT shared:connect,15
+NOT shared:internal,15
+NOT shared:comparison,15
+NOT shared:dear,15
+NOT shared:daily,15
+NOT shared:tomorrow,15
+NOT shared:tired,15
+NOT shared:tin,15
+NOT shared:tells,15
+NOT shared:tell,15
+NOT shared:target,15
+NOT shared:happen,15
+NOT shared:handle,15
+NOT shared:goal,15
+NOT shared:corporation,15
+NOT different:tek,15
+NOT different:tech,15
+NOT shared:hell,15
+NOT different:simms,15
+NOT shared:created,15
+NOT shared:frame,15
+NOT shared:ford,15
+NOT shared:device,15
+NOT shared:depends,15
+NOT shared:defined,15
+NOT shared:transmission,15
+NOT shared:town,15
+NOT shared:713,15
+NOT shared:69,15
+NOT shared:63,15
+NOT shared:51,15
+NOT shared:48,15
+NOT shared:furthermore,15
+NOT shared:funny,15
+NOT shared:fuel,15
+NOT shared:fix,15
+NOT shared:file,15
+NOT shared:fields,15
+NOT shared:feel,15
+NOT shared:feed,15
+NOT shared:1991,15
+NOT shared:1919,15
+NOT shared:virginia,15
+NOT shared:uwaterloo,15
+NOT shared:uunet,15
+NOT shared:usc,15
+NOT different:parents,15
+NOT shared:unable,15
+NOT shared:uiuc,15
+NOT shared:cso,15
+NOT shared:criminals,15
+NOT shared:england,15
+NOT shared:false,15
+NOT shared:dozen,15
+NOT shared:dog,15
+NOT shared:distance,15
+NOT shared:discussion,15
+NOT shared:director,15
+NOT shared:war,15
+NOT shared:waco,15
+NOT shared:vote,15
+NOT shared:408,15
+NOT shared:40,15
+NOT shared:36,15
+NOT shared:defend,15
+NOT shared:decent,15
+NOT shared:flames,15
+NOT shared:13,15
+NOT shared:driven,15
+NOT different:mouse,15
+NOT different:match,15
+NOT different:georgia,15
+NOT different:gateway,15
+shared:bike,15
+NOT different:nz,15
+NOT different:agreement,15
+NOT different:agencies,15
+NOT shared:energy,15
+NOT shared:eh,15
+NOT shared:economy,15
+NOT shared:ecn,15
+NOT shared:easily,15
+NOT shared:du,15
+NOT shared:reaction,15
+NOT shared:reached,15
+NOT shared:raise,15
+NOT shared:questions,15
+NOT shared:putting,15
+NOT shared:purdue,15
+NOT different:combined,15
+NOT different:blow,15
+NOT different:atf,15
+NOT different:assault,15
+NOT different:appeared,15
+shared:christian,15
+NOT different:1919,15
+NOT shared:xlib,15
+NOT shared:wrote,15
+NOT shared:wright,15
+NOT shared:zoo,14
+NOT different:wind,14
+NOT different:widely,14
+different:bike,14
+shared:key,14
+shared:israeli,14
+shared:game,14
+NOT shared:recent,14
+NOT different:cpr,14
+NOT shared:1993apr21,14
+NOT shared:1993apr19,14
+NOT shared:1993apr13,14
+NOT shared:486,14
+NOT shared:46,14
+NOT shared:report,14
+NOT shared:results,14
+NOT shared:reports,14
+NOT shared:reported,14
+NOT shared:random,14
+NOT shared:ran,14
+NOT shared:years,14
+NOT shared:year,14
+NOT different:orders,14
+NOT different:assembly,14
+NOT shared:wrong,14
+NOT shared:25,14
+NOT shared:23,14
+NOT shared:22,14
+NOT shared:raised,14
+NOT shared:ra,14
+NOT shared:quickly,14
+NOT shared:ride,14
+NOT shared:rich,14
+NOT shared:pure,14
+NOT shared:pull,14
+NOT shared:publicly,14
+NOT shared:provides,14
+NOT shared:proof,14
+NOT shared:product,14
+NOT shared:print,14
+NOT shared:princeton,14
+NOT shared:512,14
+NOT shared:absolute,14
+NOT different:motorcycle,14
+NOT different:nearly,14
+NOT shared:31,14
+NOT shared:28,14
+NOT shared:road,14
+NOT shared:pray,14
+NOT shared:practical,14
+NOT shared:powerful,14
+NOT shared:position,14
+NOT different:defensive,14
+NOT shared:processing,14
+NOT shared:po,14
+NOT shared:plug,14
+NOT shared:wondering,14
+NOT shared:plan,14
+NOT different:conference,14
+NOT shared:pl9,14
+NOT shared:pin,14
+NOT shared:physics,14
+NOT different:relative,14
+NOT different:reject,14
+NOT shared:pointed,14
+NOT shared:says,14
+NOT shared:say,14
+NOT different:detroit,14
+NOT shared:perry,14
+NOT shared:acns,14
+NOT shared:accounts,14
+NOT shared:air,14
+NOT shared:86,14
+NOT shared:81,14
+NOT shared:80,14
+NOT shared:perfect,14
+NOT shared:percent,14
+NOT shared:pay,14
+NOT shared:pat,14
+NOT shared:parallel,14
+NOT shared:output,14
+NOT shared:scsi,14
+NOT shared:scripture,14
+NOT different:compression,14
+NOT shared:scheme,14
+NOT shared:schedule,14
+NOT different:prices,14
+NOT shared:afford,14
+NOT shared:amp,14
+NOT shared:americans,14
+NOT shared:addresses,14
+NOT shared:security,14
+NOT shared:seat,14
+NOT shared:occurs,14
+NOT shared:obtain,14
+NOT shared:object,14
+NOT shared:nuclear,14
+NOT shared:northern,14
+NOT shared:newton,14
+NOT shared:netters,14
+NOT shared:netcom,14
+NOT shared:nec,14
+NOT shared:ncr,14
+NOT shared:service,14
+NOT shared:wind,14
+NOT shared:widget,14
+NOT shared:western,14
+NOT shared:weeks,14
+NOT shared:ain,14
+NOT different:rider,14
+NOT shared:mon,14
+NOT shared:modified,14
+NOT shared:model,14
+NOT different:room,14
+NOT shared:misc,14
+NOT shared:showed,14
+NOT shared:shop,14
+NOT shared:shift,14
+NOT shared:shameful,14
+NOT shared:minds,14
+NOT shared:million,14
+NOT shared:applications,14
+NOT shared:apollo,14
+NOT shared:apart,14
+NOT shared:anybody,14
+NOT shared:asking,14
+NOT shared:army,14
+NOT shared:amendment,14
+NOT shared:metal,14
+NOT shared:morning,14
+NOT shared:monitor,14
+NOT shared:money,14
+NOT shared:water,14
+NOT shared:wa,14
+NOT shared:arab,14
+NOT shared:appropriate,14
+NOT shared:similar,14
+NOT shared:silly,14
+NOT shared:shut,14
+NOT shared:max,14
+NOT shared:materials,14
+NOT shared:massachusetts,14
+NOT shared:merely,14
+NOT shared:members,14
+NOT shared:lying,14
+NOT shared:luck,14
+NOT shared:solve,14
+NOT shared:solutions,14
+NOT shared:smith,14
+NOT different:positions,14
+NOT shared:slightly,14
+NOT shared:austin,14
+NOT shared:atlanta,14
+NOT shared:atf,14
+NOT shared:assumed,14
+NOT shared:armenian,14
+NOT shared:arm,14
+NOT shared:archive,14
+NOT different:factors,14
+NOT shared:link,14
+NOT shared:limit,14
+NOT shared:leland,14
+NOT shared:leaving,14
+NOT shared:lots,14
+NOT shared:loss,14
+NOT different:famous,14
+NOT different:manuals,14
+NOT shared:available,14
+NOT shared:bios,14
+NOT shared:automatically,14
+NOT shared:learned,14
+NOT shared:land,14
+NOT shared:lake,14
+NOT shared:soul,14
+NOT shared:lady,14
+NOT shared:lack,14
+NOT shared:killing,14
+NOT shared:keith,14
+NOT shared:jones,14
+NOT shared:jonathan,14
+NOT shared:johnson,14
+NOT shared:jim,14
+NOT shared:van,14
+NOT shared:value,14
+NOT shared:assembly,14
+NOT shared:base,14
+NOT shared:jason,14
+NOT shared:james,14
+NOT shared:spring,14
+NOT shared:sports,14
+NOT shared:speed,14
+NOT shared:specific,14
+NOT shared:speaking,14
+NOT shared:staff,14
+NOT shared:jack,14
+NOT shared:international,14
+NOT shared:input,14
+NOT shared:industrial,14
+NOT shared:brian,14
+NOT shared:best,14
+NOT shared:belief,14
+NOT shared:statistics,14
+NOT shared:station,14
+NOT shared:impact,14
+NOT shared:imagine,14
+NOT shared:images,14
+NOT shared:illinois,14
+NOT shared:il,14
+NOT shared:intellect,14
+NOT shared:ignorance,14
+NOT shared:igc,14
+NOT shared:human,14
+NOT shared:buy,14
+NOT shared:burn,14
+NOT shared:btw,14
+NOT shared:valid,14
+NOT different:bay,14
+NOT different:bases,14
+NOT shared:hospital,14
+NOT shared:home,14
+NOT shared:independent,14
+NOT shared:hey,14
+NOT shared:hewlett,14
+NOT shared:heard,14
+NOT shared:stopped,14
+NOT shared:stock,14
+NOT shared:happens,14
+NOT different:gerald,14
+NOT shared:guys,14
+NOT shared:guide,14
+NOT shared:hit,14
+NOT shared:grounds,14
+NOT different:tuesday,14
+NOT shared:board,14
+NOT shared:cache,14
+NOT shared:green,14
+NOT shared:granted,14
+NOT shared:government,14
+NOT shared:gospel,14
+NOT shared:gold,14
+NOT shared:gmt,14
+NOT shared:suggest,14
+NOT shared:gerald,14
+NOT shared:georgia,14
+NOT shared:fundamental,14
+NOT shared:fund,14
+NOT shared:brother,14
+NOT different:letting,14
+NOT shared:cases,14
+NOT different:grounds,14
+NOT different:phil,14
+NOT shared:supports,14
+NOT shared:fourth,14
+NOT shared:forms,14
+NOT shared:foreign,14
+NOT shared:force,14
+NOT shared:font,14
+NOT shared:flow,14
+NOT shared:gap,14
+NOT different:solutions,14
+NOT shared:felt,14
+NOT different:spending,14
+NOT shared:techniques,14
+NOT shared:change,14
+NOT shared:classified,14
+NOT shared:claims,14
+NOT shared:center,14
+NOT shared:cco,14
+NOT shared:cc,14
+NOT shared:tech,14
+NOT shared:taking,14
+NOT different:capability,14
+NOT different:campus,14
+NOT shared:faster,14
+NOT shared:finish,14
+NOT shared:filled,14
+NOT shared:failure,14
+NOT shared:utexas,14
+NOT shared:usually,14
+NOT shared:unlike,14
+NOT shared:chief,14
+NOT shared:check,14
+NOT shared:cheap,14
+NOT shared:eye,14
+NOT shared:explain,14
+NOT shared:exist,14
+NOT shared:examples,14
+NOT shared:established,14
+NOT shared:testament,14
+NOT shared:terrible,14
+NOT shared:errors,14
+NOT shared:error,14
+NOT shared:color,14
+NOT different:thoughts,14
+NOT shared:chris,14
+NOT shared:equipment,14
+NOT shared:enter,14
+NOT shared:engineering,14
+NOT different:hmmm,14
+NOT shared:dropped,14
+NOT shared:tim,14
+NOT shared:thu,14
+NOT shared:throw,14
+NOT different:brothers,14
+NOT shared:title,14
+NOT shared:drawing,14
+NOT different:inch,14
+NOT shared:doing,14
+NOT shared:effectively,14
+NOT shared:discovered,14
+NOT shared:directory,14
+NOT shared:digital,14
+NOT shared:total,14
+NOT shared:committed,14
+NOT shared:command,14
+NOT shared:coming,14
+NOT shared:come,14
+NOT shared:control,14
+NOT shared:united,14
+NOT shared:toronto,14
+NOT different:percent,14
+NOT different:brings,14
+NOT different:branch,14
+NOT shared:tom,14
+NOT shared:touch,14
+NOT shared:configuration,14
+NOT shared:type,14
+NOT shared:turkish,14
+NOT different:justification,14
+NOT shared:components,14
+NOT shared:despite,14
+NOT shared:doctor,14
+NOT shared:default,14
+NOT shared:death,14
+NOT shared:dealer,14
+NOT shared:trick,14
+NOT shared:transfer,14
+NOT shared:day,14
+NOT shared:davis,14
+NOT shared:depth,14
+NOT shared:deleted,14
+NOT shared:couldn,14
+NOT shared:costs,14
+NOT different:jones,14
+NOT shared:convinced,14
+NOT shared:dead,14
+NOT shared:days,14
+NOT shared:contents,14
+NOT shared:connected,14
+NOT shared:12,14
+NOT shared:100,14
+NOT shared:01,14
+NOT shared:27,14
+NOT different:older,14
+NOT shared:regular,14
+NOT shared:regarding,14
+NOT different:amateur,14
+NOT different:1993apr21,14
+NOT different:covered,13
+NOT shared:religion,13
+NOT shared:rely,13
+NOT shared:removing,13
+NOT shared:replaced,13
+NOT shared:3rd,13
+NOT shared:radar,13
+NOT shared:rain,13
+NOT different:xpert,13
+NOT shared:connection,13
+NOT shared:consider,13
+NOT different:journal,13
+NOT shared:counter,13
+NOT shared:creation,13
+NOT different:quadra,13
+NOT shared:200,13
+NOT shared:wpd,13
+NOT different:assumption,13
+NOT shared:xt,13
+NOT shared:ready,13
+NOT shared:represent,13
+NOT shared:presented,13
+NOT shared:deserve,13
+NOT shared:critical,13
+NOT shared:crypto,13
+NOT shared:cryptography,13
+NOT shared:culture,13
+NOT shared:daniel,13
+NOT shared:dark,13
+NOT shared:traditional,13
+NOT shared:15,13
+NOT shared:pub,13
+NOT different:reached,13
+NOT shared:public,13
+NOT shared:pulled,13
+NOT shared:reverse,13
+NOT shared:review,13
+NOT different:purchased,13
+NOT shared:referring,13
+NOT shared:quite,13
+NOT shared:robert,13
+NOT shared:trouble,13
+NOT shared:define,13
+NOT shared:displays,13
+NOT shared:details,13
+NOT shared:developed,13
+NOT shared:credit,13
+NOT shared:truly,13
+NOT shared:rom,13
+NOT different:debate,13
+NOT shared:29,13
+NOT shared:35,13
+NOT shared:95,13
+NOT shared:500,13
+NOT shared:plus,13
+NOT shared:compression,13
+NOT shared:uci,13
+NOT shared:devils,13
+NOT shared:treated,13
+NOT shared:tried,13
+NOT different:desktop,13
+NOT shared:problem,13
+NOT different:demon,13
+NOT shared:potential,13
+NOT shared:power,13
+NOT shared:rob,13
+NOT shared:60,13
+NOT shared:took,13
+NOT shared:union,13
+NOT shared:unit,13
+NOT shared:units,13
+NOT shared:commercial,13
+NOT shared:communications,13
+NOT shared:complete,13
+NOT shared:development,13
+NOT shared:complex,13
+NOT shared:67,13
+NOT shared:68,13
+NOT shared:wise,13
+NOT shared:witnesses,13
+NOT shared:wonder,13
+NOT shared:word,13
+NOT shared:working,13
+NOT shared:worst,13
+NOT shared:play,13
+NOT shared:pgp,13
+NOT shared:effective,13
+NOT shared:door,13
+NOT shared:thank,13
+NOT shared:thinks,13
+NOT shared:phone,13
+NOT shared:phones,13
+NOT shared:pl8,13
+NOT shared:sales,13
+NOT shared:saturn,13
+NOT shared:placed,13
+NOT shared:perfectly,13
+NOT shared:alan,13
+NOT shared:allen,13
+NOT shared:accurate,13
+NOT shared:act,13
+NOT shared:add,13
+NOT shared:permission,13
+NOT shared:policy,13
+NOT different:subject,13
+NOT shared:drivers,13
+NOT shared:eastern,13
+NOT shared:eat,13
+NOT shared:electronics,13
+NOT shared:end,13
+NOT shared:engine,13
+NOT shared:church,13
+NOT shared:cis,13
+NOT shared:difference,13
+NOT shared:clear,13
+NOT shared:clearly,13
+NOT shared:clh,13
+NOT shared:clinton,13
+NOT shared:clock,13
+NOT shared:closed,13
+NOT shared:code,13
+NOT shared:eric,13
+NOT shared:tel,13
+NOT different:printing,13
+NOT shared:scoring,13
+NOT shared:pack,13
+NOT shared:packet,13
+NOT different:distance,13
+NOT shared:paid,13
+NOT shared:papers,13
+NOT shared:pennsylvania,13
+NOT shared:sensitivity,13
+NOT shared:sent,13
+NOT shared:tests,13
+NOT shared:text,13
+NOT shared:essential,13
+NOT shared:example,13
+NOT shared:excuse,13
+NOT shared:february,13
+NOT shared:expected,13
+NOT shared:experiences,13
+NOT shared:express,13
+NOT different:laugh,13
+NOT shared:administration,13
+NOT shared:advance,13
+NOT shared:wisconsin,13
+NOT shared:animal,13
+NOT shared:affected,13
+NOT shared:serdar,13
+NOT different:restrictions,13
+NOT different:returned,13
+NOT shared:universe,13
+NOT shared:uses,13
+NOT shared:facility,13
+NOT shared:factors,13
+NOT different:burn,13
+NOT different:revealed,13
+NOT shared:numbers,13
+NOT shared:odd,13
+NOT shared:seconds,13
+NOT shared:sets,13
+NOT shared:sex,13
+NOT shared:officer,13
+NOT shared:nc,13
+NOT shared:ncsu,13
+NOT shared:near,13
+NOT shared:nice,13
+NOT shared:nt,13
+NOT different:eff,13
+NOT shared:opposite,13
+NOT shared:fax,13
+NOT shared:feature,13
+NOT shared:agents,13
+NOT shared:wearing,13
+NOT shared:welcome,13
+NOT shared:win,13
+NOT shared:nations,13
+NOT shared:mid,13
+NOT shared:mike,13
+NOT shared:cellular,13
+NOT shared:central,13
+NOT shared:centre,13
+NOT shared:claim,13
+NOT shared:claiming,13
+NOT shared:ch,13
+NOT different:leland,13
+NOT shared:shall,13
+NOT shared:shared,13
+NOT shared:miss,13
+NOT different:effort,13
+NOT different:eh,13
+NOT shared:mouth,13
+NOT shared:member,13
+NOT shared:monitors,13
+NOT shared:gary,13
+NOT shared:forward,13
+NOT shared:supporting,13
+NOT different:philosophy,13
+NOT shared:moral,13
+NOT shared:message,13
+NOT shared:michael,13
+NOT shared:winnipeg,13
+NOT different:athens,13
+NOT shared:allow,13
+NOT shared:application,13
+NOT shared:appreciated,13
+NOT shared:april,13
+NOT shared:walk,13
+NOT shared:wayne,13
+NOT shared:weapons,13
+NOT shared:single,13
+NOT shared:martin,13
+NOT different:tired,13
+NOT different:tomorrow,13
+NOT different:tony,13
+NOT different:tool,13
+NOT different:liberal,13
+NOT shared:cause,13
+NOT shared:causing,13
+NOT different:guarantee,13
+NOT different:solve,13
+NOT shared:maryland,13
+NOT shared:maybe,13
+NOT shared:showing,13
+NOT shared:si,13
+NOT shared:signed,13
+NOT shared:located,13
+NOT shared:getting,13
+NOT shared:gif,13
+NOT shared:gives,13
+NOT shared:suggestion,13
+NOT different:cash,13
+NOT shared:gone,13
+NOT shared:gov,13
+NOT shared:carter,13
+NOT shared:bring,13
+NOT different:scale,13
+NOT shared:looking,13
+NOT shared:slow,13
+NOT different:politics,13
+NOT shared:louis,13
+NOT shared:lunar,13
+NOT shared:macintosh,13
+NOT shared:memory,13
+NOT shared:mailing,13
+NOT shared:bmw,13
+NOT shared:bob,13
+NOT different:lines,13
+NOT different:literature,13
+NOT shared:capital,13
+NOT shared:careful,13
+NOT shared:gave,13
+NOT different:soft,13
+NOT shared:lived,13
+NOT shared:arguing,13
+NOT shared:armed,13
+NOT shared:armenia,13
+NOT shared:australia,13
+NOT shared:automatic,13
+NOT shared:justification,13
+NOT different:si,13
+NOT shared:guest,13
+NOT shared:guilty,13
+NOT different:generated,13
+NOT shared:hate,13
+NOT shared:hear,13
+NOT shared:stick,13
+NOT shared:greater,13
+NOT shared:greek,13
+NOT shared:leaves,13
+NOT shared:lets,13
+NOT shared:light,13
+NOT shared:limited,13
+NOT shared:magnus,13
+NOT shared:volume,13
+NOT shared:stratus,13
+NOT shared:students,13
+NOT shared:style,13
+NOT different:funny,13
+NOT shared:highest,13
+NOT shared:hold,13
+NOT shared:holy,13
+NOT shared:hours,13
+NOT shared:hp,13
+NOT shared:gay,13
+NOT different:owners,13
+NOT different:baltimore,13
+NOT different:paint,13
+NOT shared:bigger,13
+NOT shared:biggest,13
+NOT shared:black,13
+NOT shared:learning,13
+NOT different:fields,13
+NOT different:seat,13
+NOT different:battery,13
+NOT shared:brought,13
+NOT shared:building,13
+NOT shared:identical,13
+NOT shared:steven,13
+NOT shared:install,13
+NOT shared:instead,13
+NOT shared:story,13
+NOT shared:kill,13
+NOT shared:knows,13
+NOT shared:labs,13
+NOT shared:sources,13
+NOT shared:sp,13
+NOT different:pm,13
+NOT shared:latest,13
+NOT shared:leader,13
+NOT different:finland,13
+NOT shared:implementation,13
+NOT shared:impossible,13
+NOT shared:starts,13
+NOT shared:stated,13
+NOT shared:statement,13
+NOT shared:std,13
+NOT shared:hq,13
+NOT shared:bc,13
+NOT shared:association,13
+NOT shared:values,13
+NOT shared:vancouver,13
+NOT shared:violent,13
+NOT shared:voltage,13
+NOT shared:jr,13
+NOT shared:kenneth,13
+NOT shared:ins,13
+NOT shared:intelligent,13
+NOT shared:beginning,13
+NOT shared:believes,13
+NOT shared:bobby,13
+NOT shared:bought,13
+NOT shared:info,13
+NOT shared:informatik,13
+NOT different:occurs,13
+NOT shared:insurance,13
+NOT shared:intel,13
+NOT shared:interests,13
+NOT shared:interface,13
+NOT shared:involve,13
+NOT shared:iowa,13
+NOT shared:islamic,13
+NOT different:finish,13
+NOT shared:specs,13
+NOT shared:beat,13
+NOT different:armenians,13
+NOT different:82,13
+NOT different:wilson,13
+NOT shared:zone,13
+NOT different:x11r5,13
+NOT shared:represents,13
+NOT shared:reflect,13
+NOT shared:regardless,13
+NOT shared:relations,13
+NOT shared:00,13
+NOT different:armenian,13
+NOT shared:20,12
+NOT different:1920,12
+NOT shared:129,12
+NOT different:online,12
+NOT different:afford,12
+NOT different:affected,12
+NOT different:accurate,12
+NOT different:87,12
+NOT different:council,12
+NOT different:corner,12
+NOT shared:regard,12
+NOT different:ama,12
+NOT different:copies,12
+NOT different:415,12
+NOT shared:zuma,12
+NOT shared:count,12
+NOT shared:countries,12
+NOT shared:cpu,12
+NOT different:72,12
+NOT different:120,12
+NOT shared:250,12
+NOT shared:26,12
+NOT different:articles,12
+NOT different:artificial,12
+NOT shared:ram,12
+NOT shared:rates,12
+NOT different:reasonably,12
+NOT shared:pressure,12
+NOT shared:criminal,12
+NOT different:jet,12
+NOT different:tapped,12
+NOT shared:stand,12
+NOT shared:starting,12
+NOT shared:stealth,12
+NOT shared:stereo,12
+NOT shared:uucp,12
+NOT shared:battery,12
+NOT shared:vehicle,12
+NOT shared:vga,12
+NOT shared:violation,12
+NOT shared:bear,12
+NOT shared:joke,12
+NOT shared:books,12
+NOT shared:border,12
+NOT shared:bother,12
+NOT shared:boulder,12
+NOT shared:boy,12
+NOT shared:bus,12
+NOT shared:bush,12
+NOT shared:buying,12
+NOT different:centris,12
+NOT shared:storage,12
+NOT shared:kit,12
+NOT shared:spare,12
+NOT shared:large,12
+NOT shared:late,12
+NOT different:feed,12
+NOT shared:leading,12
+NOT shared:bat,12
+NOT shared:intelligence,12
+NOT shared:ii,12
+NOT shared:immediate,12
+NOT shared:improved,12
+NOT shared:heavy,12
+NOT shared:held,12
+NOT shared:historical,12
+NOT shared:honor,12
+NOT different:friday,12
+NOT shared:geb,12
+NOT different:pages,12
+NOT shared:biased,12
+NOT shared:blame,12
+NOT shared:ave,12
+NOT shared:average,12
+NOT different:felt,12
+NOT different:seconds,12
+NOT shared:uwo,12
+NOT shared:bunch,12
+NOT shared:burns,12
+NOT shared:george,12
+NOT different:shots,12
+NOT shared:hmmm,12
+NOT shared:harris,12
+NOT different:significantly,12
+NOT different:simon,12
+NOT shared:legally,12
+NOT shared:legitimate,12
+NOT shared:letter,12
+NOT shared:levels,12
+NOT shared:liberal,12
+NOT shared:lights,12
+NOT shared:magazine,12
+NOT shared:mail,12
+NOT different:export,12
+NOT shared:leads,12
+NOT shared:century,12
+NOT shared:calling,12
+NOT shared:capabilities,12
+NOT shared:caps,12
+NOT shared:carolina,12
+NOT shared:german,12
+NOT shared:live,12
+NOT different:extermination,12
+NOT different:urbana,12
+NOT different:material,12
+NOT different:uu,12
+NOT shared:august,12
+NOT shared:ll,12
+NOT shared:load,12
+NOT shared:jump,12
+NOT different:grant,12
+NOT shared:germany,12
+NOT shared:gets,12
+NOT shared:given,12
+NOT shared:gm,12
+NOT shared:suggests,12
+NOT shared:summer,12
+NOT shared:super,12
+NOT different:political,12
+NOT shared:soon,12
+NOT shared:sort,12
+NOT shared:mac,12
+NOT shared:mentioned,12
+NOT different:english,12
+NOT shared:mainly,12
+NOT shared:blind,12
+NOT shared:blood,12
+NOT different:license,12
+NOT different:track,12
+NOT shared:cb,12
+NOT shared:funding,12
+NOT shared:future,12
+NOT shared:fifth,12
+NOT shared:mary,12
+NOT shared:mathematics,12
+NOT shared:skepticism,12
+NOT shared:sky,12
+NOT shared:minority,12
+NOT shared:shown,12
+NOT shared:sign,12
+NOT shared:signature,12
+NOT shared:applied,12
+NOT different:santa,12
+NOT different:versions,12
+NOT shared:arms,12
+NOT shared:aside,12
+NOT shared:appeared,12
+NOT shared:apply,12
+NOT shared:wait,12
+NOT shared:waiting,12
+NOT shared:wall,12
+NOT shared:wasn,12
+NOT shared:weapon,12
+NOT shared:simon,12
+NOT shared:md,12
+NOT shared:mechanism,12
+NOT shared:medicine,12
+NOT shared:management,12
+NOT shared:broken,12
+NOT shared:motorola,12
+NOT shared:gatech,12
+NOT shared:focus,12
+NOT shared:following,12
+NOT shared:forum,12
+NOT shared:france,12
+NOT shared:supported,12
+NOT different:phrase,12
+NOT different:pictures,12
+NOT shared:friends,12
+NOT different:greenbelt,12
+NOT shared:taken,12
+NOT shared:talks,12
+NOT shared:mot,12
+NOT shared:microsoft,12
+NOT shared:alot,12
+NOT shared:tape,12
+NOT shared:teach,12
+NOT shared:citizen,12
+NOT shared:clean,12
+NOT shared:changed,12
+NOT shared:technique,12
+NOT shared:field,12
+NOT different:calgary,12
+NOT shared:finding,12
+NOT shared:miles,12
+NOT shared:minor,12
+NOT shared:sheet,12
+NOT different:elements,12
+NOT shared:mission,12
+NOT shared:moment,12
+NOT shared:motherboard,12
+NOT shared:fast,12
+NOT shared:fbi,12
+NOT shared:features,12
+NOT shared:fred,12
+NOT shared:surrender,12
+NOT shared:extermination,12
+NOT shared:face,12
+NOT shared:murder,12
+NOT shared:murray,12
+NOT shared:agencies,12
+NOT shared:agent,12
+NOT shared:agree,12
+NOT shared:ah,12
+NOT different:orion,12
+NOT different:ought,12
+NOT shared:wild,12
+NOT shared:semi,12
+NOT shared:navy,12
+NOT different:collection,12
+NOT shared:noise,12
+NOT shared:noted,12
+NOT shared:online,12
+NOT shared:ontario,12
+NOT shared:movement,12
+NOT shared:multi,12
+NOT shared:floppy,12
+NOT shared:fairly,12
+NOT shared:family,12
+NOT shared:fans,12
+NOT different:heck,12
+NOT different:helped,12
+NOT different:hill,12
+NOT shared:urbana,12
+NOT shared:users,12
+NOT shared:using,12
+NOT shared:utility,12
+NOT shared:fails,12
+NOT shared:tend,12
+NOT shared:test,12
+NOT different:drink,12
+NOT shared:nz,12
+NOT shared:occupied,12
+NOT shared:occurred,12
+NOT shared:office,12
+NOT shared:parents,12
+NOT shared:particular,12
+NOT shared:secretary,12
+NOT different:commands,12
+NOT shared:exchange,12
+NOT different:harm,12
+NOT different:holes,12
+NOT different:leaders,12
+NOT shared:additional,12
+NOT different:attitude,12
+NOT shared:andy,12
+NOT shared:annoying,12
+NOT shared:anonymous,12
+NOT different:miss,12
+NOT shared:affect,12
+NOT shared:officers,12
+NOT different:length,12
+NOT shared:chem,12
+NOT shared:chips,12
+NOT shared:update,12
+NOT different:individuals,12
+NOT shared:cities,12
+NOT shared:collection,12
+NOT shared:equivalent,12
+NOT shared:era,12
+NOT shared:escape,12
+NOT shared:threat,12
+NOT shared:ticket,12
+NOT different:domain,12
+NOT shared:screw,12
+NOT shared:packard,12
+NOT shared:passed,12
+NOT shared:paying,12
+NOT shared:pc,12
+NOT shared:eventually,12
+NOT shared:everybody,12
+NOT shared:sad,12
+NOT shared:performed,12
+NOT shared:worth,12
+NOT shared:76,12
+NOT shared:89,12
+NOT shared:accepting,12
+NOT shared:adding,12
+NOT shared:scale,12
+NOT shared:politics,12
+NOT shared:oh,12
+NOT different:represents,12
+NOT different:suddenly,12
+NOT shared:drives,12
+NOT shared:expect,12
+NOT shared:engineer,12
+NOT shared:equally,12
+NOT different:impression,12
+NOT different:improved,12
+NOT shared:doubt,12
+NOT shared:doug,12
+NOT shared:douglas,12
+NOT different:structure,12
+NOT shared:things,12
+NOT shared:trade,12
+NOT shared:today,12
+NOT shared:phrase,12
+NOT shared:pittsburgh,12
+NOT shared:parts,12
+NOT different:progress,12
+NOT shared:root,12
+NOT shared:rush,12
+NOT shared:russian,12
+NOT shared:tommy,12
+NOT shared:tonight,12
+NOT different:patients,12
+NOT shared:colostate,12
+NOT shared:combined,12
+NOT shared:compare,12
+NOT shared:compatible,12
+NOT shared:700,12
+NOT shared:73,12
+NOT shared:wisdom,12
+NOT shared:won,12
+NOT shared:words,12
+NOT shared:ph,12
+NOT shared:education,12
+NOT shared:edward,12
+NOT shared:effects,12
+NOT different:passes,12
+NOT shared:understanding,12
+NOT different:ken,12
+NOT shared:concerning,12
+NOT different:supporting,12
+NOT shared:die,12
+NOT different:boot,12
+NOT shared:privacy,12
+NOT shared:pro,12
+NOT shared:poor,12
+NOT different:degree,12
+NOT shared:posts,12
+NOT shared:pre,12
+NOT shared:riding,12
+NOT shared:rights,12
+NOT shared:600,12
+NOT different:instruments,12
+NOT shared:destroy,12
+NOT shared:destroyed,12
+NOT different:professional,12
+NOT different:profit,12
+NOT different:ncr,12
+NOT shared:ab,12
+NOT shared:able,12
+NOT shared:53,12
+NOT shared:54,12
+NOT shared:55,12
+NOT shared:playoff,12
+NOT shared:concerned,12
+NOT different:terrorism,12
+NOT shared:typically,12
+NOT different:paper,12
+NOT shared:dan,12
+NOT shared:data,12
+NOT shared:translation,12
+NOT shared:16,12
+NOT shared:pretty,12
+NOT shared:previous,12
+NOT shared:promise,12
+NOT shared:purpose,12
+NOT different:pure,12
+NOT shared:rochester,12
+NOT shared:trip,12
+NOT shared:troops,12
+NOT shared:december,12
+NOT shared:decision,12
+NOT shared:defensive,12
+NOT shared:display,12
+NOT different:yesterday,12
+NOT different:credit,12
+NOT shared:resolution,12
+NOT shared:reality,12
+NOT shared:rear,12
+NOT shared:recall,12
+NOT shared:remote,12
+NOT shared:38,12
+NOT shared:1920,12
+NOT different:newer,12
+NOT different:79,12
+NOT shared:17,12
+NOT shared:consistent,12
+NOT shared:constant,12
+NOT shared:core,12
+NOT different:jonathan,12
+NOT shared:bradley,12
+NOT shared:branch,12
+NOT shared:intent,12
+NOT shared:internet,12
+NOT shared:isa,12
+NOT shared:israelis,12
+NOT shared:items,12
+NOT shared:stable,12
+NOT shared:spent,12
+NOT shared:began,12
+NOT shared:red,12
+NOT shared:refer,12
+shared:subject,12
+NOT different:woman,12
+different:dod,12
+different:space,12
+NOT different:worst,11
+shared:games,11
+shared:graphics,11
+shared:guns,11
+shared:israel,11
+shared:rutgers,11
+NOT different:wisconsin,11
+NOT different:nose,11
+NOT different:81,11
+NOT different:absolutely,11
+NOT different:ai,11
+NOT shared:45,11
+NOT shared:44,11
+NOT shared:43,11
+NOT shared:39,11
+NOT shared:2nd,11
+NOT shared:york,11
+NOT shared:yesterday,11
+NOT shared:yes,11
+NOT shared:yale,11
+NOT different:assumed,11
+NOT shared:write,11
+NOT shared:75,11
+NOT shared:650,11
+NOT shared:62,11
+NOT shared:52,11
+NOT different:murray,11
+NOT shared:printed,11
+NOT shared:primary,11
+NOT different:dealers,11
+NOT shared:prefer,11
+NOT different:programming,11
+NOT shared:role,11
+NOT shared:rm,11
+NOT shared:puts,11
+NOT shared:provided,11
+NOT shared:production,11
+NOT shared:ray,11
+NOT different:raise,11
+NOT different:quotes,11
+NOT shared:quebec,11
+NOT different:puts,11
+NOT different:purposes,11
+NOT shared:plans,11
+NOT shared:places,11
+NOT shared:place,11
+NOT shared:saturday,11
+NOT shared:sandvik,11
+NOT shared:rz,11
+NOT shared:russia,11
+NOT shared:run,11
+NOT shared:rules,11
+NOT different:concerning,11
+NOT shared:rose,11
+NOT shared:practice,11
+NOT shared:portal,11
+NOT shared:population,11
+NOT shared:pop,11
+NOT different:rear,11
+NOT shared:pain,11
+NOT shared:packages,11
+NOT shared:package,11
+NOT shared:scored,11
+NOT different:proceeded,11
+NOT different:prism,11
+NOT different:print,11
+NOT shared:schneider,11
+NOT shared:penalty,11
+NOT shared:peace,11
+NOT shared:pixel,11
+NOT shared:pitt,11
+NOT different:regularly,11
+NOT shared:peter,11
+NOT shared:police,11
+NOT different:desire,11
+NOT shared:orders,11
+NOT shared:ordered,11
+NOT shared:opinion,11
+NOT shared:operation,11
+NOT shared:opening,11
+NOT different:dogs,11
+NOT shared:ok,11
+NOT shared:series,11
+NOT shared:separate,11
+NOT shared:sense,11
+NOT shared:sender,11
+NOT shared:selling,11
+NOT shared:seen,11
+NOT shared:particularly,11
+NOT shared:park,11
+NOT shared:panel,11
+NOT shared:met,11
+NOT different:england,11
+NOT shared:shots,11
+NOT different:pp,11
+NOT different:posts,11
+NOT shared:share,11
+NOT shared:set,11
+NOT shared:national,11
+NOT different:ridiculous,11
+NOT shared:mouse,11
+NOT shared:newsgroup,11
+NOT shared:net,11
+NOT shared:obviously,11
+NOT different:dropped,11
+NOT shared:os,11
+NOT shared:orion,11
+NOT shared:meeting,11
+NOT shared:medical,11
+NOT shared:measures,11
+NOT shared:measure,11
+NOT shared:meaning,11
+NOT shared:mean,11
+NOT shared:mcgill,11
+NOT shared:sit,11
+NOT shared:signal,11
+NOT shared:sides,11
+NOT shared:shuttle,11
+NOT different:classified,11
+NOT shared:minutes,11
+NOT shared:minnesota,11
+NOT shared:miller,11
+NOT shared:microsystems,11
+NOT different:extended,11
+NOT different:expires,11
+NOT different:expert,11
+NOT shared:machine,11
+NOT shared:ma,11
+NOT shared:solution,11
+NOT shared:sol,11
+NOT shared:smart,11
+NOT different:chuck,11
+NOT shared:matters,11
+NOT shared:march,11
+NOT different:exception,11
+NOT shared:manner,11
+NOT shared:man,11
+NOT shared:makes,11
+NOT shared:major,11
+NOT shared:jersey,11
+NOT different:finished,11
+NOT shared:spend,11
+NOT shared:specifically,11
+NOT different:chem,11
+NOT shared:source,11
+NOT shared:killed,11
+NOT shared:leafs,11
+NOT shared:leaders,11
+NOT shared:law,11
+NOT shared:laugh,11
+NOT shared:lists,11
+NOT different:sciences,11
+NOT shared:lose,11
+NOT shared:logic,11
+NOT shared:local,11
+NOT different:forms,11
+NOT different:seven,11
+NOT different:session,11
+NOT shared:installation,11
+NOT shared:information,11
+NOT shared:step,11
+NOT different:planning,11
+NOT shared:state,11
+NOT shared:stands,11
+NOT shared:involved,11
+NOT different:sg,11
+NOT different:fell,11
+NOT shared:jon,11
+NOT different:series,11
+NOT different:sera,11
+NOT shared:jewish,11
+NOT shared:higher,11
+NOT shared:hello,11
+NOT different:funds,11
+NOT shared:suffer,11
+NOT shared:su,11
+NOT shared:study,11
+NOT shared:student,11
+NOT shared:street,11
+NOT shared:stone,11
+NOT shared:identify,11
+NOT shared:idea,11
+NOT shared:hopefully,11
+NOT shared:indiana,11
+NOT shared:includes,11
+NOT shared:importance,11
+NOT different:foundation,11
+NOT shared:fun,11
+NOT shared:french,11
+NOT shared:support,11
+NOT shared:summary,11
+NOT shared:suffering,11
+NOT different:graham,11
+NOT shared:greatly,11
+NOT shared:governments,11
+NOT different:smaller,11
+NOT different:slower,11
+NOT different:gm,11
+NOT shared:healthy,11
+NOT shared:harvard,11
+NOT shared:hardware,11
+NOT different:generation,11
+NOT shared:hmm,11
+NOT shared:flight,11
+NOT shared:fired,11
+NOT shared:firearms,11
+NOT shared:finally,11
+NOT shared:final,11
+NOT shared:fight,11
+NOT different:hearing,11
+NOT shared:ted,11
+NOT different:pete,11
+NOT shared:technical,11
+NOT shared:taught,11
+NOT shared:surprise,11
+NOT shared:freenet,11
+NOT shared:forgot,11
+NOT different:sorts,11
+NOT shared:follow,11
+NOT shared:essentially,11
+NOT shared:especially,11
+NOT shared:texas,11
+NOT shared:testing,11
+NOT shared:tested,11
+NOT shared:terminal,11
+NOT shared:telephone,11
+NOT different:bytes,11
+NOT different:busy,11
+NOT shared:failed,11
+NOT shared:extent,11
+NOT different:stable,11
+NOT shared:experience,11
+NOT shared:federal,11
+NOT shared:famous,11
+NOT shared:florida,11
+NOT different:stories,11
+NOT different:store,11
+NOT shared:drop,11
+NOT different:success,11
+NOT shared:timothy,11
+NOT shared:tie,11
+NOT shared:thrown,11
+NOT shared:thread,11
+NOT shared:theory,11
+NOT different:bugs,11
+NOT different:bruce,11
+NOT different:stealth,11
+NOT different:std,11
+NOT shared:excellent,11
+NOT shared:ex,11
+NOT different:houses,11
+NOT shared:disk,11
+NOT shared:discussing,11
+NOT shared:digex,11
+NOT shared:different,11
+NOT different:injury,11
+NOT different:indicates,11
+NOT different:percentage,11
+NOT different:brief,11
+NOT shared:topic,11
+NOT shared:tools,11
+NOT different:studies,11
+NOT shared:drive,11
+NOT shared:drawn,11
+NOT different:indiana,11
+NOT different:incorporated,11
+NOT shared:documents,11
+NOT shared:degree,11
+NOT shared:decisions,11
+NOT different:islamic,11
+NOT different:supposedly,11
+NOT different:bikes,11
+NOT shared:truck,11
+NOT shared:treat,11
+NOT shared:tradition,11
+NOT shared:diet,11
+NOT shared:diego,11
+NOT different:supported,11
+NOT shared:dictionary,11
+NOT shared:devices,11
+NOT shared:design,11
+NOT shared:division,11
+NOT shared:disks,11
+NOT different:thanx,11
+NOT different:kenneth,11
+NOT shared:unfortunately,11
+NOT shared:understood,11
+NOT shared:umich,11
+NOT shared:ucs,11
+NOT shared:typical,11
+NOT shared:tx,11
+NOT shared:turned,11
+NOT shared:tu,11
+NOT shared:country,11
+NOT shared:cost,11
+NOT shared:cops,11
+NOT shared:cult,11
+NOT shared:described,11
+NOT shared:depending,11
+NOT shared:chance,11
+NOT shared:clark,11
+NOT different:launch,11
+NOT different:totally,11
+NOT different:tools,11
+NOT shared:useful,11
+NOT shared:upgrade,11
+NOT shared:combination,11
+NOT shared:columbia,11
+NOT shared:coast,11
+NOT shared:closely,11
+NOT shared:computing,11
+NOT shared:controls,11
+NOT shared:continuing,11
+NOT shared:continue,11
+NOT shared:considered,11
+NOT shared:awful,11
+NOT shared:bits,11
+NOT shared:believed,11
+NOT shared:beach,11
+NOT different:beach,11
+NOT shared:brand,11
+NOT shared:built,11
+NOT shared:brief,11
+NOT shared:cash,11
+NOT shared:carnegie,11
+NOT shared:career,11
+NOT shared:campus,11
+NOT shared:certainly,11
+NOT shared:caught,11
+NOT different:lie,11
+NOT different:leaves,11
+NOT shared:ask,11
+NOT different:uwaterloo,11
+NOT shared:areas,11
+NOT different:mechanism,11
+NOT different:mcgill,11
+NOT shared:watch,11
+NOT shared:au,11
+NOT shared:attempts,11
+NOT different:master,11
+NOT different:updated,11
+NOT different:units,11
+NOT shared:bar,11
+NOT different:mary,11
+NOT shared:bank,11
+NOT shared:bad,11
+NOT shared:baby,11
+NOT shared:agency,11
+NOT shared:amounts,11
+NOT shared:ames,11
+NOT shared:america,11
+NOT different:visible,11
+NOT different:microsystems,11
+NOT different:vga,11
+NOT shared:white,11
+NOT shared:wheel,11
+NOT shared:weren,11
+NOT shared:went,11
+NOT shared:arc,11
+NOT shared:apparent,11
+NOT shared:answers,11
+NOT shared:answer,11
+NOT shared:aspects,11
+NOT shared:accept,11
+NOT shared:acc,11
+NOT shared:ac,11
+NOT shared:abuse,11
+NOT shared:83,11
+NOT shared:800,11
+NOT shared:wouldn,11
+NOT shared:worse,11
+NOT shared:wish,11
+NOT different:wall,11
+NOT different:waco,11
+NOT different:vnet,11
+NOT shared:action,11
+NOT shared:according,11
+NOT shared:alaska,11
+NOT shared:ai,11
+NOT different:aid,11
+NOT different:wpd,11
+NOT different:67,11
+NOT different:64,11
+NOT different:51,11
+NOT different:1988,11
+NOT different:128,11
+NOT different:wire,11
+NOT shared:140,11
+NOT shared:128,11
+NOT shared:1200,11
+NOT shared:1000,11
+NOT shared:241,11
+NOT shared:2000,11
+NOT shared:1983,11
+NOT shared:4th,11
+NOT shared:reduce,11
+NOT shared:recognize,11
+NOT shared:result,11
+NOT shared:responses,11
+NOT shared:requires,11
+NOT different:cops,11
+NOT different:controller,11
+NOT different:continuing,11
+NOT different:continued,11
+NOT shared:remove,11
+NOT shared:remaining,11
+NOT shared:reliable,11
+NOT shared:relationship,11
+NOT different:ames,11
+NOT different:officer,11
+NOT different:alan,11
+NOT shared:sg,10
+NOT shared:setting,10
+NOT shared:server,10
+NOT different:primarily,10
+NOT different:sample,10
+NOT different:sales,10
+NOT shared:meant,10
+NOT shared:evil,10
+NOT different:agent,10
+shared:keys,10
+NOT different:apollo,10
+NOT different:allen,10
+NOT shared:drug,10
+NOT different:et,10
+NOT shared:auto,10
+NOT shared:attempt,10
+NOT shared:attacked,10
+NOT different:utoronto,10
+NOT shared:shit,10
+NOT different:massachusetts,10
+NOT shared:atheism,10
+NOT different:transfer,10
+NOT different:dictionary,10
+NOT shared:case,10
+NOT shared:carl,10
+NOT shared:carefully,10
+NOT shared:came,10
+NOT shared:caltech,10
+NOT different:tue,10
+NOT different:hook,10
+NOT shared:environment,10
+NOT different:presumably,10
+NOT shared:college,10
+NOT shared:millions,10
+NOT shared:military,10
+NOT shared:secret,10
+NOT shared:second,10
+NOT shared:sci,10
+NOT shared:simms,10
+NOT shared:similarly,10
+NOT shared:expires,10
+NOT shared:expert,10
+NOT shared:expensive,10
+NOT different:advance,10
+NOT different:adobe,10
+NOT different:addresses,10
+NOT different:il,10
+NOT different:algorithms,10
+NOT different:alaska,10
+NOT different:ain,10
+NOT shared:expansion,10
+different:israel,10
+NOT different:decisions,10
+NOT shared:pp,10
+NOT shared:existence,10
+NOT shared:explained,10
+NOT different:kinds,10
+NOT shared:matt,10
+NOT shared:mass,10
+NOT different:uxa,10
+NOT shared:aren,10
+NOT different:portable,10
+NOT different:clark,10
+NOT shared:shouldn,10
+NOT different:prepared,10
+NOT shared:favorite,10
+NOT different:honor,10
+NOT shared:factor,10
+NOT different:star,10
+NOT different:stanley,10
+NOT different:99,10
+NOT different:96,10
+NOT shared:small,10
+NOT shared:simple,10
+NOT shared:middle,10
+NOT different:rom,10
+NOT shared:bases,10
+NOT shared:sounds,10
+NOT shared:somebody,10
+NOT shared:sold,10
+NOT shared:soft,10
+NOT shared:pages,10
+NOT different:regard,10
+NOT different:normally,10
+NOT different:acc,10
+NOT different:heat,10
+NOT different:impressive,10
+NOT shared:dos,10
+NOT different:numerous,10
+NOT shared:draft,10
+NOT different:van,10
+NOT shared:manufacturers,10
+NOT shared:mailer,10
+NOT different:civilians,10
+NOT different:civilian,10
+NOT different:maryland,10
+NOT different:combination,10
+NOT shared:seeing,10
+NOT shared:section,10
+NOT different:compuserve,10
+NOT different:satellite,10
+NOT shared:fi,10
+NOT different:sports,10
+NOT different:61,10
+NOT different:diet,10
+NOT shared:passing,10
+NOT shared:party,10
+NOT shared:paper,10
+NOT shared:palestinian,10
+NOT shared:paint,10
+NOT different:positive,10
+NOT different:ports,10
+NOT shared:modern,10
+NOT shared:missed,10
+NOT different:concerns,10
+NOT different:4th,10
+NOT different:71,10
+NOT different:700,10
+NOT different:70,10
+NOT different:68,10
+NOT different:65,10
+NOT different:63,10
+NOT different:617,10
+NOT different:83,10
+NOT shared:discuss,10
+NOT shared:disclaimer,10
+NOT shared:disagree,10
+NOT shared:directly,10
+NOT shared:direct,10
+NOT shared:1989,10
+NOT shared:burned,10
+NOT shared:bugs,10
+NOT different:dealer,10
+NOT shared:prepared,10
+NOT shared:process,10
+NOT shared:probably,10
+NOT shared:prism,10
+NOT shared:previously,10
+NOT shared:03,10
+NOT different:schneider,10
+NOT shared:spec,10
+NOT shared:speak,10
+NOT shared:congress,10
+NOT shared:approach,10
+NOT shared:appreciate,10
+NOT shared:followed,10
+NOT shared:fully,10
+NOT shared:friendly,10
+NOT shared:frequently,10
+NOT shared:frank,10
+NOT shared:forsale,10
+NOT different:spencer,10
+NOT shared:finland,10
+NOT different:installation,10
+NOT different:innocent,10
+NOT different:industrial,10
+NOT different:methods,10
+NOT shared:concerns,10
+NOT different:century,10
+NOT shared:lee,10
+NOT shared:leave,10
+NOT shared:listen,10
+NOT shared:likely,10
+NOT different:trick,10
+NOT shared:1992,10
+NOT shared:32,10
+NOT shared:1993,10
+NOT different:301,10
+NOT different:widget,10
+NOT shared:19,10
+NOT shared:food,10
+NOT different:characters,10
+NOT shared:stats,10
+NOT shared:sat,10
+NOT shared:sas,10
+NOT shared:santa,10
+NOT different:threat,10
+NOT shared:cold,10
+NOT shared:club,10
+NOT shared:mother,10
+NOT different:effects,10
+NOT different:causing,10
+NOT shared:stephen,10
+NOT different:1993apr19,10
+NOT different:1993apr18,10
+NOT different:nazi,10
+NOT shared:origin,10
+NOT shared:presumably,10
+NOT shared:suggestions,10
+NOT shared:success,10
+NOT shared:andrew,10
+NOT different:visit,10
+NOT different:virtual,10
+NOT shared:steve,10
+NOT shared:corner,10
+NOT different:140,10
+NOT different:125,10
+NOT different:110,10
+NOT different:sold,10
+NOT shared:giving,10
+NOT shared:chastity,10
+NOT different:lets,10
+NOT different:remain,10
+NOT shared:oz,10
+NOT shared:overall,10
+NOT different:1993apr6,10
+NOT shared:funds,10
+NOT shared:continued,10
+NOT shared:context,10
+NOT shared:content,10
+NOT shared:containing,10
+NOT different:cellular,10
+NOT different:cco,10
+NOT different:facts,10
+NOT shared:league,10
+NOT shared:desire,10
+NOT shared:boston,10
+NOT shared:programmer,10
+NOT shared:psu,10
+NOT different:suffering,10
+NOT shared:gateway,10
+NOT shared:studies,10
+NOT shared:safe,10
+NOT shared:russell,10
+NOT shared:behavior,10
+NOT different:unusual,10
+NOT shared:king,10
+NOT shared:quality,10
+NOT shared:opportunity,10
+NOT shared:open,10
+NOT shared:old,10
+NOT different:resource,10
+NOT shared:children,10
+NOT different:turks,10
+NOT shared:generated,10
+NOT shared:later,10
+NOT different:february,10
+NOT different:rise,10
+NOT shared:response,10
+NOT shared:resource,10
+NOT shared:risk,10
+NOT shared:ahead,10
+NOT shared:surely,10
+NOT different:philadelphia,10
+NOT shared:talk,10
+NOT different:caltech,10
+NOT different:cadre,10
+NOT shared:judge,10
+NOT shared:grace,10
+NOT shared:hasn,10
+NOT shared:harder,10
+NOT different:genesis,10
+NOT different:geb,10
+NOT shared:definition,10
+NOT shared:got,10
+NOT shared:hands,10
+NOT different:mid,10
+NOT shared:allows,10
+NOT shared:multiple,10
+NOT shared:movie,10
+NOT shared:necessarily,10
+NOT shared:nature,10
+NOT shared:nation,10
+NOT shared:named,10
+NOT shared:big,10
+NOT shared:wonderful,10
+NOT different:weight,10
+NOT different:weekend,10
+NOT different:nation,10
+NOT shared:guaranteed,10
+NOT shared:guarantee,10
+NOT shared:groups,10
+NOT shared:group,10
+NOT shared:ground,10
+NOT shared:greenbelt,10
+NOT shared:obtained,10
+NOT shared:objective,10
+NOT shared:oakland,10
+NOT shared:quote,10
+NOT shared:worked,10
+NOT shared:advanced,10
+NOT shared:addition,10
+NOT shared:joseph,10
+NOT different:secretary,10
+NOT shared:kids,10
+NOT shared:kept,10
+NOT shared:keeping,10
+NOT shared:june,10
+NOT different:performed,10
+NOT shared:join,10
+NOT shared:john,10
+NOT shared:jets,10
+NOT shared:japan,10
+NOT different:fighting,10
+NOT shared:widely,10
+NOT different:murder,10
+NOT different:irrelevant,10
+NOT shared:heart,10
+NOT shared:heads,10
+NOT shared:haven,10
+NOT shared:65,10
+NOT different:burning,10
+NOT shared:tek,10
+NOT different:mix,10
+NOT different:mission,10
+NOT different:missing,10
+NOT shared:actually,10
+NOT shared:crap,10
+NOT shared:thanks,10
+NOT different:brad,10
+NOT shared:dealers,10
+NOT shared:dc,10
+NOT shared:date,10
+NOT different:pair,10
+NOT different:august,10
+NOT different:attacked,10
+NOT shared:heck,10
+NOT different:fund,10
+NOT shared:wife,10
+NOT different:border,10
+NOT different:boeing,10
+NOT shared:actual,10
+NOT different:font,10
+NOT shared:issue,10
+NOT shared:tool,10
+NOT shared:ti,10
+NOT shared:thousands,10
+NOT shared:thousand,10
+NOT shared:thought,10
+NOT shared:houses,10
+NOT different:bank,10
+NOT different:dale,10
+NOT shared:readers,10
+NOT shared:deaths,10
+NOT different:male,10
+NOT different:maintain,10
+NOT different:magnus,10
+NOT shared:ridiculous,10
+NOT shared:rest,10
+NOT shared:replies,10
+NOT shared:religious,10
+NOT shared:religions,10
+NOT shared:released,10
+NOT shared:release,10
+NOT different:bnr,10
+NOT shared:wave,10
+NOT shared:holding,10
+NOT shared:hitting,10
+NOT shared:hurt,10
+NOT shared:video,10
+NOT shared:helps,10
+NOT shared:helpful,10
+NOT shared:irrelevant,10
+NOT shared:interpretation,10
+NOT different:bother,10
+NOT shared:close,10
+NOT different:laser,10
+NOT different:larger,10
+NOT shared:newsgroups,10
+NOT different:uga,10
+NOT different:continues,10
+NOT different:proposal,10
+NOT different:battle,10
+NOT different:bat,10
+NOT different:pack,10
+NOT shared:vnews,10
+NOT shared:visible,10
+NOT different:reverse,10
+NOT different:luck,10
+NOT different:louis,10
+NOT different:losing,10
+NOT shared:weak,10
+NOT different:fourth,10
+NOT shared:cwru,10
+NOT shared:csd,10
+NOT shared:updated,10
+NOT shared:unlikely,10
+NOT shared:unix,10
+NOT shared:99,10
+NOT different:mount,10
+NOT shared:ultra,10
+NOT shared:turn,10
+NOT different:severe,10
+NOT different:seriously,10
+NOT shared:instructions,10
+NOT shared:turbo,10
+NOT shared:trying,10
+NOT different:watched,10
+NOT different:wars,10
+NOT shared:records,10
+NOT shared:reject,10
+NOT different:corporation,10
+NOT shared:clayton,10
+NOT shared:civil,10
+NOT different:pasadena,10
+NOT shared:travel,10
+NOT shared:tough,10
+NOT shared:unc,10
+NOT shared:number,10
+NOT shared:notes,10
+NOT shared:non,10
+NOT shared:nl,10
+NOT different:believes,10
+NOT different:shape,10
+NOT shared:injury,10
+NOT shared:initial,10
+NOT shared:industry,10
+NOT shared:individuals,10
+NOT shared:vax,10
+NOT shared:various,10
+NOT different:target,10
+NOT shared:improve,10
+NOT shared:impression,10
+NOT shared:installed,10
+NOT different:fool,10
+NOT different:occurred,10
+NOT shared:turks,10
+NOT shared:v1,10
+NOT shared:uu,10
+NOT shared:user,10
+NOT shared:used,10
+NOT different:sheet,10
+NOT different:shared,10
+NOT different:young,10
+NOT shared:ends,10
+NOT shared:em,10
+NOT shared:electrical,10
+NOT shared:ed,10
+NOT shared:easy,10
+NOT different:stolen,10
+NOT different:ignore,10
+NOT shared:philadelphia,10
+NOT shared:planning,10
+NOT shared:pl6,10
+NOT shared:pick,10
+NOT shared:political,10
+NOT shared:points,10
+NOT different:zuma,10
+shared:bible,9
+shared:hockey,9
+NOT different:answered,9
+NOT different:zoo,9
+NOT different:reliable,9
+NOT shared:picture,9
+NOT shared:pitching,9
+NOT shared:pete,9
+NOT different:region,9
+NOT different:determined,9
+NOT different:stock,9
+NOT different:ya,9
+NOT different:levels,9
+NOT different:afraid,9
+shared:win,9
+NOT different:anderson,9
+shared:lines,9
+NOT different:offered,9
+shared:nhl,9
+NOT shared:means,9
+NOT different:events,9
+NOT shared:attention,9
+NOT shared:shape,9
+NOT different:vary,9
+NOT different:maximum,9
+NOT different:max,9
+NOT different:matt,9
+NOT different:travel,9
+NOT different:diamond,9
+NOT shared:va,9
+NOT shared:regularly,9
+NOT different:correctly,9
+NOT different:crap,9
+NOT different:cornell,9
+NOT different:core,9
+NOT different:pub,9
+NOT shared:cleveland,9
+NOT shared:citizens,9
+NOT shared:request,9
+NOT different:eating,9
+NOT different:draw,9
+NOT shared:notice,9
+NOT shared:nj,9
+NOT shared:reference,9
+NOT shared:reduced,9
+NOT different:forced,9
+NOT shared:use,9
+NOT shared:upenn,9
+NOT shared:unusual,9
+NOT shared:versions,9
+NOT different:warrant,9
+NOT different:movie,9
+NOT shared:ucsd,9
+NOT shared:twice,9
+NOT different:sf,9
+NOT different:sets,9
+NOT shared:actions,9
+NOT shared:tuesday,9
+NOT shared:true,9
+NOT shared:uni,9
+NOT shared:understand,9
+NOT different:francisco,9
+NOT different:frame,9
+NOT shared:houston,9
+NOT different:japan,9
+NOT different:oakland,9
+NOT different:broadcast,9
+NOT different:boxes,9
+NOT different:koresh,9
+NOT shared:bit,9
+NOT different:motorola,9
+NOT different:packages,9
+NOT different:leafs,9
+NOT different:lcs,9
+NOT shared:recommended,9
+NOT shared:receiving,9
+NOT different:forever,9
+NOT shared:christianity,9
+NOT different:tonight,9
+NOT different:tm,9
+NOT different:documents,9
+NOT different:ottawa,9
+NOT different:mailer,9
+NOT shared:replace,9
+NOT different:months,9
+NOT different:blue,9
+NOT different:jets,9
+NOT shared:washington,9
+NOT shared:history,9
+NOT shared:id,9
+NOT shared:ibm,9
+NOT different:french,9
+NOT shared:view,9
+NOT different:attached,9
+NOT different:atlanta,9
+NOT different:significant,9
+NOT different:gain,9
+NOT different:flow,9
+NOT different:fired,9
+NOT shared:item,9
+NOT shared:adapter,9
+NOT shared:ad,9
+NOT shared:believe,9
+NOT different:background,9
+NOT different:baby,9
+NOT different:awful,9
+NOT different:driven,9
+NOT different:dream,9
+NOT different:latest,9
+NOT different:israelis,9
+NOT different:isa,9
+NOT shared:66,9
+NOT shared:59,9
+NOT shared:58,9
+NOT shared:rd,9
+NOT different:pennsylvania,9
+NOT shared:crimes,9
+NOT shared:creating,9
+NOT shared:corporate,9
+NOT different:sentence,9
+NOT different:brand,9
+NOT different:bradley,9
+NOT shared:walker,9
+NOT different:paid,9
+NOT different:attempts,9
+NOT shared:rate,9
+NOT shared:randy,9
+NOT different:ran,9
+NOT shared:occur,9
+NOT shared:nyx,9
+NOT shared:numerous,9
+NOT different:critical,9
+NOT shared:purchased,9
+NOT shared:radio,9
+NOT shared:written,9
+NOT shared:writing,9
+NOT different:perry,9
+NOT shared:taxes,9
+NOT shared:weight,9
+NOT different:operations,9
+NOT different:surprise,9
+NOT shared:zero,9
+NOT shared:x11r5,9
+NOT shared:hand,9
+NOT different:jon,9
+NOT different:jobs,9
+NOT shared:laser,9
+NOT different:calling,9
+NOT shared:necessary,9
+NOT different:controls,9
+NOT shared:benefit,9
+NOT shared:women,9
+NOT different:wear,9
+NOT shared:wiretap,9
+NOT shared:56,9
+NOT different:named,9
+NOT shared:great,9
+NOT different:editor,9
+NOT different:road,9
+NOT different:riding,9
+NOT shared:right,9
+NOT different:contents,9
+NOT shared:agreed,9
+NOT shared:advantage,9
+NOT different:perspective,9
+NOT shared:tax,9
+NOT different:buying,9
+NOT different:jose,9
+NOT shared:grant,9
+NOT shared:happening,9
+NOT different:generate,9
+NOT shared:description,9
+NOT different:opportunity,9
+NOT shared:half,9
+NOT shared:quick,9
+NOT shared:options,9
+NOT shared:opinions,9
+NOT shared:older,9
+NOT shared:broadcast,9
+NOT different:greater,9
+NOT different:intent,9
+NOT different:select,9
+NOT shared:lcs,9
+NOT shared:lawrence,9
+NOT different:favor,9
+NOT different:carolina,9
+NOT different:violation,9
+NOT different:minor,9
+NOT different:minnesota,9
+NOT different:nec,9
+NOT shared:born,9
+NOT shared:blue,9
+NOT shared:provide,9
+NOT different:suggestion,9
+NOT shared:did,9
+NOT shared:stuck,9
+NOT shared:structure,9
+NOT shared:stop,9
+NOT shared:stolen,9
+NOT different:projects,9
+NOT shared:round,9
+NOT different:configuration,9
+NOT different:macintosh,9
+NOT different:unknown,9
+NOT shared:ron,9
+NOT shared:channel,9
+NOT different:remains,9
+NOT different:sp,9
+NOT shared:gain,9
+NOT different:scoring,9
+NOT different:scientific,9
+NOT shared:length,9
+NOT shared:table,9
+NOT shared:sys,9
+NOT shared:sweden,9
+NOT different:father,9
+NOT shared:stuff,9
+NOT different:intended,9
+NOT different:global,9
+NOT different:ordered,9
+NOT shared:386,9
+NOT shared:original,9
+NOT shared:org,9
+NOT different:removing,9
+NOT different:remove,9
+NOT different:documentation,9
+NOT different:doctors,9
+NOT shared:press,9
+NOT shared:stay,9
+NOT different:careful,9
+NOT shared:anymore,9
+NOT shared:ann,9
+NOT shared:animals,9
+NOT shared:analysis,9
+NOT shared:supposed,9
+NOT shared:copyright,9
+NOT shared:cool,9
+NOT shared:present,9
+NOT different:troops,9
+NOT different:newspaper,9
+NOT different:3rd,9
+NOT different:386,9
+NOT shared:301,9
+NOT different:wife,9
+NOT shared:follows,9
+NOT different:scripture,9
+NOT different:ticket,9
+NOT shared:cmu,9
+NOT different:electric,9
+NOT different:guilty,9
+NOT different:1983,9
+NOT shared:33,9
+NOT shared:ottawa,9
+NOT different:face,9
+NOT different:external,9
+NOT shared:folks,9
+NOT shared:friend,9
+NOT shared:difficult,9
+NOT different:inet,9
+NOT different:soviet,9
+NOT different:mi,9
+NOT different:messages,9
+NOT different:merely,9
+NOT shared:conclusion,9
+NOT shared:left,9
+NOT shared:line,9
+NOT shared:liked,9
+NOT shared:lies,9
+NOT shared:letters,9
+NOT different:713,9
+NOT shared:dollars,9
+NOT shared:1988,9
+NOT shared:burning,9
+NOT shared:build,9
+NOT different:uci,9
+NOT different:dc,9
+NOT shared:000,9
+NOT different:compare,9
+NOT different:princeton,9
+NOT shared:saw,9
+NOT shared:satellite,9
+NOT different:testament,9
+NOT different:chemistry,9
+NOT different:plug,9
+NOT shared:login,9
+NOT shared:145,9
+NOT shared:prevent,9
+NOT different:distributed,9
+NOT shared:passes,9
+NOT shared:pair,9
+NOT shared:machines,9
+NOT different:meet,9
+NOT different:med,9
+NOT shared:arabs,9
+NOT shared:modes,9
+NOT shared:mode,9
+NOT shared:mix,9
+NOT different:roman,9
+NOT different:timothy,9
+NOT different:concern,9
+NOT different:comparison,9
+NOT shared:losing,9
+NOT shared:looks,9
+NOT different:ex,9
+NOT shared:map,9
+NOT shared:majority,9
+NOT different:cities,9
+NOT different:martin,9
+NOT shared:self,9
+NOT shared:secure,9
+NOT shared:sam,9
+NOT different:printer,9
+NOT different:unit,9
+NOT different:saturday,9
+NOT shared:look,9
+NOT shared:fine,9
+NOT shared:150,9
+NOT different:encrypted,9
+NOT shared:based,9
+NOT different:referred,9
+NOT different:healthy,9
+different:clipper,9
+NOT different:adam,9
+NOT shared:draw,9
+NOT different:independent,9
+NOT different:increase,9
+NOT different:june,9
+NOT shared:significant,9
+NOT shared:signals,9
+NOT different:values,9
+NOT different:v1,9
+NOT shared:apr,9
+NOT different:playoffs,9
+NOT shared:arguments,9
+NOT different:circuit,9
+NOT different:improvement,9
+NOT shared:favor,9
+NOT different:historical,9
+NOT different:highest,9
+NOT different:arabs,9
+NOT different:additional,9
+NOT shared:far,9
+NOT shared:extreme,9
+NOT different:standing,9
+NOT shared:michigan,9
+NOT shared:methods,9
+NOT shared:messages,9
+NOT different:eng,9
+NOT different:energy,9
+NOT different:listed,9
+NOT different:replies,9
+NOT different:replacement,9
+NOT different:director,9
+NOT different:demand,9
+NOT different:define,9
+NOT different:defend,9
+NOT shared:positive,9
+NOT shared:ports,9
+NOT shared:changes,9
+NOT shared:certain,9
+NOT shared:completely,9
+NOT different:es,9
+NOT shared:matter,9
+NOT shared:match,9
+NOT different:uwo,9
+NOT shared:carry,9
+NOT shared:care,9
+NOT shared:es,9
+NOT shared:entire,9
+NOT different:practical,9
+NOT different:sandvik,9
+NOT shared:communication,9
+NOT shared:common,9
+NOT different:processing,9
+NOT shared:computer,9
+NOT shared:complicated,9
+NOT different:advantage,9
+NOT different:implementation,9
+NOT different:immediately,9
+NOT different:immediate,9
+NOT different:illegal,9
+NOT different:liked,9
+NOT different:worried,9
+NOT different:zero,9
+NOT different:identify,9
+NOT different:essential,9
+NOT different:escape,9
+NOT different:ensure,9
+NOT shared:mention,9
+NOT shared:men,9
+NOT shared:med,9
+NOT different:kids,9
+NOT different:prime,9
+NOT different:stereo,9
+NOT different:statistics,9
+NOT shared:event,9
+NOT different:agents,9
+NOT shared:included,9
+NOT different:papers,9
+NOT shared:variety,9
+NOT different:teach,9
+NOT different:talks,9
+NOT shared:iii,9
+NOT different:shoot,9
+NOT different:ways,9
+NOT shared:access,9
+NOT shared:immediately,9
+NOT shared:imho,9
+NOT shared:usual,9
+NOT shared:eff,9
+NOT shared:email,9
+NOT different:iii,9
+NOT shared:economic,9
 shared:card,8
-shared:said,8
-shared:software,8
-different:distribution,8
-different:don,8
-different:chip,8
-different:jesus,7
-different:think,7
-different:know,7
-different:posting,7
-shared:religion,7
-different:use,7
-shared:christ,7
-shared:teams,7
-different:years,6
-shared:straight,6
-shared:thanks,6
-shared:church,6
-different:like,6
-shared:extra,6
-shared:eric,6
-shared:war,6
-shared:use,6
-shared:using,6
-different:christians,6
-different:church,6
-shared:baseball,6
-different:using,5
-different:work,5
-shared:believe,5
-shared:program,5
-shared:server,5
-shared:king,5
-shared:law,5
-different:cars,5
-different:graphics,5
-different:game,5
-shared:unfortunately,5
-shared:toronto,5
-shared:open,5
-different:year,5
-shared:names,5
-shared:need,5
-shared:american,5
-shared:killed,4
-shared:prove,4
-shared:life,4
-shared:drives,4
-different:1993,4
-shared:discussion,4
-shared:simple,4
-shared:sell,4
-shared:service,4
-different:city,4
-shared:decided,4
-shared:keith,4
-shared:kind,4
-shared:lab,4
-shared:jews,4
-shared:jewish,4
-shared:imagine,4
-different:christian,4
-shared:email,4
-shared:present,4
-shared:power,4
-shared:considered,4
-different:teams,4
-shared:crime,4
-shared:regarding,4
-shared:na,4
-shared:51,4
-shared:mit,4
-shared:age,4
-shared:trying,4
-shared:member,4
-shared:mention,4
-shared:modern,4
-shared:changed,4
-shared:development,4
-different:doesn,4
-shared:religious,4
-shared:43,3
-shared:phone,3
-shared:reading,3
-shared:programs,3
-shared:plus,3
-shared:computing,3
-shared:come,3
-shared:press,3
-shared:48,3
-shared:37,3
-different:sure,3
-different:things,3
-shared:playing,3
-different:word,3
-different:need,3
-shared:04,3
-shared:board,3
-different:obvious,3
-shared:policy,3
-shared:mean,3
-shared:league,3
-shared:learn,3
-shared:leave,3
-shared:room,3
-shared:release,3
-shared:required,3
-shared:saw,3
-shared:problems,3
-shared:low,3
-shared:pretty,3
-shared:effort,3
-shared:expensive,3
-different:believe,3
-shared:series,3
-shared:second,3
-shared:secret,3
-shared:interested,3
-shared:similar,3
-shared:seen,3
-shared:security,3
-shared:simply,3
-shared:deleted,3
-shared:college,3
-shared:screen,3
-shared:easy,3
-shared:ed,3
-different:day,3
-different:games,3
-shared:companies,3
-shared:community,3
-shared:commercial,3
-shared:code,3
-shared:heard,3
-shared:hell,3
-shared:half,3
-shared:happy,3
-shared:stand,3
-shared:sorry,3
-shared:starting,3
-shared:includes,3
-shared:individual,3
-shared:disk,3
-shared:did,3
-shared:details,3
-shared:coming,3
-shared:existence,3
-different:bible,3
-different:02,3
-shared:choice,3
-shared:groups,3
+NOT different:writing,8
+NOT different:hundreds,8
+NOT different:statements,8
+NOT different:detailed,8
+shared:season,8
+NOT different:hospital,8
+NOT shared:events,8
+NOT shared:equal,8
+NOT different:reduced,8
+NOT different:devils,8
+NOT different:traditional,8
+NOT different:treat,8
+NOT different:hits,8
+NOT different:wiretap,8
+NOT different:witness,8
+NOT different:wonderful,8
+NOT different:adapter,8
+NOT different:images,8
+NOT different:impact,8
+NOT different:advanced,8
+NOT different:kit,8
+NOT shared:compound,8
+NOT shared:computers,8
+NOT different:examples,8
+NOT different:presence,8
+NOT different:processor,8
+NOT shared:sec,8
+NOT shared:colorado,8
+NOT shared:banks,8
+NOT different:presented,8
+NOT different:pre,8
+NOT different:predictions,8
+NOT different:mathematics,8
+NOT different:closely,8
+NOT shared:associated,8
+NOT different:massive,8
+NOT different:july,8
+NOT different:kent,8
+NOT different:kevin,8
+NOT shared:south,8
+NOT shared:basically,8
+NOT different:ends,8
+NOT shared:method,8
+NOT shared:mhz,8
+NOT shared:send,8
+NOT shared:sequence,8
+NOT shared:sites,8
+NOT different:policies,8
+NOT different:christopher,8
+NOT different:claiming,8
+NOT shared:argument,8
+NOT different:kings,8
+NOT different:possibility,8
+NOT shared:lost,8
+NOT different:experiences,8
+NOT shared:london,8
+NOT shared:long,8
+NOT different:em,8
+NOT different:complicated,8
+NOT different:compound,8
+NOT shared:sample,8
+NOT different:manufacturer,8
+NOT different:plans,8
+NOT different:circumstances,8
+NOT different:citizen,8
+NOT different:express,8
+NOT shared:silver,8
+NOT different:terminal,8
+NOT different:extremely,8
+NOT different:factor,8
+NOT shared:spending,8
+NOT shared:spirit,8
+NOT shared:split,8
+NOT shared:square,8
+NOT shared:stage,8
+NOT different:saved,8
+NOT different:sc,8
+NOT different:schedule,8
+NOT different:tested,8
+NOT different:thinks,8
+NOT different:concepts,8
+NOT different:rule,8
+NOT different:meaning,8
+NOT different:measures,8
+NOT shared:surprised,8
+NOT shared:supply,8
+NOT shared:suppose,8
+NOT shared:anderson,8
+NOT shared:successful,8
+NOT different:carl,8
+NOT different:electronic,8
+NOT different:thousand,8
+NOT different:thread,8
+NOT different:thu,8
+NOT different:ti,8
+NOT different:screw,8
+NOT shared:library,8
+NOT shared:list,8
+NOT different:metal,8
+NOT shared:contact,8
+NOT different:roads,8
+NOT different:rob,8
+NOT different:million,8
+NOT different:minds,8
+NOT different:carried,8
+NOT different:fbi,8
+NOT different:feature,8
+NOT different:edward,8
+NOT different:effectively,8
+NOT different:update,8
+NOT different:upenn,8
+NOT different:contact,8
+NOT different:produced,8
+NOT different:technique,8
+NOT different:techniques,8
+NOT different:faster,8
+NOT shared:larger,8
+NOT different:joke,8
+NOT different:jpl,8
+NOT shared:knew,8
+NOT shared:talking,8
+NOT shared:sure,8
+NOT different:piece,8
+NOT different:persons,8
+NOT different:modem,8
+NOT shared:agreement,8
+NOT shared:aid,8
+NOT different:containing,8
+NOT different:provides,8
+NOT different:psu,8
+NOT shared:reserve,8
+NOT different:ring,8
+NOT shared:job,8
+NOT different:selected,8
+NOT different:semi,8
+NOT shared:ken,8
+NOT different:sec,8
+NOT shared:thinking,8
+NOT different:minority,8
+NOT different:misc,8
+NOT different:rock,8
+NOT shared:n3jxp,8
+NOT shared:needed,8
+NOT shared:needs,8
+NOT shared:mr,8
+NOT different:contain,8
+NOT shared:amateur,8
+NOT different:vehicle,8
+NOT different:jack,8
+NOT different:japanese,8
+NOT different:morality,8
+NOT different:morning,8
+NOT shared:responsible,8
+NOT shared:rice,8
+NOT different:connection,8
+NOT different:waiting,8
+NOT different:boy,8
+NOT different:braves,8
+NOT different:bug,8
+NOT different:sensitivity,8
+NOT shared:craig,8
+NOT different:burned,8
+NOT different:fifth,8
+NOT different:fight,8
+NOT different:party,8
+NOT shared:try,8
+NOT shared:acs,8
+NOT different:settings,8
+NOT different:sexual,8
+NOT different:flight,8
+NOT different:occur,8
+NOT shared:uh,8
+NOT shared:newer,8
+NOT shared:news,8
+NOT different:la,8
+NOT different:lady,8
+NOT different:convinced,8
+NOT different:copyright,8
+NOT different:protect,8
+NOT different:boulder,8
+NOT shared:individual,8
+NOT different:foot,8
+NOT shared:institute,8
+NOT shared:impressive,8
+NOT different:modes,8
+NOT different:biased,8
+NOT shared:univ,8
+NOT different:economy,8
+NOT different:edge,8
+NOT shared:network,8
+NOT shared:required,8
+NOT different:property,8
+NOT shared:umd,8
+NOT different:blame,8
+NOT different:parallel,8
+NOT different:particularly,8
+NOT different:oz,8
+NOT different:warning,8
+NOT shared:vice,8
+NOT shared:ve,8
+NOT shared:currently,8
+NOT shared:cut,8
+NOT shared:damage,8
+NOT different:shameful,8
+NOT different:punishment,8
+NOT different:union,8
+NOT shared:related,8
+NOT different:watching,8
+NOT different:shooting,8
+NOT different:shop,8
+NOT shared:illegal,8
+NOT shared:incorporated,8
+NOT different:france,8
+NOT different:frank,8
+NOT shared:high,8
+NOT different:frequently,8
+NOT shared:ideas,8
+NOT different:sgi,8
+NOT different:signature,8
+NOT different:creation,8
+NOT shared:received,8
+NOT shared:recently,8
+NOT different:lucky,8
+NOT different:rice,8
+NOT different:lay,8
+NOT different:leading,8
+NOT different:leads,8
+NOT shared:violence,8
+NOT different:organizations,8
+NOT different:signal,8
+NOT shared:dare,8
+NOT shared:decide,8
+NOT shared:82,8
+NOT different:motor,8
+NOT shared:reading,8
+NOT shared:reasonable,8
+NOT shared:rec,8
+NOT different:title,8
+NOT different:tommy,8
+NOT shared:choice,8
+NOT different:dsl,8
+NOT different:backup,8
+NOT different:ball,8
+NOT shared:holes,8
+NOT different:opened,8
+NOT shared:wilson,8
+NOT shared:winning,8
+NOT different:wearing,8
+NOT shared:50,8
+NOT different:door,8
+NOT shared:ny,8
+NOT different:island,8
+NOT different:surely,8
+NOT different:gatech,8
+NOT different:output,8
+NOT shared:william,8
+NOT different:fuel,8
+NOT different:functions,8
+NOT different:fundamental,8
+NOT shared:hill,8
+NOT shared:47,8
+NOT different:instance,8
+NOT different:intelligence,8
+NOT different:gotten,8
+NOT different:greatly,8
+NOT different:turning,8
+NOT different:resistance,8
+NOT shared:opened,8
+NOT shared:question,8
+NOT shared:guy,8
+NOT different:arc,8
+NOT different:aside,8
+NOT shared:demand,8
+NOT shared:department,8
+NOT shared:designed,8
+NOT different:08,8
+NOT different:archive,8
+NOT shared:gee,8
+NOT shared:determine,8
+NOT different:sufficient,8
+NOT shared:protection,8
+NOT shared:ps,8
+NOT different:rangers,8
+NOT different:reader,8
+NOT different:recently,8
+NOT different:recognized,8
+NOT different:cult,8
+NOT different:culture,8
+NOT shared:boeing,8
+NOT shared:british,8
+NOT different:negative,8
+NOT shared:37,8
+NOT shared:34,8
+NOT different:1993apr14,8
+NOT different:guide,8
+NOT different:spare,8
+NOT shared:project,8
+NOT different:lock,8
+NOT different:danger,8
+NOT different:dare,8
+NOT different:dark,8
+NOT different:discussions,8
+NOT different:leaving,8
+NOT different:legitimate,8
+NOT shared:chicago,8
+NOT different:solid,8
+NOT different:129,8
+NOT different:130,8
+NOT shared:form,8
+NOT shared:flying,8
+NOT different:54,8
+NOT shared:1993apr14,8
+NOT shared:1993apr16,8
+NOT shared:1993apr18,8
+NOT shared:1993apr20,8
+NOT shared:1993apr5,8
+NOT different:netters,8
+NOT different:nhl,8
+NOT shared:forced,8
+NOT different:trip,8
+NOT different:div,8
+NOT different:document,8
+NOT different:suggestions,8
+NOT different:suggests,8
+NOT shared:dogs,8
+NOT different:486,8
+NOT different:approach,8
+different:writes,8
+NOT shared:07,8
+NOT shared:11,8
+NOT different:dean,8
+NOT different:deaths,8
+NOT different:decent,8
+NOT shared:business,8
+NOT different:wild,8
+NOT different:wins,8
+NOT different:37,8
+NOT shared:died,8
+NOT different:industry,8
+NOT different:speeds,8
+NOT different:actual,8
+NOT different:ad,8
+NOT different:84,8
+NOT different:86,8
+NOT different:88,8
+different:team,8
+NOT different:speech,8
+NOT different:hd,8
+NOT different:heads,8
+NOT different:henry,8
+NOT different:hewlett,8
+NOT different:load,8
+NOT different:references,8
+NOT different:disks,8
+NOT shared:files,8
+NOT shared:doctors,8
+NOT different:account,8
+NOT shared:explanation,8
+NOT different:staff,8
+NOT different:stage,8
+NOT different:standards,8
+NOT shared:exact,8
+NOT shared:poster,8
+NOT shared:changing,8
+NOT shared:presence,8
+NOT different:94,8
+NOT different:ability,8
+NOT different:stars,8
+NOT shared:fail,8
+NOT shared:fall,8
+NOT different:noticed,8
+NOT different:77,8
+NOT different:depth,8
+shared:apple,8
+shared:jesus,8
+NOT different:annoying,8
+NOT different:recommend,8
+NOT shared:person,8
+NOT shared:performance,8
+NOT different:develop,8
+NOT shared:duty,8
+NOT shared:earth,8
+NOT different:officers,8
+NOT different:ap,8
+NOT different:apc,8
+NOT different:americans,8
+NOT different:amp,8
+NOT different:angeles,8
+NOT shared:authorities,8
+NOT shared:background,8
+NOT different:established,8
+NOT different:europe,8
+NOT different:sad,8
+NOT different:er,8
+NOT different:coast,8
+NOT shared:sf,8
+NOT different:utility,8
+shared:baseball,8
+NOT different:answers,8
+NOT different:id,8
+NOT shared:editor,8
+NOT different:xt,8
+NOT shared:plenty,8
+NOT different:depends,8
+NOT shared:ee,7
+shared:players,7
+shared:play,7
+NOT different:animal,7
+NOT different:suffer,7
+NOT different:impossible,7
+NOT different:importance,7
+NOT shared:european,7
+NOT different:deserve,7
+NOT different:died,7
+NOT different:liberty,7
+NOT different:tough,7
+NOT different:touch,7
+NOT different:dept,7
+NOT different:nyx,7
+NOT shared:et,7
+NOT different:status,7
+NOT different:huh,7
+NOT different:huge,7
+NOT different:hq,7
+NOT different:hour,7
+NOT different:hot,7
+NOT different:ah,7
+shared:thanks,7
+NOT different:reduce,7
+NOT different:developed,7
+NOT different:determine,7
+NOT different:relatively,7
+NOT different:relations,7
+NOT different:registration,7
+NOT different:diego,7
+NOT different:red,7
+NOT different:ohio,7
+NOT different:implemented,7
+NOT different:holy,7
+NOT different:hole,7
+NOT different:hitting,7
+NOT different:default,7
+NOT shared:post,7
+NOT shared:possibly,7
+NOT shared:positions,7
+NOT different:translation,7
+NOT different:tradition,7
+NOT different:device,7
+NOT different:witnesses,7
+NOT different:wise,7
+NOT different:history,7
+NOT shared:extended,7
+NOT shared:expressed,7
+NOT different:activity,7
+NOT different:affect,7
+NOT different:reported,7
+NOT different:replace,7
+NOT different:digital,7
+NOT different:advice,7
+NOT different:ab,7
+NOT different:95,7
+different:nhl,7
+NOT shared:double,7
+NOT different:indicate,7
+NOT different:incorrect,7
+NOT different:improve,7
+NOT different:highly,7
+NOT different:78,7
+NOT different:notion,7
+NOT different:norman,7
+NOT different:accident,7
+NOT shared:produced,7
+NOT shared:proceeded,7
+NOT different:displays,7
+NOT shared:pass,7
+NOT different:reflect,7
+NOT different:helps,7
+NOT different:heaven,7
+NOT different:hasn,7
+NOT different:harris,7
+NOT different:73,7
+NOT shared:discussed,7
+NOT shared:finger,7
+NOT different:59,7
+NOT shared:18,7
+NOT shared:04,7
+NOT different:applies,7
+NOT different:lose,7
+NOT shared:protect,7
+NOT shared:programming,7
+NOT different:rely,7
+NOT different:repeat,7
+NOT different:removed,7
+NOT shared:president,7
+NOT different:december,7
+NOT different:62,7
+NOT different:spirit,7
+NOT different:spent,7
+NOT different:handle,7
+NOT shared:fit,7
+NOT different:informatik,7
+NOT shared:didn,7
+NOT shared:1990,7
+NOT different:wings,7
+NOT different:wide,7
+NOT different:reach,7
+NOT shared:cheaper,7
+NOT different:legally,7
+NOT different:davis,7
+NOT different:harder,7
+NOT different:spec,7
+NOT shared:30,7
+NOT shared:24,7
+NOT shared:21,7
+NOT different:1000,7
+NOT different:1993apr16,7
+NOT different:1993apr13,7
+NOT different:1990,7
+NOT shared:detailed,7
+NOT different:respond,7
+NOT different:located,7
+NOT different:turns,7
+NOT shared:braves,7
+NOT different:curious,7
+NOT shared:professional,7
+NOT different:armed,7
+NOT different:arm,7
+NOT different:arizona,7
+NOT different:150,7
+NOT shared:generation,7
+NOT different:granted,7
+NOT different:gonna,7
+NOT different:interface,7
+NOT different:intel,7
+NOT different:insurance,7
+NOT different:instructions,7
+NOT different:weapon,7
+NOT different:draft,7
+NOT different:doug,7
+NOT different:quote,7
+NOT different:nc,7
+NOT different:german,7
+NOT shared:deny,7
+NOT different:slot,7
+NOT different:opposed,7
+NOT different:associated,7
+NOT different:04,7
+NOT different:01,7
+NOT shared:ya,7
+NOT different:gay,7
+NOT different:weird,7
+NOT different:week,7
+NOT different:na,7
+NOT different:multi,7
+NOT different:crimes,7
+NOT different:represent,7
+NOT different:daily,7
+NOT shared:reasoning,7
+NOT shared:read,7
+NOT different:operating,7
+NOT different:opening,7
+NOT different:involve,7
+NOT shared:72,7
+NOT shared:71,7
+NOT shared:70,7
+NOT shared:617,7
+NOT different:coverage,7
+NOT different:cover,7
+NOT different:putting,7
+NOT different:pulled,7
+NOT different:publicly,7
+NOT shared:claimed,7
+NOT different:league,7
+NOT different:review,7
+NOT different:radar,7
+NOT different:furthermore,7
+NOT different:fun,7
+NOT shared:weird,7
+NOT different:overall,7
+NOT different:originally,7
+NOT different:organized,7
+NOT shared:93,7
+NOT shared:deal,7
+NOT shared:damn,7
+NOT different:packard,7
+NOT different:ave,7
+NOT different:controlled,7
+NOT different:responsibility,7
+NOT different:crazy,7
+NOT different:automatic,7
+NOT different:authorities,7
+NOT different:author,7
+NOT different:austin,7
+NOT different:showing,7
+NOT different:bar,7
+NOT different:oregon,7
+NOT shared:warrant,7
+NOT shared:want,7
+NOT different:signals,7
+NOT shared:humans,7
+NOT different:friends,7
+NOT shared:ability,7
+NOT different:movement,7
+NOT different:bc,7
+NOT different:batf,7
+NOT different:basis,7
+NOT different:package,7
+NOT different:larry,7
+NOT different:labs,7
+NOT shared:newspaper,7
+NOT different:unc,7
+NOT different:unable,7
+NOT different:ultra,7
+NOT shared:voice,7
+NOT shared:virtual,7
+NOT different:forgot,7
+NOT shared:usa,7
+NOT shared:unknown,7
+NOT different:began,7
+NOT shared:roads,7
+NOT different:duke,7
+NOT different:connected,7
+NOT shared:richard,7
+NOT different:proud,7
+NOT different:cool,7
+NOT different:taxes,7
+NOT different:wayne,7
+NOT different:watch,7
+NOT different:waste,7
+NOT shared:useless,7
+NOT different:machines,7
+NOT different:computing,7
+NOT different:edition,7
+NOT shared:montreal,7
+NOT shared:month,7
+NOT shared:resistance,7
+NOT different:ps,7
+NOT different:shift,7
+NOT different:panel,7
+NOT different:believed,7
+NOT different:behavior,7
+NOT shared:inside,7
+NOT different:offensive,7
+NOT different:offense,7
+NOT different:odd,7
+NOT different:beginning,7
+NOT different:parties,7
+NOT shared:udel,7
+NOT different:principles,7
+NOT different:throw,7
+NOT different:efforts,7
+NOT different:promise,7
+NOT different:programmer,7
+NOT shared:roll,7
+NOT different:conflict,7
+NOT different:conditions,7
+NOT different:occupied,7
+NOT different:montreal,7
+NOT different:moment,7
+NOT different:bmw,7
+NOT different:block,7
+NOT different:jew,7
+NOT different:jersey,7
+NOT different:item,7
+NOT different:object,7
+NOT different:brother,7
+NOT different:boston,7
+NOT different:bodies,7
+NOT different:focus,7
+NOT different:flying,7
+NOT different:fly,7
+NOT different:flame,7
+NOT shared:isn,7
+NOT different:wanted,7
+NOT different:voltage,7
+NOT different:patrick,7
+NOT shared:create,7
+NOT shared:coverage,7
+NOT shared:council,7
+NOT different:tells,7
+NOT different:built,7
+NOT different:communication,7
+NOT shared:midway,7
+NOT different:employer,7
+NOT shared:basis,7
+NOT different:private,7
+NOT different:bu,7
+NOT different:selling,7
+NOT different:minute,7
+NOT different:fellow,7
+NOT different:feet,7
+NOT shared:keywords,7
+NOT shared:july,7
+NOT different:permission,7
+NOT shared:term,7
+NOT different:cache,7
+NOT different:manner,7
+NOT different:keyboard,7
+NOT shared:complain,7
+NOT shared:community,7
+NOT shared:mind,7
+NOT shared:se,7
+NOT shared:science,7
+NOT different:bush,7
+NOT different:calls,7
+NOT shared:ama,7
+NOT shared:kingdom,7
+NOT shared:kind,7
+NOT different:seeing,7
+NOT different:feeling,7
+NOT different:carrying,7
+NOT different:mil,7
+NOT different:essentially,7
+NOT different:primary,7
+NOT different:familiar,7
+NOT shared:learn,7
+NOT shared:superior,7
+NOT different:cases,7
+NOT different:carter,7
+NOT shared:suggested,7
+NOT shared:sufficient,7
+NOT shared:angeles,7
+NOT different:vision,7
+NOT different:virginia,7
+NOT shared:level,7
+NOT different:charge,7
+NOT different:chapter,7
+NOT different:users,7
+NOT different:mb,7
+NOT different:prb,7
+NOT shared:market,7
+NOT different:sam,7
+NOT different:safe,7
+NOT shared:avoid,7
+NOT different:colostate,7
+NOT different:pitt,7
+NOT shared:stars,7
+NOT shared:living,7
+NOT different:extreme,7
+NOT shared:literature,7
+NOT shared:appear,7
+NOT different:met,7
+NOT different:mention,7
+NOT different:checked,7
+NOT different:tests,7
+NOT different:saturn,7
+NOT different:chief,7
+NOT different:poor,7
+NOT shared:concepts,7
+NOT different:poster,7
+NOT shared:shell,7
+NOT different:useless,7
+NOT different:various,7
+NOT different:clinton,7
+NOT different:coach,7
+NOT different:po,7
+NOT different:explained,7
+NOT different:experts,7
+NOT different:experienced,7
+NOT shared:low,7
+NOT different:mellon,7
+NOT different:explicitly,7
+NOT different:justified,7
+NOT different:jump,7
+NOT different:terrible,7
+NOT different:rz,7
+NOT different:russian,7
+NOT different:exchange,7
+NOT different:cleveland,7
+NOT different:playoff,7
+NOT shared:lord,7
+NOT different:exact,7
+NOT different:russia,7
+NOT shared:managed,7
+NOT different:city,7
+NOT different:citizens,7
+NOT different:players,7
+NOT different:starts,7
+NOT shared:effort,7
+shared:mac,7
+shared:law,7
+NOT different:allowing,7
+NOT different:stratus,7
+NOT different:ignorance,7
+NOT different:identical,7
+NOT different:ideas,7
+NOT different:announced,7
+NOT different:animals,7
+shared:article,6
+shared:christ,6
+shared:christians,6
+NOT different:writer,6
+NOT different:library,6
+NOT different:lewis,6
+NOT different:town,6
+NOT different:description,6
+NOT different:ahead,6
+NOT different:agency,6
+NOT shared:calls,6
+NOT different:refer,6
+NOT different:explanation,6
+NOT different:existing,6
+NOT different:variety,6
+NOT shared:arizona,6
+NOT different:playing,6
+NOT different:russell,6
+NOT different:rush,6
+NOT different:played,6
+shared:cars,6
+NOT different:postings,6
+NOT different:mass,6
+NOT shared:assuming,6
+NOT different:clh,6
+NOT shared:spread,6
+NOT different:pointed,6
+NOT different:sas,6
+NOT different:measure,6
+NOT different:expo,6
+NOT different:released,6
+NOT different:oil,6
+NOT different:students,6
+NOT different:honda,6
+NOT different:wonder,6
+NOT different:treated,6
+NOT different:transmission,6
+NOT different:devices,6
+NOT shared:capable,6
+NOT different:women,6
+different:arab,6
+NOT different:square,6
+NOT different:active,6
+NOT different:plays,6
+NOT different:method,6
+NOT different:mentioned,6
+NOT different:cheaper,6
+NOT shared:confused,6
+NOT different:theory,6
+NOT different:testing,6
+NOT different:actions,6
+NOT shared:patients,6
+NOT different:discussed,6
+NOT different:discovered,6
+NOT different:directory,6
+NOT different:direction,6
+NOT different:learned,6
+NOT different:denver,6
+NOT different:administration,6
+NOT different:pl8,6
+NOT different:matthew,6
+NOT different:sake,6
+NOT different:event,6
+NOT different:colors,6
+NOT different:colorado,6
+NOT different:pixel,6
+NOT different:pitching,6
+NOT different:screen,6
+NOT different:facility,6
+NOT different:eyes,6
+NOT shared:stanford,6
+NOT shared:announced,6
+NOT different:violent,6
+NOT different:changing,6
+NOT different:changes,6
+NOT different:plain,6
+NOT different:adding,6
+NOT shared:familiar,6
+NOT shared:extra,6
+NOT different:stanford,6
+NOT shared:dream,6
+different:nntp,6
+different:israeli,6
+NOT shared:father,6
+NOT different:accepting,6
+NOT shared:prices,6
+NOT different:display,6
+NOT different:lives,6
+NOT different:limits,6
+NOT different:abuse,6
+NOT different:failure,6
+NOT different:fails,6
+NOT different:fail,6
+NOT shared:lead,6
+NOT different:ted,6
+NOT different:technical,6
+NOT different:catch,6
+NOT different:cat,6
+NOT different:cars,6
+NOT shared:corp,6
+NOT different:scored,6
+NOT different:scientists,6
+NOT different:scientist,6
+NOT shared:let,6
+NOT different:equipment,6
+NOT different:equally,6
+NOT different:environment,6
+NOT different:entry,6
+NOT different:enjoy,6
+NOT different:closed,6
+NOT different:previously,6
+NOT different:midway,6
+NOT different:fair,6
+NOT different:heart,6
+NOT shared:domain,6
+NOT different:applications,6
+NOT different:appear,6
+NOT different:75,6
+different:teams,6
+NOT different:ny,6
+NOT different:85,6
+NOT shared:figure,6
+NOT shared:02,6
+NOT different:video,6
+NOT different:picked,6
+NOT different:phoenix,6
+NOT different:pgp,6
+NOT different:career,6
+NOT different:capital,6
+NOT different:canadian,6
+NOT different:seek,6
+NOT different:violence,6
+NOT different:millions,6
+NOT shared:mil,6
+NOT different:community,6
+NOT different:buy,6
+NOT different:telling,6
+NOT different:telephone,6
+NOT different:jr,6
+NOT different:joseph,6
+NOT different:512,6
+NOT different:los,6
+NOT different:650,6
+NOT different:heavy,6
+NOT shared:floor,6
+NOT different:install,6
+NOT different:ins,6
+NOT different:33,6
+NOT different:winning,6
+NOT different:figure,6
+NOT different:field,6
+NOT different:missed,6
+NOT different:seattle,6
+NOT shared:telling,6
+NOT different:cable,6
+NOT different:rates,6
+NOT different:letters,6
+NOT different:letter,6
+NOT different:legal,6
+NOT different:lee,6
+NOT different:dangerous,6
+NOT different:tx,6
+NOT shared:free,6
+NOT different:noise,6
+NOT different:nl,6
+NOT different:nj,6
+NOT different:eric,6
+NOT different:roll,6
+NOT different:market,6
+NOT different:bs,6
+NOT different:path,6
+NOT different:passing,6
+NOT different:filled,6
+NOT different:figures,6
+NOT different:newton,6
+NOT different:42,6
+NOT different:408,6
+NOT different:3d,6
+NOT different:2nd,6
+NOT different:256,6
+NOT different:speaking,6
+NOT different:speak,6
+NOT different:spacecraft,6
+NOT different:guaranteed,6
+NOT different:fit,6
+NOT shared:crime,6
+NOT different:separate,6
+NOT different:bureau,6
+NOT different:committee,6
+NOT different:greek,6
+NOT different:supply,6
+NOT different:1991,6
+NOT different:1989,6
+NOT different:suggested,6
+NOT different:somewhat,6
+NOT different:arms,6
+NOT different:quebec,6
+NOT shared:order,6
+NOT different:resolution,6
+NOT different:reserve,6
+NOT different:location,6
+NOT different:cso,6
+NOT different:arguing,6
+NOT different:145,6
+NOT different:1200,6
+NOT different:components,6
+NOT different:united,6
+NOT shared:batf,6
+NOT different:electronics,6
+NOT different:rules,6
+NOT different:rpi,6
+NOT different:rose,6
+NOT different:root,6
+NOT different:conclusion,6
+NOT different:concept,6
+NOT different:compared,6
+NOT different:followed,6
+NOT different:flat,6
+NOT different:board,6
+NOT different:jewish,6
+NOT different:issues,6
+NOT different:broken,6
+NOT different:british,6
+NOT different:brian,6
+NOT different:bound,6
+NOT different:computers,6
+NOT different:solar,6
+NOT different:sol,6
+NOT different:governments,6
+NOT different:gospel,6
+NOT different:gordon,6
+NOT different:intelligent,6
+NOT different:goals,6
+NOT different:gif,6
+NOT different:options,6
+NOT shared:400,6
+NOT different:radio,6
+NOT shared:saved,6
+NOT different:tie,6
+NOT shared:roger,6
+NOT different:connect,6
+NOT different:consistent,6
+NOT different:obvious,6
+NOT different:floor,6
+NOT different:serve,6
+NOT different:bike,6
+NOT different:bigger,6
+NOT different:bet,6
+NOT different:bell,6
+NOT different:fonts,6
+NOT different:bits,6
+NOT different:bitnet,6
+NOT different:billion,6
+NOT different:dozen,6
+NOT different:double,6
+NOT different:dog,6
+NOT different:crypto,6
+NOT different:reality,6
+NOT different:quoted,6
+NOT different:quickly,6
+NOT shared:dept,6
+NOT shared:definitely,6
+NOT different:sw,6
+NOT different:smart,6
+NOT different:sky,6
+NOT different:option,6
+NOT different:situations,6
+NOT different:wave,6
+NOT different:magic,6
+NOT different:upgrade,6
+NOT different:unlikely,6
+NOT different:ee,6
+NOT different:rm,6
+NOT different:shell,6
+NOT shared:include,6
+NOT different:sitting,6
+NOT different:sites,6
+NOT shared:gonna,6
+NOT different:geneva,6
+NOT different:gee,6
+NOT different:weren,6
+NOT different:n3jxp,6
+NOT different:low,6
+NOT different:rid,6
+NOT different:duty,6
+NOT shared:need,6
+NOT different:protected,6
+NOT different:bear,6
+NOT different:taught,6
+NOT different:tape,6
+NOT different:tank,6
+NOT different:talked,6
+NOT shared:ignore,6
+NOT different:pa,6
+NOT different:forum,6
+NOT different:forces,6
+NOT different:content,6
+NOT different:contained,6
+NOT shared:block,6
+NOT different:drawing,6
+NOT different:dod,6
+NOT different:raised,6
+NOT different:rain,6
+NOT different:operation,6
+NOT different:israel,6
+NOT different:islam,6
+NOT shared:79,6
+NOT different:attacks,6
+NOT different:push,6
+NOT different:purchase,6
+NOT different:pull,6
+NOT different:lead,6
+NOT different:atheists,6
+NOT different:signs,6
+NOT shared:help,6
+NOT different:gap,6
+NOT shared:honest,6
+NOT different:organization,6
+NOT shared:hits,6
+NOT different:fri,6
+NOT shared:version,6
+NOT different:moved,6
+NOT different:late,6
+NOT different:lake,6
+NOT shared:new,6
+NOT different:eastern,6
+NOT different:responses,6
+NOT different:counter,6
+NOT different:craig,6
+NOT different:automatically,6
+NOT different:shut,6
+NOT different:shouldn,6
+NOT different:funding,6
+NOT different:origin,6
+NOT different:motif,6
+NOT different:internal,6
+NOT shared:debate,6
+NOT different:sides,6
+NOT different:shuttle,6
+NOT shared:reply,6
+shared:fact,6
+NOT different:alive,6
+shared:motif,6
+NOT different:destroyed,6
+NOT different:analysis,6
+NOT different:alot,6
+NOT different:anti,6
+NOT different:offers,6
+NOT different:allowed,6
+NOT different:steven,6
+NOT different:anonymous,6
+shared:jews,6
+shared:drive,5
+NOT different:ann,5
+NOT different:stone,5
+NOT different:strange,5
+NOT different:official,5
+NOT different:club,5
+NOT different:chicago,5
+NOT different:police,5
+NOT different:explain,5
+NOT different:expensive,5
+NOT different:expected,5
+NOT different:medical,5
+NOT shared:permanent,5
+NOT different:relationship,5
+NOT different:records,5
+shared:teams,5
+shared:said,5
+shared:price,5
+NOT different:image,5
+NOT different:holding,5
+NOT different:hmm,5
+NOT shared:nose,5
+NOT shared:region,5
+NOT different:countries,5
+NOT different:costs,5
+NOT different:correct,5
+NOT different:corporate,5
+NOT different:understanding,5
+NOT different:audio,5
+NOT different:showed,5
+NOT different:motherboard,5
+NOT shared:david,5
+NOT different:sign,5
+NOT different:sick,5
+NOT different:pain,5
+NOT different:packet,5
+NOT different:avoid,5
+NOT different:involved,5
+NOT shared:having,5
+NOT different:attempt,5
+NOT different:cpu,5
+NOT different:lawrence,5
+NOT different:lying,5
+NOT different:site,5
+NOT different:similarly,5
+NOT different:silly,5
+NOT different:banks,5
+NOT shared:way,5
+NOT different:moving,5
+NOT different:convince,5
+NOT different:convert,5
+NOT different:land,5
+NOT different:umd,5
+NOT different:uh,5
+NOT different:ucsd,5
+NOT different:ucs,5
+NOT different:owner,5
+NOT different:owned,5
+NOT different:freenet,5
+NOT different:forsale,5
+NOT different:format,5
+NOT different:foreign,5
+NOT different:begin,5
+NOT different:providing,5
+NOT different:creating,5
+NOT different:drop,5
+NOT different:total,5
+NOT different:court,5
+NOT different:isc,5
+NOT different:objects,5
+NOT shared:innocent,5
+NOT different:signed,5
+NOT shared:hard,5
+NOT different:genocide,5
+NOT different:open,5
+NOT different:weapons,5
+NOT different:natural,5
+NOT different:muslims,5
+NOT different:lunar,5
+NOT different:mainly,5
+NOT different:provided,5
+NOT different:copy,5
+NOT different:beat,5
+NOT shared:cs,5
+NOT different:shit,5
+NOT different:germany,5
+NOT different:sys,5
+NOT different:surprised,5
+NOT different:assume,5
+NOT different:aspects,5
+NOT different:05,5
+NOT different:03,5
+NOT shared:young,5
+NOT different:skepticism,5
+NOT different:size,5
+NOT different:wasn,5
+NOT different:unlike,5
+NOT different:proof,5
+NOT different:effective,5
+NOT different:rights,5
+NOT different:shipping,5
+NOT different:palestinian,5
+NOT different:bible,5
+NOT different:modified,5
+NOT different:food,5
+NOT different:bob,5
+NOT different:passed,5
+NOT different:bios,5
+NOT shared:track,5
+NOT shared:ohio,5
+NOT different:douglas,5
+NOT different:dollars,5
+NOT different:csd,5
+NOT different:quick,5
+NOT different:near,5
+NOT different:ncsu,5
+NOT different:09,5
+NOT different:books,5
+NOT different:privacy,5
+NOT different:compromise,5
+NOT different:grace,5
+NOT different:installed,5
+NOT different:gods,5
+NOT different:necessary,5
+NOT different:necessarily,5
+NOT different:products,5
+NOT different:production,5
+NOT different:confused,5
+NOT different:obviously,5
+NOT different:obtained,5
+NOT different:server,5
+NOT different:moral,5
+NOT different:moon,5
+NOT shared:general,5
+NOT different:07,5
+NOT different:questions,5
+NOT different:respect,5
+NOT different:resources,5
+NOT different:received,5
+NOT different:argument,5
+NOT different:somebody,5
+NOT shared:models,5
+NOT different:runs,5
+NOT different:bobby,5
+NOT different:month,5
+NOT different:monitor,5
+NOT different:jesus,5
+NOT different:jeff,5
+NOT different:jason,5
+NOT different:walker,5
+NOT different:vote,5
+NOT different:vnews,5
+NOT different:table,5
+NOT different:sending,5
+NOT different:sender,5
+NOT different:building,5
+NOT different:buffalo,5
+NOT different:greg,5
+NOT different:green,5
+NOT different:1993apr17,5
+NOT different:1987,5
+NOT different:1982,5
+NOT different:super,5
+NOT different:suitable,5
+NOT different:gone,5
+NOT different:engineer,5
+NOT different:march,5
+NOT different:marc,5
+NOT different:map,5
+NOT shared:sake,5
+NOT different:pro,5
+NOT different:brain,5
+NOT different:newsreader,5
+NOT different:newsgroups,5
+NOT different:newsgroup,5
+NOT different:1st,5
+NOT different:speaker,5
+NOT different:ground,5
+NOT different:fixed,5
+NOT different:finding,5
+NOT different:takes,5
+NOT different:fidonet,5
+NOT different:mode,5
+NOT different:mo,5
+NOT different:mistake,5
+NOT different:serial,5
+NOT different:secret,5
+NOT different:search,5
+NOT different:personally,5
+NOT different:permanent,5
+NOT different:perform,5
+NOT different:reaction,5
+NOT different:rd,5
+NOT different:discussing,5
+NOT different:daniel,5
+NOT different:52,5
+NOT different:commercial,5
+NOT different:500,5
+NOT different:49,5
+NOT different:66,5
+NOT different:sport,5
+NOT different:split,5
+NOT different:spend,5
+NOT different:happening,5
+NOT different:handling,5
+NOT different:input,5
+NOT different:initial,5
+NOT different:info,5
+NOT different:south,5
+NOT different:sounds,5
+NOT different:soul,5
+NOT different:winnipeg,5
+NOT different:readers,5
+NOT different:manual,5
+NOT different:kid,5
+NOT different:keys,5
+NOT shared:colors,5
+NOT different:tin,5
+NOT different:rocket,5
+NOT different:present,5
+NOT different:tel,5
+NOT different:judge,5
+NOT different:twice,5
+NOT different:london,5
+NOT different:logical,5
+NOT different:remote,5
+NOT different:trouble,5
+NOT different:types,5
+NOT different:dealing,5
+NOT different:comment,5
+NOT different:command,5
+NOT different:previous,5
+NOT different:prevent,5
+NOT different:appears,5
+NOT different:76,5
+NOT different:92,5
+NOT shared:doesn,5
+NOT shared:14,5
+NOT different:appropriate,5
+NOT different:join,5
+NOT different:johnson,5
+NOT different:physical,5
+NOT different:car,5
+NOT different:caps,5
+NOT different:section,5
+NOT different:noted,5
+NOT shared:printer,5
+NOT different:disk,5
+NOT different:reports,5
+NOT different:referring,5
+NOT different:loaded,5
+NOT different:link,5
+NOT different:decision,5
+NOT different:acceptable,5
+NOT different:absolute,5
+NOT different:helpful,5
+NOT different:technologies,5
+NOT different:team,5
+NOT different:cold,5
+NOT different:escrow,5
+NOT different:era,5
+NOT different:caused,5
+NOT different:caught,5
+NOT different:carefully,5
+NOT different:members,5
+NOT different:faq,5
+NOT different:scsi,5
+NOT different:channel,5
+NOT different:changed,5
+NOT different:chances,5
+NOT different:held,5
+NOT different:strongly,5
+NOT different:9760,5
+different:chip,5
+NOT different:includes,5
+NOT different:80,5
+NOT different:notes,5
+NOT different:clear,5
+NOT different:claims,5
+NOT different:excellent,5
+NOT different:decided,5
+NOT different:decide,5
+NOT different:directly,5
+NOT different:digex,5
+NOT different:differences,5
+NOT different:deny,5
+NOT different:admit,5
+NOT different:usual,5
+NOT different:pray,5
+NOT different:everybody,5
+NOT different:pin,5
+NOT different:facilities,5
+NOT different:centre,5
+NOT different:adams,5
+NOT different:definition,5
+NOT different:regardless,5
+NOT different:regarding,5
+NOT different:developing,5
+NOT shared:cambridge,5
+NOT different:wisdom,5
+different:bible,5
+NOT different:al,5
+NOT different:activities,5
+NOT different:extra,5
+NOT different:expressed,5
+NOT different:plenty,5
+NOT different:thank,5
+NOT different:save,5
+NOT different:choice,5
+NOT different:alternative,5
+NOT different:des,5
+NOT shared:entirely,5
+NOT different:stephen,5
+NOT different:humans,5
+NOT different:agreed,5
+shared:window,5
+NOT different:turbo,5
+NOT different:reference,5
+NOT different:rutgers,5
+NOT different:port,5
+NOT different:popular,5
+NOT different:chosen,5
+NOT different:schools,5
+NOT different:evil,5
+NOT different:pop,5
+NOT different:eat,5
+NOT different:zone,5
+NOT different:xlib,5
+shared:people,5
+shared:nasa,5
+shared:mit,5
+NOT shared:drugs,5
+NOT different:successful,5
+NOT different:style,5
+NOT different:stupid,5
+NOT different:recommended,5
+NOT shared:point,5
+NOT different:limit,5
+NOT different:states,5
+NOT different:starting,5
+NOT different:andy,5
+NOT different:zip,4
+NOT different:yeah,4
+NOT different:stopped,4
+NOT different:management,4
+NOT different:street,4
+NOT different:college,4
+NOT different:practice,4
+NOT different:powerful,4
+NOT different:potential,4
+NOT different:materials,4
+NOT different:project,4
+NOT different:congress,4
+NOT different:condition,4
+NOT different:concerned,4
+NOT different:prior,4
+NOT different:complex,4
+NOT different:stats,4
+NOT different:imho,4
+shared:church,4
+NOT different:ignorant,4
+NOT different:ide,4
+NOT different:complete,4
+NOT different:complain,4
+NOT different:client,4
+NOT different:clean,4
+NOT different:vancouver,4
+NOT different:population,4
+NOT different:mailing,4
+NOT different:continue,4
+NOT different:constitution,4
+NOT different:constant,4
+NOT different:spring,4
+NOT different:spread,4
+NOT different:apart,4
+NOT different:important,4
+NOT different:step,4
+NOT different:cis,4
+NOT different:cheers,4
+NOT different:checking,4
+NOT different:meg,4
+NOT different:medicine,4
+NOT different:md,4
+NOT different:understood,4
+NOT different:contrary,4
+NOT different:provide,4
+NOT different:proven,4
+NOT different:protection,4
+NOT shared:better,4
+NOT different:specs,4
+NOT different:america,4
+NOT different:amendment,4
+NOT different:ontario,4
+NOT different:student,4
+NOT different:hockey,4
+NOT different:stand,4
+NOT different:happen,4
+NOT different:inside,4
+NOT different:specific,4
+NOT different:health,4
+NOT different:hate,4
+NOT different:majority,4
+NOT different:points,4
+NOT shared:standard,4
+NOT different:loss,4
+NOT different:published,4
+NOT different:count,4
+NOT different:pittsburgh,4
+NOT different:memory,4
+NOT different:central,4
+NOT different:cut,4
+NOT different:criminal,4
+NOT different:ready,4
+NOT different:race,4
+NOT different:guest,4
+NOT different:superior,4
+NOT different:sunday,4
+shared:policy,4
+NOT different:okay,4
+NOT different:office,4
+shared:org,4
+NOT different:cb,4
+NOT different:catholic,4
+NOT different:carleton,4
+NOT different:minimum,4
+NOT different:receiving,4
+NOT different:ray,4
+NOT different:damage,4
+NOT different:reasoning,4
+NOT different:tv,4
+NOT different:looks,4
+NOT different:login,4
+NOT different:logic,4
+NOT different:recognize,4
+NOT different:pick,4
+NOT different:physics,4
+NOT different:graphics,4
+NOT different:intellect,4
+shared:use,4
+shared:ted,4
+shared:taught,4
+NOT different:southern,4
+NOT different:sources,4
+NOT different:source,4
+NOT different:hardware,4
+NOT different:switch,4
+NOT different:sweden,4
+NOT different:surrender,4
+NOT different:smith,4
+shared:watch,4
+NOT different:capable,4
+NOT different:canada,4
+NOT different:cambridge,4
+NOT different:view,4
+NOT different:vice,4
+NOT different:dec,4
+NOT different:dear,4
+NOT different:reasonable,4
+NOT different:tried,4
+NOT different:perfectly,4
+NOT different:accounts,4
+NOT different:according,4
+NOT different:worked,4
+NOT different:goal,4
+NOT different:glad,4
+NOT shared:going,4
+NOT different:business,4
+NOT different:minutes,4
+NOT different:defined,4
+NOT shared:possible,4
+NOT different:lived,4
+NOT different:budget,4
+NOT different:btw,4
+NOT different:brown,4
+NOT shared:time,4
+NOT different:penalty,4
+NOT different:described,4
+NOT different:record,4
+NOT different:despite,4
+NOT different:designed,4
+NOT different:tu,4
+NOT different:suppose,4
+NOT different:slightly,4
+NOT different:gas,4
+NOT different:george,4
+NOT different:gave,4
+NOT different:action,4
+NOT different:acns,4
+NOT different:pc,4
+NOT different:break,4
+NOT different:book,4
+NOT shared:totally,4
+NOT different:mot,4
+NOT different:traffic,4
+NOT shared:people,4
+NOT different:relevant,4
+NOT different:related,4
+NOT different:regular,4
+NOT different:friendly,4
+NOT different:single,4
+NOT different:silver,4
+NOT different:function,4
+NOT different:fully,4
+NOT shared:phoenix,4
+NOT different:light,4
+NOT different:discussion,4
+NOT shared:originator,4
+NOT different:doctor,4
+NOT different:discuss,4
+NOT different:disclaimer,4
+NOT different:disagree,4
+NOT different:learn,4
+NOT different:sex,4
+NOT different:setup,4
+NOT different:setting,4
+different:playing,4
+different:passing,4
+NOT different:accepted,4
+different:host,4
+NOT different:sig,4
+NOT different:park,4
+NOT different:biggest,4
+NOT different:biblical,4
+NOT different:modern,4
+NOT different:request,4
+NOT different:required,4
+NOT different:fine,4
+NOT different:90,4
+NOT different:arab,4
+NOT different:april,4
+NOT different:nuclear,4
+NOT different:nsa,4
+different:speaking,4
+different:rangers,4
+NOT different:shall,4
+NOT different:leave,4
+NOT different:basically,4
+NOT different:mouth,4
+NOT different:mountain,4
+NOT different:baseball,4
+NOT different:drivers,4
+NOT different:topic,4
+NOT different:joe,4
+NOT different:apply,4
+NOT different:objective,4
+NOT different:follows,4
+NOT different:following,4
+NOT different:florida,4
+NOT different:flames,4
+NOT different:firearms,4
+NOT different:require,4
+NOT different:ban,4
+NOT different:page,4
+NOT different:auto,4
+NOT different:australia,4
+NOT different:ed,4
+NOT different:easy,4
+NOT different:responsible,4
+NOT different:false,4
+NOT different:53,4
+NOT different:48,4
+NOT different:43,4
+NOT different:600,4
+NOT different:60,4
+NOT different:tend,4
+NOT different:sell,4
+NOT different:file,4
+NOT different:sequence,4
+NOT different:education,4
+NOT different:rochester,4
+NOT different:easier,4
+NOT different:language,4
+NOT different:lack,4
+NOT different:laboratory,4
+NOT different:aware,4
+NOT different:mother,4
+NOT different:athos,4
+NOT different:atheist,4
+NOT different:38,4
+NOT different:36,4
+NOT different:34,4
+NOT different:william,4
+NOT shared:know,4
+NOT different:features,4
+NOT different:favorite,4
+NOT different:fault,4
+NOT different:nations,4
+NOT different:muslim,4
+NOT different:music,4
+NOT shared:com,4
+NOT different:error,4
+NOT different:encryption,4
+NOT different:ron,4
+NOT different:justify,4
+NOT different:300,4
+NOT different:250,4
+NOT different:241,4
+NOT different:200,4
+NOT different:nice,4
+NOT different:failed,4
+NOT different:teams,4
+NOT different:score,4
+NOT different:fans,4
+NOT different:se,4
+NOT different:extent,4
+NOT different:18,4
+NOT different:13,4
+NOT different:1993apr5,4
+NOT different:1993apr20,4
+NOT different:scheme,4
+NOT different:sat,4
+NOT different:experiment,4
+NOT shared:work,4
+NOT different:attention,4
+NOT different:wheel,4
+NOT different:west,4
+NOT different:assuming,4
+NOT different:eventually,4
+NOT different:european,4
+NOT different:eternal,4
+NOT different:equivalent,4
+NOT different:equal,4
+NOT different:entirely,4
+NOT different:entire,4
+NOT different:enter,4
+NOT different:killed,4
+NOT shared:comes,4
+NOT different:association,4
+NOT different:ass,4
+NOT different:needed,4
+NOT different:arguments,4
+NOT different:expansion,4
+NOT different:excuse,4
+NOT different:matters,4
+NOT different:press,4
+NOT different:math,4
+NOT shared:enjoy,4
+NOT shared:employer,4
+NOT different:ii,4
+NOT different:worry,4
+shared:blood,4
+shared:believe,4
+NOT different:storage,3
+shared:archive,3
+shared:argic,3
+NOT different:worse,3
+NOT different:worth,3
+shared:1993,3
+shared:broke,3
+shared:carry,3
+shared:carrying,3
+NOT different:su,3
+NOT different:iastate,3
+NOT different:manager,3
+NOT different:president,3
+NOT different:pressure,3
+NOT different:price,3
+shared:cost,3
+shared:condition,3
+shared:computers,3
+shared:clinton,3
+shared:classified,3
+NOT different:igc,3
+NOT different:ice,3
+NOT different:completely,3
+NOT different:church,3
+NOT different:va,3
+NOT different:main,3
+NOT different:universe,3
+NOT different:univ,3
+NOT different:strong,3
+shared:kind,3
+shared:killed,3
+NOT different:job,3
+NOT different:scott,3
+NOT different:sea,3
+NOT different:eye,3
+NOT different:argue,3
+NOT different:aren,3
+NOT different:areas,3
+NOT different:12,3
+NOT different:texas,3
+NOT shared:make,3
+NOT different:kept,3
+NOT different:keith,3
+NOT different:keeps,3
+NOT different:welcome,3
+NOT different:opinions,3
+NOT different:opinion,3
+NOT different:text,3
+NOT different:window,3
+NOT different:56,3
+NOT different:federal,3
+NOT different:fear,3
+NOT different:fax,3
+NOT different:family,3
+NOT different:atheism,3
+NOT different:names,3
+NOT different:multiple,3
+NOT different:role,3
+NOT different:running,3
+NOT different:round,3
+NOT different:art,3
+NOT shared:writes,3
+NOT shared:world,3
+NOT shared:nntp,3
+NOT different:laws,3
+NOT different:du,3
+NOT different:fall,3
+NOT different:fairly,3
+NOT different:47,3
+NOT different:46,3
+NOT different:45,3
+different:weak,3
+NOT different:electrical,3
+NOT different:effect,3
+NOT different:risk,3
+NOT different:early,3
+NOT different:attack,3
+NOT different:att,3
+NOT different:thinking,3
+NOT different:law,3
+NOT shared:christopher,3
+NOT different:took,3
+NOT different:season,3
+NOT different:fast,3
+NOT different:far,3
+NOT different:appreciate,3
+NOT different:applied,3
+different:tired,3
+NOT different:follow,3
+NOT different:fix,3
+NOT different:band,3
+NOT different:au,3
+NOT different:os,3
+NOT different:lab,3
+NOT different:ecn,3
+NOT different:dr,3
+NOT different:response,3
+NOT different:led,3
+NOT different:finally,3
+NOT different:taken,3
+NOT different:91,3
+NOT different:nt,3
+NOT different:notice,3
+NOT different:northern,3
+different:riding,3
+NOT different:weak,3
+NOT different:water,3
+NOT different:ms,3
+NOT different:driving,3
+NOT different:drives,3
+NOT different:drawn,3
+NOT different:mon,3
+NOT different:obtain,3
+NOT different:accept,3
 different:mac,3
-different:just,3
-shared:understanding,3
-shared:years,3
-shared:wrong,3
-shared:health,3
-shared:willing,3
-shared:evidence,3
-shared:express,3
-shared:fairly,3
-shared:weapons,3
-shared:change,3
-shared:center,3
-shared:usa,3
-shared:uses,3
-shared:uucp,3
-shared:form,3
-shared:final,3
-shared:finally,3
-shared:faith,3
-shared:taking,3
-shared:george,3
-shared:suggestions,3
-shared:gov,3
-shared:case,3
-shared:check,3
-shared:obviously,3
-shared:oh,3
-different:time,3
-shared:wait,3
-shared:mind,3
-shared:necessarily,3
-shared:necessary,3
-shared:users,3
+different:keys,3
+different:jesus,3
+different:floppy,3
+different:death,3
+NOT different:shows,3
+NOT different:blind,3
+NOT different:boards,3
+NOT different:benefit,3
+NOT different:belief,3
+NOT different:rick,3
+NOT different:rich,3
+NOT different:requirements,3
+NOT different:freedom,3
+NOT different:forward,3
+NOT different:forget,3
+different:clh,3
+different:christianity,3
+NOT different:sit,3
+NOT different:sin,3
+NOT different:simply,3
+NOT different:future,3
+NOT different:international,3
+NOT different:trade,3
+NOT different:religious,3
+NOT shared:outside,3
+NOT different:division,3
+NOT different:replaced,3
+NOT different:treatment,3
+NOT different:supposed,3
+NOT different:slow,3
+NOT shared:good,3
+NOT different:generally,3
+NOT different:surface,3
+NOT different:israeli,3
+NOT different:interpretation,3
+NOT different:acts,3
+NOT different:acs,3
+NOT different:peace,3
+NOT different:paying,3
+NOT different:bring,3
+NOT different:born,3
+NOT different:monitors,3
+NOT different:regards,3
+NOT different:shown,3
+NOT different:bus,3
+NOT different:model,3
+NOT different:mit,3
+NOT shared:think,3
+NOT different:definitely,3
+NOT different:listen,3
+NOT different:truly,3
+NOT different:brought,3
+NOT different:wait,3
+NOT different:wa,3
+NOT different:volume,3
+NOT different:vms,3
+NOT different:lies,3
+NOT different:depending,3
+NOT different:religions,3
+NOT different:design,3
+NOT different:trial,3
+NOT different:uchicago,3
+NOT different:typical,3
+NOT different:type,3
+NOT different:performance,3
+NOT different:added,3
+NOT different:add,3
+NOT different:wish,3
+different:cache,3
+different:budget,3
+different:athos,3
+different:atheists,3
+NOT different:god,3
+NOT different:giving,3
+NOT different:gets,3
+NOT different:perfect,3
+shared:universe,3
+shared:turkish,3
+shared:scoring,3
+NOT different:hardly,3
+NOT different:suspect,3
+different:armenian,3
+shared:year,3
+NOT different:algorithm,3
+NOT different:air,3
+NOT different:age,3
+shared:words,3
+shared:wings,3
+shared:wanted,3
+shared:vms,3
+shared:useless,3
+NOT different:cards,3
+NOT different:carry,3
+NOT different:views,3
+NOT different:miller,3
+NOT different:miles,3
+NOT different:mike,3
+NOT different:recent,3
+NOT different:rec,3
+NOT different:random,3
+NOT different:local,3
+NOT different:dan,3
+NOT different:lord,3
+NOT different:looked,3
+NOT different:picture,3
+NOT different:son,3
+NOT different:soldiers,3
+NOT different:interesting,3
+NOT different:criminals,3
+NOT different:cwru,3
+NOT shared:really,3
+NOT different:society,3
+NOT different:groups,3
+shared:religion,3
+shared:recommended,3
+shared:recently,3
+shared:program,3
+NOT different:ones,3
+NOT different:offer,3
+NOT different:allow,3
+NOT different:love,3
+NOT different:cd,3
+NOT different:causes,3
+NOT different:cause,3
+NOT different:choose,3
+NOT different:chips,3
+NOT different:ch,3
+NOT different:microsoft,3
+NOT different:michigan,3
+NOT different:mhz,3
+NOT different:cheap,3
+NOT different:create,3
+NOT different:purpose,3
+NOT different:couple,3
+NOT different:country,3
+NOT different:uni,3
+NOT different:unfortunately,3
+NOT different:planned,3
+NOT different:planet,3
+NOT different:certain,3
+shared:ncsu,3
+shared:moral,3
+shared:matter,3
+shared:leafs,3
+NOT different:stuck,3
+NOT different:spot,3
+NOT different:happy,3
+NOT different:happened,3
+shared:orbit,3
+shared:offer,3
 shared:ny,3
-shared:original,3
-shared:parts,3
-shared:particularly,3
-shared:application,3
-shared:appropriate,3
-different:say,3
-shared:ok,3
-different:said,3
-different:reports,3
-different:reply,3
-shared:act,3
-shared:50,2
-shared:ability,2
-shared:allow,2
-shared:anti,2
-different:religion,2
-different:quick,2
-different:right,2
-different:richard,2
-different:results,2
-different:safe,2
-different:shipping,2
-shared:assume,2
-shared:ask,2
-shared:1993,2
-shared:11,2
-different:wish,2
-shared:29,2
-shared:27,2
-shared:memory,2
-shared:military,2
-shared:ms,2
-shared:mr,2
-shared:netcom,2
-shared:note,2
-shared:normal,2
-shared:newsreader,2
-shared:network,2
-shared:ohio,2
-shared:office,2
-shared:offer,2
-shared:ones,2
-different:today,2
-shared:00,2
-different:value,2
-shared:various,2
-shared:uunet,2
-shared:views,2
-shared:fan,2
-shared:fine,2
-shared:figure,2
-shared:freedom,2
-shared:following,2
-shared:germany,2
-shared:friend,2
-shared:talking,2
-shared:takes,2
-shared:suspect,2
-shared:sun,2
-shared:terms,2
-shared:term,2
-shared:tel,2
-shared:technology,2
-shared:thinking,2
-shared:theory,2
-shared:thank,2
-shared:text,2
-shared:test,2
-shared:total,2
-shared:today,2
-shared:got,2
-shared:giving,2
-shared:given,2
-shared:gets,2
-shared:ca,2
-shared:buy,2
-shared:business,2
-shared:caused,2
-shared:cases,2
-different:info,2
+NOT different:included,3
+NOT different:include,3
+NOT different:hi,3
+NOT different:hey,3
+NOT different:hello,3
+shared:kid,3
+shared:keith,3
+NOT different:anymore,3
+NOT different:announcement,3
+shared:islam,3
+shared:file,3
+shared:exists,3
+NOT different:hopefully,3
+NOT different:proper,3
+NOT different:player,3
+NOT different:properly,3
+NOT different:proposed,3
+NOT different:harvard,3
+NOT different:specifically,3
+NOT shared:don,3
+shared:need,3
+NOT different:committed,3
+NOT different:york,3
+shared:american,3
+NOT different:managed,3
+NOT different:columbia,3
+NOT different:color,3
+NOT different:posted,3
+NOT different:usc,3
+NOT different:clock,3
+NOT different:clipper,3
+NOT different:programs,3
+NOT different:compatible,3
+NOT different:hours,3
+NOT different:imply,3
+NOT different:illinois,3
+shared:crime,3
+NOT different:sale,3
+NOT different:kill,3
+NOT different:02,3
+NOT shared:x11,3
+NOT different:orbit,3
+NOT different:army,3
+NOT different:existence,3
+NOT different:exist,3
+NOT different:apparent,3
+NOT different:closer,3
+NOT different:user,3
+NOT different:usenet,3
+NOT different:manufacturers,3
+NOT different:companies,3
+NOT different:comp,3
+NOT different:communications,3
+different:ones,2
+shared:agreement,2
+NOT different:actually,2
+NOT different:1993apr15,2
+NOT different:1992,2
+NOT different:navy,2
+NOT different:test,2
+NOT different:simple,2
+NOT different:sorry,2
+NOT different:experience,2
+NOT different:soon,2
+NOT different:keeping,2
+NOT different:justice,2
+NOT different:game,2
+NOT different:29,2
+NOT different:sure,2
+NOT different:27,2
+shared:500,2
+different:guns,2
+NOT different:21,2
+shared:advance,2
+NOT different:solution,2
+different:sequence,2
+NOT different:normal,2
+shared:unable,2
+different:graphics,2
+shared:plenty,2
+different:moon,2
+shared:acs,2
+different:deleted,2
+NOT different:utexas,2
+NOT different:code,2
+NOT different:cmu,2
+NOT different:fact,2
+NOT different:network,2
+different:going,2
+NOT different:400,2
+NOT different:comes,2
+NOT different:com,2
+NOT different:process,2
+NOT different:comments,2
+NOT different:coming,2
+NOT different:39,2
+NOT different:prefer,2
+NOT different:possibly,2
+NOT different:useful,2
+NOT different:35,2
+different:dare,2
+NOT shared:article,2
+shared:weight,2
+NOT different:program,2
+NOT different:produce,2
+NOT different:windows,2
+NOT different:willing,2
+NOT different:mark,2
+NOT different:clearly,2
+NOT different:clayton,2
+NOT different:social,2
+different:misc,2
+NOT different:policy,2
+different:3d,2
+NOT different:goes,2
+NOT different:valid,2
+NOT different:uunet,2
+NOT different:uucp,2
+NOT different:mail,2
+NOT different:fan,2
+NOT different:context,2
+NOT different:faith,2
+NOT different:considering,2
+NOT different:44,2
+NOT different:fred,2
+different:year,2
+NOT different:act,2
+NOT different:ago,2
+different:matt,2
+NOT different:play,2
+different:witness,2
+NOT different:member,2
+NOT different:meeting,2
+NOT different:media,2
+NOT different:meant,2
+NOT different:uk,2
+NOT different:friend,2
+different:wiretap,2
+NOT different:prove,2
+NOT different:given,2
+different:window,2
+NOT different:major,2
+NOT different:christianity,2
+NOT different:christ,2
+different:win,2
+NOT different:getting,2
+NOT different:systems,2
+different:replaced,2
+different:foreign,2
+NOT different:force,2
+NOT different:lost,2
+different:arguments,2
 different:life,2
-different:let,2
-different:legal,2
-different:make,2
-shared:certainly,2
-shared:guess,2
-shared:group,2
-shared:example,2
-shared:expressed,2
-shared:explain,2
-shared:week,2
-shared:watch,2
-shared:wasn,2
-shared:washington,2
-shared:wondering,2
-shared:west,2
-shared:write,2
-shared:wouldn,2
-shared:works,2
-shared:working,2
-shared:worked,2
-shared:year,2
-shared:yeah,2
-shared:uk,2
-shared:tv,2
-shared:try,2
-shared:unix,2
-shared:univ,2
-shared:haven,2
-shared:hands,2
-shared:guys,2
-shared:having,2
-shared:sources,2
-shared:sort,2
-shared:soon,2
-shared:started,2
-shared:standard,2
-shared:speed,2
-shared:specific,2
-shared:steve,2
-shared:stuff,2
-shared:strong,2
-shared:home,2
-shared:history,2
-shared:higher,2
-shared:hp,2
-shared:instead,2
-shared:included,2
-shared:issue,2
-shared:disclaimer,2
-shared:directly,2
-shared:drivers,2
-shared:driver,2
-shared:doug,2
-shared:dos,2
-different:20,2
-different:apple,2
-different:al,2
-different:based,2
-different:assume,2
-different:april,2
-shared:effective,2
-shared:earlier,2
-shared:eng,2
-shared:involved,2
-shared:send,2
-shared:shows,2
-shared:set,2
-shared:society,2
-shared:small,2
-shared:job,2
-shared:jim,2
-shared:known,2
-shared:knowledge,2
-shared:knew,2
-different:data,2
-different:crime,2
-different:date,2
-shared:designed,2
-shared:die,2
-shared:cleveland,2
-shared:claims,2
-shared:civil,2
-shared:city,2
-shared:cmu,2
-different:drivers,2
-different:drive,2
+NOT different:public,2
+NOT different:cost,2
+NOT different:corp,2
+NOT different:chastity,2
+NOT different:charles,2
+NOT different:character,2
+NOT different:change,2
+NOT different:plan,2
+different:reliable,2
+NOT different:placed,2
+different:firearms,2
+different:241,2
+NOT different:center,2
+different:reduced,2
+NOT different:current,2
+NOT different:cross,2
+NOT different:ra,2
+different:1993apr18,2
+different:rec,2
+NOT different:lower,2
+NOT different:lots,2
+different:vice,2
+NOT different:carnegie,2
+NOT different:mind,2
+different:1993,2
+NOT different:receive,2
+NOT different:recall,2
+NOT different:reasons,2
+NOT different:dead,2
+NOT different:reading,2
+NOT different:rate,2
+NOT different:range,2
+different:ve,2
+different:really,2
+NOT different:gov,2
+NOT different:date,2
+shared:weapons,2
+NOT different:damn,2
+different:bus,2
+different:conclusion,2
+different:build,2
+different:kings,2
+NOT different:card,2
+NOT different:came,2
+different:turned,2
 different:faith,2
-different:fact,2
-different:government,2
-different:help,2
-shared:complete,2
-shared:legal,2
-shared:report,2
-shared:remember,2
-shared:related,2
-shared:running,2
+different:turkish,2
+NOT different:apr,2
+different:kid,2
+different:amounts,2
+NOT different:deal,2
+NOT different:reason,2
+NOT different:realize,2
+NOT different:days,2
+different:broadcast,2
+NOT different:dave,2
+different:primarily,2
+NOT different:california,2
+NOT different:button,2
+NOT different:peter,2
+NOT different:models,2
+NOT different:bunch,2
+NOT different:build,2
+NOT different:department,2
+shared:uucp,2
+NOT different:defense,2
+NOT shared:just,2
+NOT different:tell,2
+NOT different:living,2
+NOT different:live,2
+different:alaska,2
+NOT different:lists,2
+NOT different:listening,2
+NOT different:pat,2
+NOT different:past,2
+NOT different:walk,2
+NOT different:vs,2
+NOT different:voice,2
+different:agreement,2
+shared:utexas,2
+different:jpl,2
+NOT different:deep,2
+NOT different:details,2
+NOT different:tax,2
+NOT different:truth,2
+NOT different:trust,2
+NOT different:pay,2
+NOT different:paul,2
+different:tue,2
+NOT different:talking,2
+NOT different:body,2
+NOT different:shot,2
+NOT different:training,2
+NOT different:short,2
+NOT different:didn,2
+NOT different:development,2
+different:jets,2
+NOT different:likely,2
+NOT different:lights,2
+NOT different:disease,2
+shared:war,2
+NOT different:difficult,2
+different:thanks,2
+different:era,2
+different:islamic,2
+NOT different:pass,2
+NOT different:parts,2
+NOT different:finger,2
+NOT different:berkeley,2
+NOT different:beliefs,2
+NOT different:richard,2
+NOT different:research,2
+NOT different:requires,2
+NOT different:doubt,2
+NOT different:dos,2
+NOT different:final,2
+NOT different:left,2
+NOT different:washington,2
+NOT different:items,2
+NOT different:bbs,2
+NOT different:term,2
+NOT different:issue,2
+NOT different:wants,2
+NOT different:mr,2
+NOT different:based,2
+NOT different:base,2
+NOT different:talk,2
+NOT different:drug,2
+NOT different:driver,2
+NOT different:93,2
+NOT different:toronto,2
+NOT different:tom,2
+NOT different:89,2
+shared:waco,2
+NOT different:away,2
+NOT different:north,2
+shared:urbana,2
+NOT different:available,2
+different:accident,2
+NOT different:outside,2
+NOT different:originator,2
+different:christians,2
+NOT different:economic,2
+different:encrypted,2
+NOT different:return,2
+NOT different:results,2
+NOT different:result,2
+NOT different:rest,2
+different:christian,2
+NOT different:leader,2
+NOT different:thomas,2
+different:chosen,2
+NOT different:ride,2
+different:individuals,2
+NOT different:earlier,2
+NOT different:laboratories,2
+NOT different:motion,2
+NOT different:athena,2
+NOT different:national,2
+NOT different:nasa,2
+NOT different:roger,2
+different:people,2
+NOT different:engine,2
+NOT different:enforcement,2
+NOT different:ended,2
+shared:zuma,2
+different:drivers,2
+NOT different:thousands,2
+shared:using,2
+NOT different:white,2
+NOT different:western,2
+NOT different:went,2
+NOT different:weeks,2
+NOT different:opposite,2
+NOT different:killing,2
+NOT different:interests,2
+NOT different:suggest,2
+NOT different:especially,2
+shared:unlike,2
+NOT different:ask,2
+NOT different:article,2
+NOT different:000,2
+NOT different:00,2
+NOT different:netcom,2
+NOT different:net,2
+NOT different:needs,2
+NOT different:terms,2
+NOT different:ryan,2
+NOT different:works,2
+NOT different:exists,2
+NOT different:ac,2
+NOT different:exactly,2
+NOT different:known,2
+NOT different:knowing,2
+different:sol,2
+NOT different:kingdom,2
+NOT different:king,2
+NOT different:working,2
+NOT different:area,2
+NOT different:19,2
+different:orbit,2
+shared:thanx,2
+shared:text,2
+shared:talking,2
+shared:strong,2
+shared:stock,2
+shared:stats,2
+shared:stated,2
+shared:stars,2
+shared:south,2
+shared:sold,2
+shared:software,2
+shared:simple,2
+shared:simms,2
+shared:sex,2
+shared:serdar,2
+shared:security,2
+shared:sec,2
+shared:saying,2
+shared:sake,2
+shared:runs,2
 shared:run,2
-shared:rule,2
+shared:rm,2
+shared:ride,2
 shared:richard,2
 shared:return,2
-shared:san,2
-shared:safe,2
-shared:process,2
-shared:private,2
-shared:previous,2
-shared:project,2
-shared:range,2
-shared:ram,2
-shared:radio,2
-shared:question,2
-shared:reference,2
-shared:red,2
-shared:record,2
-shared:recent,2
-shared:reasonable,2
-shared:live,2
-shared:list,2
-shared:line,2
-shared:limited,2
-shared:looks,2
-shared:looked,2
-shared:making,2
-shared:majority,2
-shared:main,2
-shared:machines,2
-shared:matter,2
-shared:personal,2
-shared:past,2
-shared:pittsburgh,2
-shared:pick,2
-shared:poor,2
+shared:restrictions,2
+shared:requires,2
+shared:request,2
+shared:removed,2
+NOT different:sound,2
+NOT different:guy,2
+NOT different:sun,2
+shared:regardless,2
+shared:referring,2
+shared:records,2
+shared:receive,2
+shared:reading,2
+shared:race,2
+shared:punishment,2
+shared:provides,2
+shared:press,2
+shared:practical,2
+shared:power,2
+shared:positive,2
+shared:pop,2
 shared:political,2
-shared:police,2
-shared:points,2
-shared:point,2
-shared:22,2
-shared:21,2
-shared:38,2
-shared:33,2
-shared:44,2
-shared:41,2
-shared:408,2
-different:state,2
-different:society,2
-different:used,2
-different:usa,2
-shared:copy,2
-shared:contact,2
-shared:condition,2
-shared:completely,2
-shared:court,2
-shared:couldn,2
-shared:cost,2
-shared:cwru,2
-shared:cut,2
-shared:cup,2
+shared:player,2
+shared:plan,2
+shared:performed,2
+shared:pain,2
+NOT shared:does,2
+NOT shared:distribution,2
+NOT different:hard,2
+NOT different:hall,2
+NOT different:guys,2
+NOT different:individual,2
+shared:operations,2
+shared:opened,2
+shared:open,2
+shared:notice,2
+shared:netcom,2
+NOT different:special,2
+NOT different:heard,2
+NOT different:haven,2
+shared:na,2
+shared:mr,2
+shared:military,2
+shared:medical,2
+NOT different:andrew,2
+NOT different:allows,2
+shared:male,2
+shared:luck,2
+shared:losing,2
+shared:los,2
+shared:loaded,2
+shared:lights,2
+shared:license,2
+shared:library,2
+shared:league,2
+NOT different:honest,2
+NOT different:hold,2
+NOT different:standard,2
+NOT different:hell,2
+NOT different:stands,2
+NOT different:including,2
+shared:kill,2
+shared:jose,2
+shared:instruments,2
+shared:improved,2
+shared:illegal,2
+shared:humans,2
+shared:hearing,2
+shared:head,2
+shared:hd,2
+shared:happens,2
+shared:goes,2
+shared:geb,2
+shared:gain,2
+shared:future,2
+shared:frame,2
+shared:flying,2
+shared:flame,2
+shared:feed,2
+shared:faith,2
+shared:fairly,2
+shared:explicitly,2
+shared:es,2
+shared:equipment,2
+shared:encrypted,2
+shared:death,2
+shared:dealers,2
+shared:deal,2
+NOT different:study,2
+NOT different:human,2
+NOT different:houston,2
+NOT different:house,2
+NOT different:hoping,2
+shared:dangerous,2
+shared:dan,2
+shared:damage,2
+shared:daily,2
 shared:cso,2
-shared:president,2
-shared:away,2
-shared:average,2
-shared:available,2
-shared:austin,2
-shared:bitnet,2
-shared:bit,2
-shared:berkeley,2
-shared:beginning,2
-different:nasa,2
-different:note,2
-different:perfect,2
-different:question,2
-different:problem,2
-different:political,2
-different:point,2
-shared:book,2
-shared:body,2
-shared:blue,2
-shared:bus,2
-shared:built,2
-shared:brian,2
-shared:possible,2
-shared:80,2
-different:sci,1
-different:save,1
-different:runs,1
-different:run,1
-different:room,1
-different:road,1
-different:rights,1
-different:rest,1
-shared:april,1
-shared:appreciated,1
-shared:appreciate,1
-different:single,1
-different:series,1
-different:season,1
-different:screen,1
-different:scott,1
-shared:author,1
-shared:attempt,1
-shared:attack,1
-shared:assuming,1
-shared:asking,1
-shared:asked,1
-shared:aren,1
-shared:area,1
-different:needed,1
-different:nature,1
-different:mode,1
+shared:crypto,2
+shared:convince,2
+shared:controller,2
+shared:concerning,2
+shared:completely,2
+shared:common,2
+shared:code,2
+shared:claiming,2
+NOT different:steve,2
+NOT different:statement,2
+NOT different:stated,2
+shared:carried,2
+shared:canadian,2
+shared:cambridge,2
+shared:called,2
+shared:ca,2
+shared:burns,2
+shared:bruce,2
+shared:broken,2
+shared:brief,2
+shared:13,2
+shared:boot,2
+shared:bikes,2
+shared:basis,2
+shared:assault,2
+shared:armenian,2
+shared:arab,2
+shared:37,2
+NOT different:apparently,2
+shared:apollo,2
+shared:answers,2
+shared:answer,2
+shared:ancient,2
+NOT different:straight,2
+NOT different:stick,2
+shared:allowed,2
+shared:99,2
+shared:1993apr15,2
+shared:70,2
+different:went,1
+different:welcome,1
+different:weapons,1
+different:wayne,1
+different:way,1
+different:warrant,1
+different:warning,1
+different:waiting,1
+different:virtual,1
+different:virginia,1
+different:violent,1
+different:versions,1
+different:value,1
+different:use,1
+different:update,1
+different:uni,1
+different:umich,1
+different:types,1
+different:twice,1
+different:turn,1
+NOT different:sent,1
+NOT different:self,1
+NOT different:files,1
+NOT different:fi,1
+NOT different:second,1
+NOT different:john,1
+NOT different:appreciated,1
+NOT different:application,1
+NOT different:apple,1
+different:tuesday,1
+different:tu,1
+different:tim,1
+different:thinks,1
+different:think,1
+different:things,1
+different:tested,1
+NOT different:folks,1
+NOT different:taking,1
+different:terms,1
+different:teach,1
+NOT different:note,1
+different:taxes,1
+different:tax,1
+different:sweden,1
+different:supply,1
+different:summary,1
+different:suitable,1
+different:students,1
+different:structure,1
+different:stock,1
+different:stick,1
+different:stephen,1
+different:specs,1
+different:speaker,1
+different:spacecraft,1
+different:soviet,1
+different:sound,1
+different:slow,1
+different:slot,1
+different:skepticism,1
+different:sin,1
+different:silver,1
+different:signals,1
+different:showed,1
+different:shoot,1
+different:shell,1
+different:sheet,1
+different:settings,1
+different:semi,1
+different:second,1
+different:scripture,1
+different:scoring,1
+different:schneider,1
+different:schedule,1
+different:sc,1
+different:saved,1
+different:sandvik,1
+different:rz,1
+different:russell,1
+different:rush,1
+different:roll,1
+different:rochester,1
+different:ride,1
+different:rich,1
+different:returned,1
+different:resources,1
+different:represent,1
+different:reports,1
+different:remain,1
+different:rely,1
+different:religions,1
+different:religion,1
+different:relevant,1
+different:relations,1
+different:recognize,1
+different:reason,1
+different:realize,1
+different:radar,1
+different:race,1
+different:quickly,1
+different:quebec,1
+different:purchase,1
+different:publicly,1
+different:prove,1
+different:proud,1
+different:processor,1
+different:pray,1
+different:powerful,1
+different:posting,1
+different:pop,1
+different:po,1
+NOT different:share,1
+NOT different:services,1
+NOT different:service,1
+NOT different:james,1
+different:plays,1
+different:playoff,1
+different:players,1
+different:planet,1
+different:pixel,1
+different:pictures,1
+different:phoenix,1
+different:perspective,1
+different:paying,1
+different:pasadena,1
+different:parallel,1
+different:papers,1
+different:package,1
+different:originator,1
+different:originally,1
+different:ordered,1
+different:offer,1
+different:oakland,1
+different:nyx,1
+different:nuclear,1
+different:nsa,1
+different:netters,1
+different:need,1
+different:ncsu,1
+different:ncr,1
+different:nation,1
+different:motif,1
+different:monitor,1
+different:modes,1
+different:models,1
+different:model,1
+different:mistake,1
 different:minutes,1
-different:million,1
-shared:bell,1
-shared:basis,1
-shared:avoid,1
+different:middle,1
+different:mid,1
+different:message,1
+different:medicine,1
+different:mary,1
+different:manuals,1
+different:management,1
+different:magic,1
+different:london,1
+different:liked,1
+different:like,1
+different:lewis,1
+different:leads,1
+different:lay,1
+different:latest,1
+different:lake,1
+different:lady,1
+different:laboratories,1
+different:la,1
+different:know,1
+different:killing,1
+different:key,1
+different:kenneth,1
+different:justified,1
+different:justice,1
+different:just,1
+different:june,1
+different:jet,1
+different:isn,1
+different:islam,1
+different:interface,1
+different:intel,1
+different:insurance,1
+different:installation,1
+different:install,1
+different:inside,1
+different:indicates,1
+different:important,1
+different:importance,1
+different:images,1
+different:iii,1
+different:ignore,1
+different:identical,1
+different:ide,1
+different:hurt,1
+different:huh,1
+different:houses,1
+different:helped,1
+different:healthy,1
+different:heads,1
+different:guaranteed,1
+different:guarantee,1
+different:grace,1
+different:government,1
+different:goals,1
+different:gm,1
+different:george,1
+different:generate,1
+different:geb,1
+different:gateway,1
+different:games,1
+different:game,1
+different:funding,1
+different:friendly,1
+different:friend,1
+different:fred,1
+different:foot,1
+different:focus,1
+different:fighting,1
+different:felt,1
+different:feature,1
+different:fear,1
+different:favorite,1
+different:faq,1
+different:fan,1
+different:fall,1
+different:fails,1
+different:fact,1
+different:extreme,1
+different:experiences,1
+different:exception,1
+different:everybody,1
+different:european,1
+different:equipment,1
+different:enter,1
+different:enjoy,1
+different:eng,1
+different:edition,1
+different:eat,1
+different:earth,1
+different:drive,1
+different:drawn,1
+different:draw,1
+different:draft,1
+different:does,1
+different:doctors,1
+different:doctor,1
+different:distribution,1
+different:distributed,1
+different:disk,1
+different:director,1
+different:differences,1
+different:diet,1
+different:dictionary,1
+different:danger,1
+different:dan,1
+different:cult,1
+NOT different:supports,1
+NOT shared:host,1
+NOT different:ftp,1
+NOT different:free,1
+NOT different:form,1
+NOT different:ford,1
+different:cryptography,1
+different:cpu,1
+different:course,1
+different:council,1
+different:cool,1
+different:contain,1
+different:constitution,1
+different:concepts,1
+different:computing,1
+different:compatible,1
+different:comp,1
+different:com,1
+different:collection,1
+different:clock,1
+different:classified,1
+different:civilians,1
+different:circumstances,1
+different:church,1
+different:chemistry,1
+different:checked,1
+different:character,1
+different:changing,1
+different:caught,1
+NOT different:similar,1
+NOT different:games,1
+NOT different:small,1
+NOT different:situation,1
+NOT different:gary,1
+NOT different:isn,1
+NOT different:internet,1
+NOT different:address,1
+NOT different:words,1
+NOT different:wondering,1
+different:cars,1
+different:campus,1
+different:calgary,1
+different:ca,1
+different:bytes,1
+different:button,1
+different:busy,1
+different:bs,1
+different:box,1
+different:bound,1
+different:bought,1
+different:bodies,1
+different:bmw,1
+different:block,1
+different:bit,1
+different:bigger,1
+different:biblical,1
+different:belief,1
+different:begin,1
+different:basic,1
+different:baseball,1
+different:backup,1
+different:available,1
+different:australia,1
+different:atheism,1
+different:assume,1
+different:arms,1
+NOT different:gmt,1
+different:apple,1
+different:apc,1
+different:ap,1
+different:ann,1
+different:animals,1
+different:algorithm,1
+different:ago,1
+different:agency,1
+different:adding,1
+different:activities,1
+different:absolute,1
+different:89,1
+different:87,1
+different:85,1
+different:84,1
+different:78,1
+different:67,1
+different:512,1
+different:49,1
+different:41,1
+different:37,1
+different:1992,1
+different:1988,1
+different:1982,1
+different:150,1
+different:1200,1
+different:12,1
+different:02,1
+shared:zip,1
+shared:young,1
+shared:yesterday,1
+shared:yale,1
+shared:xt,1
+shared:x11,1
+shared:wpd,1
+shared:wouldn,1
+NOT different:agree,1
+shared:worth,1
+shared:worst,1
+shared:works,1
+shared:working,1
+shared:wonderful,1
+shared:woman,1
+shared:witness,1
+shared:wise,1
+shared:wisdom,1
+shared:wiretap,1
+shared:wins,1
+shared:wilson,1
+shared:william,1
+shared:western,1
+shared:welcome,1
+shared:week,1
+shared:watched,1
+shared:wars,1
+shared:vnews,1
+shared:vision,1
+shared:virtual,1
+shared:views,1
+shared:vga,1
+shared:versions,1
+shared:vehicle,1
+shared:vax,1
+shared:uxa,1
+shared:uunet,1
+shared:usual,1
+shared:uses,1
+NOT different:sort,1
+NOT different:government,1
+NOT different:good,1
+NOT different:interested,1
+NOT different:instead,1
+shared:united,1
+shared:understood,1
+shared:understanding,1
+shared:understand,1
+shared:uk,1
+shared:uiuc,1
+shared:uga,1
+shared:ucsd,1
+shared:uci,1
+shared:tx,1
+shared:turns,1
+shared:turning,1
+shared:turn,1
+shared:turks,1
+shared:turbo,1
+shared:tuesday,1
+shared:trying,1
+shared:try,1
+shared:true,1
+shared:trouble,1
+shared:trip,1
+shared:translation,1
+shared:tough,1
+shared:touch,1
+shared:totally,1
+shared:tools,1
+shared:took,1
+different:devils,1
+shared:tom,1
+shared:title,1
+shared:tin,1
+shared:tie,1
+shared:ti,1
+shared:thrown,1
+shared:thread,1
+shared:thousands,1
+shared:theory,1
+shared:ago,1
+shared:91,1
+shared:tests,1
+shared:test,1
+shared:terrible,1
+shared:tek,1
+shared:technique,1
+shared:teach,1
+shared:taxes,1
+shared:tax,1
+shared:tapped,1
+shared:tape,1
+shared:acc,1
+shared:talk,1
+shared:takes,1
+shared:systems,1
+shared:switch,1
+shared:surrender,1
+shared:surface,1
+shared:supports,1
+shared:supporting,1
+shared:supported,1
+shared:support,1
+shared:sun,1
+shared:summer,1
+shared:suggestions,1
+shared:su,1
+shared:stupid,1
+shared:studies,1
+shared:students,1
+shared:student,1
+shared:stuck,1
+NOT different:year,1
+shared:stratus,1
+shared:store,1
+shared:storage,1
+shared:000,1
+shared:stick,1
+shared:steven,1
+shared:stealth,1
+shared:abuse,1
+shared:states,1
+shared:absolutely,1
+shared:800,1
+shared:star,1
+shared:standard,1
+shared:staff,1
+shared:spend,1
+shared:soviet,1
+shared:90,1
+shared:sources,1
+shared:soon,1
+shared:solve,1
+shared:89,1
+shared:sol,1
+shared:84,1
+shared:smith,1
+shared:skepticism,1
+shared:size,1
+shared:sitting,1
+shared:83,1
+shared:82,1
+shared:silver,1
+shared:significant,1
+shared:signature,1
+shared:sign,1
+shared:sides,1
+shared:sick,1
+shared:shut,1
+shared:showed,1
+shared:shouldn,1
+shared:shot,1
+shared:short,1
+shared:shooting,1
+shared:shit,1
+shared:shipping,1
+shared:shared,1
+shared:shall,1
+shared:sf,1
+shared:sexual,1
+shared:56,1
+shared:server,1
+shared:serve,1
+shared:series,1
+shared:serial,1
+shared:53,1
+shared:sense,1
+shared:sending,1
+shared:self,1
+shared:seeing,1
+shared:512,1
+shared:secure,1
+shared:section,1
+shared:secret,1
+shared:seconds,1
+shared:afford,1
+shared:seattle,1
+shared:sea,1
+shared:scientists,1
+shared:scientist,1
+shared:scientific,1
+shared:sciences,1
+shared:schools,1
+shared:schneider,1
+shared:scheme,1
+shared:scale,1
+shared:advice,1
+shared:saw,1
+shared:satellite,1
+shared:sat,1
+shared:san,1
+shared:sales,1
+shared:adobe,1
+shared:safe,1
+shared:ryan,1
+shared:russia,1
+shared:admit,1
+shared:ab,1
+shared:rule,1
+shared:rpi,1
+shared:root,1
+shared:room,1
+shared:rom,1
+shared:roll,1
+shared:rocket,1
+shared:adding,1
+shared:adapter,1
+shared:ad,1
+shared:review,1
+shared:acts,1
+shared:accurate,1
+shared:responsible,1
+shared:responsibility,1
+shared:respect,1
+NOT different:usually,1
+NOT different:uses,1
+shared:reports,1
+shared:report,1
+shared:replies,1
+shared:replaced,1
+shared:replace,1
+NOT different:maybe,1
+shared:remove,1
+shared:remote,1
+shared:remains,1
+shared:religious,1
+NOT different:matter,1
+NOT different:pretty,1
+NOT different:guns,1
+NOT different:guess,1
+NOT different:group,1
+NOT different:use,1
+shared:relatively,1
+shared:relations,1
+shared:regular,1
+NOT different:usa,1
+NOT different:vax,1
+shared:references,1
+shared:red,1
+NOT different:company,1
+shared:recent,1
+shared:receiving,1
+shared:received,1
+NOT different:problem,1
+shared:recall,1
+shared:reasonably,1
+shared:reality,1
+NOT different:class,1
+shared:reach,1
+shared:rd,1
+shared:ray,1
+shared:rain,1
+shared:radar,1
+NOT different:christians,1
+shared:quotes,1
+shared:quote,1
+shared:quickly,1
+shared:quebec,1
+shared:pure,1
+NOT different:close,1
+shared:providing,1
+NOT different:value,1
+shared:provide,1
+shared:protection,1
+shared:proposal,1
+shared:programs,1
+shared:production,1
+shared:process,1
+shared:problems,1
+shared:problem,1
+shared:private,1
+shared:prior,1
+shared:printer,1
+shared:printed,1
+shared:prices,1
+shared:pressure,1
+NOT different:considered,1
+shared:presence,1
+shared:prepared,1
+shared:pray,1
+shared:practice,1
+NOT different:contains,1
+NOT different:magazine,1
+shared:postings,1
+NOT different:unless,1
+shared:population,1
+NOT different:unix,1
+NOT different:claimed,1
+shared:policies,1
+NOT different:oh,1
+shared:point,1
+shared:tommy,1
+NOT different:claim,1
+shared:plans,1
+NOT different:civil,1
+shared:plain,1
+shared:pl9,1
+shared:pl8,1
+shared:pittsburgh,1
+shared:pitt,1
+shared:pitching,1
+shared:pick,1
+shared:phoenix,1
+shared:philosophy,1
+shared:philadelphia,1
+shared:phil,1
+shared:pete,1
+shared:persons,1
+shared:personal,1
+shared:person,1
+shared:permanent,1
+NOT different:position,1
+shared:perfect,1
+shared:pc,1
+shared:paying,1
+shared:paul,1
+shared:passes,1
+shared:passed,1
+shared:pasadena,1
+shared:parts,1
+shared:particularly,1
+shared:parallel,1
+shared:papers,1
+shared:panel,1
+shared:pair,1
+NOT different:uiuc,1
+shared:packard,1
+shared:owners,1
+shared:owned,1
+shared:output,1
+shared:originator,1
+shared:organization,1
+shared:orders,1
+NOT different:control,1
+NOT different:man,1
+NOT different:speed,1
+NOT different:making,1
+NOT different:happens,1
+NOT different:hands,1
+NOT different:hand,1
+NOT different:chris,1
+NOT different:half,1
+NOT different:chip,1
+NOT different:children,1
+shared:opinions,1
+NOT different:child,1
+shared:operating,1
+NOT different:michael,1
+NOT different:lot,1
+shared:ones,1
+shared:ohio,1
+shared:official,1
+shared:officers,1
+shared:offers,1
+shared:offensive,1
+shared:obvious,1
+shared:obtain,1
+shared:oakland,1
+shared:numerous,1
+shared:numbers,1
+shared:nuclear,1
+shared:nsa,1
+shared:notion,1
+NOT different:crime,1
+shared:northern,1
+shared:normally,1
+shared:non,1
+shared:nl,1
+shared:newton,1
+shared:newspaper,1
+NOT different:created,1
+shared:net,1
+shared:neighbor,1
+NOT different:places,1
+NOT different:high,1
+NOT different:place,1
+NOT different:men,1
+shared:near,1
+shared:nazi,1
+shared:natural,1
+shared:national,1
+shared:named,1
+NOT different:currently,1
+shared:n3jxp,1
+shared:muslim,1
+shared:music,1
+shared:murder,1
+shared:multi,1
+shared:ms,1
+NOT different:mac,1
+shared:moved,1
+shared:mouth,1
+shared:mouse,1
+shared:motorcycle,1
+shared:motor,1
+shared:motion,1
+shared:morality,1
+shared:moon,1
+shared:money,1
+shared:mon,1
+shared:moment,1
+shared:modem,1
+shared:models,1
+shared:mode,1
+shared:mo,1
+shared:mix,1
+shared:mistake,1
+shared:minimum,1
+shared:mind,1
+NOT different:ma,1
+shared:mike,1
+shared:midway,1
 shared:michael,1
-shared:message,1
+shared:mhz,1
+shared:method,1
 shared:mentioned,1
 shared:men,1
-shared:members,1
-shared:posted,1
-shared:position,1
-shared:population,1
-shared:national,1
-shared:monitor,1
-shared:model,1
-shared:mode,1
-shared:minutes,1
-shared:million,1
-shared:mike,1
-shared:middle,1
-shared:numbers,1
-shared:number,1
-shared:north,1
-shared:non,1
-shared:nice,1
-shared:net,1
-shared:needed,1
-shared:near,1
-shared:paper,1
-shared:package,1
-shared:outside,1
-shared:order,1
-shared:opinions,1
-shared:opinion,1
-shared:online,1
-shared:obvious,1
-shared:recently,1
-shared:received,1
-shared:recall,1
-shared:rate,1
-shared:quick,1
-shared:putting,1
-shared:public,1
-shared:protect,1
-shared:love,1
-shared:lost,1
-shared:longer,1
-shared:long,1
-shared:living,1
-shared:little,1
-shared:likely,1
-shared:light,1
+shared:meg,1
+shared:meeting,1
+shared:medicine,1
+NOT different:certainly,1
+shared:media,1
+shared:med,1
+shared:measure,1
+shared:meant,1
+shared:meaning,1
+shared:maybe,1
+shared:maximum,1
+shared:matt,1
+shared:math,1
+shared:master,1
 shared:mass,1
-shared:market,1
-shared:mark,1
+shared:mary,1
+shared:map,1
+NOT different:military,1
+NOT different:american,1
+NOT different:alt,1
+NOT different:turned,1
+shared:manuals,1
 shared:manual,1
-shared:man,1
-shared:major,1
-shared:ma,1
+shared:managed,1
+NOT different:turn,1
+shared:maintain,1
+shared:main,1
+shared:mailing,1
+shared:mailer,1
+shared:machines,1
+shared:machine,1
+shared:lying,1
+shared:lucky,1
+NOT different:machine,1
 shared:lower,1
-shared:player,1
-shared:places,1
-shared:personally,1
-shared:performance,1
-shared:perfect,1
-shared:peace,1
-shared:pc,1
-shared:means,1
-shared:joe,1
-shared:james,1
-shared:issues,1
-shared:solution,1
-shared:size,1
-shared:site,1
-shared:single,1
-shared:shouldn,1
+shared:louis,1
+NOT different:data,1
+NOT different:looking,1
+shared:long,1
+shared:london,1
+shared:location,1
+NOT different:longer,1
+shared:live,1
+shared:literature,1
+shared:list,1
+shared:limits,1
+shared:limited,1
+NOT different:long,1
+shared:life,1
+shared:lie,1
+NOT different:phone,1
+NOT different:middle,1
 shared:level,1
-shared:left,1
-shared:lead,1
-shared:later,1
-shared:large,1
-shared:land,1
-shared:kill,1
-shared:keywords,1
-shared:results,1
-shared:result,1
-shared:response,1
-shared:respect,1
-shared:research,1
-shared:require,1
-shared:request,1
-shared:reports,1
-shared:products,1
-shared:product,1
-shared:problem,1
-shared:pro,1
-shared:saying,1
-shared:say,1
-shared:save,1
-shared:rights,1
-shared:help,1
-shared:suggest,1
-shared:stupid,1
-shared:study,1
-shared:student,1
-shared:street,1
-shared:stephen,1
-shared:station,1
+shared:legally,1
+shared:leave,1
+shared:learned,1
+shared:learn,1
+NOT different:version,1
+shared:leading,1
+shared:leader,1
+shared:laws,1
+shared:launch,1
+shared:laugh,1
+shared:latest,1
+NOT different:personal,1
+NOT different:home,1
+NOT different:person,1
+NOT different:hit,1
+NOT different:true,1
+NOT different:death,1
+NOT different:start,1
+NOT different:david,1
+NOT different:period,1
+shared:language,1
+shared:lack,1
+shared:lab,1
+shared:la,1
+shared:king,1
+shared:kinds,1
+NOT different:deleted,1
+shared:kids,1
+shared:kevin,1
+shared:kenneth,1
+shared:ken,1
+shared:keeping,1
+NOT different:anybody,1
+NOT different:answer,1
+shared:june,1
+shared:july,1
+shared:judge,1
+shared:jpl,1
+NOT shared:posting,1
+shared:joke,1
+shared:joe,1
+shared:jobs,1
+shared:jewish,1
+shared:japanese,1
+shared:japan,1
+shared:items,1
+shared:isn,1
+shared:isa,1
+shared:irrelevant,1
+shared:internal,1
+shared:interface,1
+shared:interests,1
+shared:intent,1
+shared:intended,1
+shared:intel,1
+NOT different:ll,1
+shared:institute,1
+shared:instead,1
+shared:inside,1
+shared:informatik,1
+shared:info,1
+shared:industry,1
+shared:incorrect,1
+shared:include,1
+NOT different:little,1
+shared:immediate,1
 shared:illinois,1
-shared:ii,1
+NOT different:people,1
+shared:iii,1
+shared:ignore,1
+shared:ignorant,1
+shared:igc,1
 shared:ideas,1
-shared:idea,1
+shared:id,1
+shared:ic,1
+shared:hundreds,1
+NOT different:level,1
+shared:human,1
+shared:huh,1
+shared:huge,1
+shared:hp,1
 shared:house,1
 shared:hours,1
+shared:hour,1
+shared:hospital,1
+shared:hope,1
+shared:honda,1
+shared:holy,1
+shared:holes,1
+shared:hole,1
+shared:hold,1
 shared:hit,1
-shared:high,1
-shared:international,1
-shared:internal,1
-shared:interesting,1
-shared:installed,1
-shared:information,1
-shared:info,1
-shared:including,1
-shared:include,1
-shared:shipping,1
-shared:share,1
-shared:seriously,1
-shared:sense,1
-shared:se,1
-shared:scott,1
-shared:sci,1
-shared:school,1
-shared:times,1
-shared:thought,1
-shared:tell,1
-shared:technical,1
-shared:taken,1
-shared:supposed,1
-shared:generally,1
-shared:general,1
-shared:greatly,1
-shared:gone,1
-shared:gives,1
-shared:truth,1
-shared:true,1
-shared:tried,1
-shared:trade,1
-shared:tom,1
-shared:somebody,1
-shared:hello,1
-shared:held,1
-shared:heart,1
-shared:head,1
-shared:happens,1
+shared:history,1
+shared:hill,1
+shared:highly,1
+shared:hi,1
+shared:henry,1
+shared:heavy,1
+shared:heaven,1
+NOT different:religion,1
+shared:heard,1
+NOT different:trying,1
+NOT different:box,1
+shared:having,1
+shared:haven,1
+shared:hate,1
+shared:harvard,1
+shared:harris,1
+shared:harm,1
+shared:harder,1
+NOT different:bought,1
 shared:happened,1
-shared:guy,1
-shared:states,1
-shared:statement,1
-shared:state,1
-shared:st,1
-shared:speak,1
-shared:south,1
-shared:source,1
-shared:sounds,1
-shared:united,1
-shared:understand,1
-shared:uiuc,1
-shared:type,1
-shared:tx,1
-shared:turn,1
-shared:yes,1
-shared:wrote,1
-shared:wanted,1
-shared:vs,1
-shared:voice,1
-shared:virginia,1
-shared:video,1
-shared:version,1
-shared:value,1
-shared:university,1
-shared:field,1
-shared:federal,1
-shared:fax,1
-shared:faster,1
-shared:fast,1
-shared:far,1
-shared:family,1
-shared:fall,1
-shared:future,1
-shared:free,1
-shared:frank,1
-shared:forget,1
-shared:force,1
-shared:food,1
-shared:follow,1
+shared:happen,1
+shared:hand,1
+shared:guess,1
+shared:guaranteed,1
+shared:grounds,1
+shared:green,1
+shared:greatly,1
+shared:gov,1
+shared:gotten,1
+shared:got,1
+shared:gordon,1
+shared:gone,1
+NOT different:money,1
+shared:goal,1
+shared:giving,1
+shared:george,1
+shared:genesis,1
+shared:gee,1
+NOT different:die,1
+shared:gay,1
+NOT different:limited,1
+NOT different:direct,1
+shared:furthermore,1
+shared:funny,1
+shared:fully,1
+shared:ftp,1
+shared:fri,1
+shared:france,1
+NOT different:difference,1
+shared:forsale,1
+shared:foreign,1
+shared:fool,1
+shared:following,1
+shared:followed,1
+shared:folks,1
+NOT different:blood,1
+shared:fly,1
+shared:flames,1
+NOT different:black,1
+shared:fixed,1
+shared:fired,1
+shared:firearms,1
+shared:finger,1
+shared:finally,1
 shared:files,1
-different:blue,1
-different:big,1
-different:berkeley,1
-different:baseball,1
-different:apr,1
-different:appropriate,1
-different:appreciated,1
-different:algorithm,1
-shared:engineering,1
-shared:end,1
-shared:east,1
-shared:easily,1
-different:building,1
-different:brian,1
-different:break,1
-different:books,1
-shared:ways,1
-shared:face,1
+shared:figures,1
+shared:fidonet,1
+shared:fi,1
+NOT different:particular,1
+shared:federal,1
+shared:feature,1
+shared:fear,1
+shared:fast,1
+shared:faq,1
+shared:family,1
+shared:familiar,1
+NOT different:doing,1
+NOT shared:university,1
+shared:failure,1
+shared:facilities,1
+shared:extremely,1
+shared:extra,1
+shared:extermination,1
+shared:express,1
+NOT different:basic,1
+shared:explained,1
+shared:experts,1
+shared:expert,1
+shared:experienced,1
 shared:experience,1
-shared:exists,1
-shared:excellent,1
-shared:exactly,1
-shared:error,1
-shared:entire,1
-shared:written,1
-shared:writes,1
-shared:worth,1
-shared:worse,1
-shared:words,1
-shared:wonder,1
-shared:wish,1
-shared:weeks,1
-different:deleted,1
-different:death,1
-different:days,1
-different:david,1
-different:cut,1
-different:correct,1
-different:companies,1
-different:clear,1
-shared:device,1
-shared:dept,1
-shared:death,1
-shared:deal,1
+shared:exchange,1
+shared:evidence,1
+shared:event,1
+shared:essential,1
+NOT different:war,1
+shared:errors,1
+NOT different:drugs,1
+shared:engineer,1
+shared:engine,1
+shared:eng,1
+shared:enforcement,1
+shared:ends,1
+shared:ended,1
+NOT different:later,1
+shared:elements,1
+shared:eh,1
+shared:efforts,1
+shared:effects,1
+shared:effectively,1
+shared:edition,1
+shared:edge,1
+shared:ed,1
+shared:eastern,1
+shared:easily,1
+shared:du,1
+shared:driven,1
+shared:dream,1
+shared:drawing,1
+shared:douglas,1
+shared:dogs,1
+shared:doesn,1
+shared:does,1
+shared:disk,1
+shared:discussions,1
+shared:discussion,1
+shared:discussing,1
+shared:disagree,1
+shared:direction,1
+shared:differences,1
+shared:diego,1
+shared:died,1
+shared:did,1
+shared:diamond,1
+shared:devices,1
+shared:detroit,1
+shared:detailed,1
+shared:destroy,1
+shared:desire,1
+shared:deserve,1
+shared:description,1
+shared:depth,1
+shared:depends,1
+shared:depending,1
+shared:deny,1
+shared:denver,1
+shared:decided,1
+shared:decent,1
+shared:december,1
+NOT different:told,1
+NOT different:bad,1
+shared:dealer,1
+NOT different:org,1
 shared:dead,1
+shared:dc,1
+shared:days,1
 shared:day,1
-different:did,1
-different:designed,1
-shared:dr,1
-shared:doubt,1
-shared:doing,1
-shared:display,1
-shared:direct,1
-shared:digital,1
-shared:difficult,1
-shared:different,1
-different:access,1
-different:accept,1
-different:60,1
-different:55,1
-different:38,1
-different:19,1
-different:13,1
-different:00,1
-different:groups,1
-different:group,1
-different:ground,1
-different:goes,1
-different:giving,1
-different:generally,1
-different:following,1
-different:field,1
-shared:corp,1
-shared:continue,1
-shared:consider,1
-shared:comments,1
-shared:comes,1
-different:high,1
-different:hello,1
-different:held,1
-different:bus,1
-shared:dave,1
-shared:data,1
+shared:davis,1
+shared:daniel,1
+NOT different:average,1
+NOT different:station,1
+NOT different:authority,1
+NOT different:hp,1
+NOT different:original,1
+NOT different:east,1
+NOT different:knows,1
+NOT different:imagine,1
+NOT different:robert,1
+NOT different:easily,1
+shared:damn,1
+NOT different:engineering,1
+NOT different:email,1
 shared:current,1
+shared:cult,1
+NOT different:times,1
+shared:csd,1
+NOT different:thought,1
+shared:cross,1
+shared:criminals,1
 shared:created,1
 shared:create,1
+shared:crazy,1
+shared:craig,1
+shared:coverage,1
 shared:country,1
-shared:corporation,1
-different:class,1
-different:claims,1
-different:claim,1
-different:christ,1
-different:center,1
-different:carry,1
-different:card,1
-different:ca,1
-different:knew,1
-different:keywords,1
-different:keys,1
-different:key,1
-different:james,1
-different:interested,1
-different:institute,1
-different:individual,1
-different:makes,1
-different:major,1
-different:lower,1
-different:long,1
-different:list,1
-different:lines,1
-different:level,1
-different:left,1
-shared:class,1
-shared:claim,1
+shared:costs,1
+shared:cops,1
+NOT different:errors,1
+shared:controls,1
+NOT different:safety,1
+shared:controlled,1
+shared:continued,1
+shared:continue,1
+shared:context,1
+shared:content,1
+shared:contains,1
+shared:contact,1
+shared:considered,1
+shared:configuration,1
+NOT different:asked,1
+shared:concern,1
+shared:compuserve,1
+NOT different:expect,1
+shared:compared,1
+shared:company,1
+NOT different:example,1
+shared:committee,1
+shared:coming,1
+shared:com,1
+shared:colors,1
+shared:colorado,1
+NOT different:know,1
+shared:coast,1
+shared:coach,1
+shared:club,1
+shared:close,1
+shared:cleveland,1
+shared:clayton,1
+shared:clark,1
+NOT different:kind,1
+shared:claimed,1
+shared:civilian,1
+shared:civil,1
+shared:circumstances,1
+NOT different:15,1
+NOT shared:edu,1
+NOT different:idea,1
+NOT different:ibm,1
+NOT different:14,1
+NOT different:100,1
+NOT different:started,1
 shared:chris,1
 shared:chips,1
 shared:children,1
-shared:chicago,1
-shared:cheap,1
-different:member,1
-different:fax,1
-different:explain,1
-different:exist,1
-shared:com,1
-shared:colorado,1
-shared:color,1
-shared:close,1
-shared:clear,1
-different:org,1
-different:opinion,1
-different:open,1
-different:ones,1
-different:old,1
-different:offer,1
-different:number,1
-different:new,1
-shared:black,1
-different:protect,1
-different:probably,1
-different:press,1
-different:playing,1
-different:person,1
-different:package,1
-different:pa,1
-shared:btw,1
-shared:brought,1
-shared:break,1
-shared:box,1
-shared:bought,1
-shared:boston,1
-shared:books,1
-shared:bob,1
-different:human,1
-shared:cd,1
-shared:cc,1
+shared:child,1
+shared:chief,1
+shared:chem,1
+shared:cheers,1
+shared:charles,1
+shared:characters,1
+shared:chapter,1
+shared:chances,1
+shared:chance,1
 shared:cb,1
-shared:carry,1
-shared:care,1
-shared:cards,1
-shared:buying,1
-shared:92,1
-shared:90,1
-shared:70,1
-shared:55,1
-shared:500,1
-shared:01,1
-shared:000,1
-different:world,1
-shared:address,1
-shared:addition,1
-shared:actually,1
-shared:actions,1
-shared:action,1
-shared:acs,1
-shared:accept,1
-shared:ac,1
-shared:answers,1
-shared:answer,1
-shared:andrew,1
-shared:america,1
-shared:air,1
-shared:agree,1
-shared:ago,1
-shared:advice,1
-different:responsible,1
-different:religious,1
-different:red,1
-different:reasons,1
-different:realize,1
-different:read,1
-shared:apparently,1
-shared:anybody,1
-shared:25,1
-shared:20,1
-shared:1992,1
-shared:17,1
-shared:16,1
-shared:15,1
-shared:100,1
-shared:particular,1
+shared:cause,1
+NOT different:school,1
+shared:careful,1
+shared:caps,1
+shared:capable,1
+shared:capability,1
+NOT different:says,1
+shared:campus,1
+NOT different:key,1
+shared:calling,1
+NOT different:nature,1
+NOT different:28,1
+shared:bus,1
+NOT different:24,1
+shared:bureau,1
+shared:built,1
+shared:build,1
+shared:bugs,1
+NOT different:2000,1
+shared:brown,1
+shared:brought,1
+NOT different:20,1
+NOT different:non,1
+shared:brian,1
+shared:break,1
+shared:branch,1
+shared:box,1
+shared:1991,1
+shared:1988,1
+shared:1983,1
+shared:1920,1
+shared:1919,1
+shared:19,1
+shared:18,1
+shared:145,1
+shared:140,1
+shared:130,1
+NOT different:night,1
+shared:120,1
+shared:12,1
+shared:08,1
+NOT different:science,1
+shared:book,1
+shared:boeing,1
+shared:bob,1
+shared:blue,1
+NOT different:wrong,1
+NOT different:written,1
+NOT different:write,1
+NOT different:world,1
+shared:blind,1
+shared:blame,1
+NOT different:sci,1
+shared:biggest,1
+shared:bigger,1
+shared:biased,1
+shared:believes,1
+shared:beliefs,1
+shared:belief,1
+shared:bbs,1
+shared:bay,1
+shared:batf,1
+shared:bat,1
+NOT shared:like,1
+shared:basically,1
+shared:basic,1
+shared:base,1
+shared:banks,1
+shared:bank,1
+shared:band,1
+shared:bad,1
+shared:background,1
+shared:avoid,1
+shared:available,1
+shared:author,1
+shared:australia,1
+shared:attempt,1
+shared:attacked,1
+shared:attack,1
+shared:athos,1
+shared:athena,1
+shared:atheists,1
+shared:atheism,1
+shared:atf,1
+shared:assuming,1
+NOT different:41,1
+shared:asking,1
+shared:army,1
+NOT different:32,1
+shared:arguments,1
+NOT different:31,1
+shared:apply,1
+shared:43,1
+shared:41,1
+shared:408,1
 shared:40,1
-shared:36,1
-shared:35,1
-shared:32,1
-shared:300,1
+shared:3d,1
+shared:38,1
+NOT different:55,1
 shared:30,1
-shared:28,1
-shared:26,1
-different:student,1
-different:street,1
-different:stand,1
-different:speed,1
-different:special,1
-different:software,1
+shared:25,1
+shared:22,1
+shared:2000,1
+shared:200,1
+shared:20,1
+shared:1993apr5,1
+NOT different:seen,1
+shared:applies,1
+shared:applied,1
+shared:application,1
+NOT different:security,1
+shared:apart,1
+NOT different:secure,1
+NOT different:58,1
+shared:ann,1
+shared:anderson,1
+different:writer,1
+shared:allowing,1
+shared:able,1
+shared:78,1
+shared:76,1
+NOT different:years,1
+shared:50,1
+shared:1993apr19,1
+shared:1993apr16,1
+shared:07,1
+shared:06,1
+different:worried,1
+NOT different:story,1
+NOT different:stop,1
+different:wonder,1
+different:wisdom,1
+shared:al,1
+shared:95,1
+different:wings,1
+NOT different:yes,1
+different:william,1
 shared:49,1
-shared:42,1
-different:window,1
-different:willing,1
-different:weeks,1
-different:way,1
-different:wants,1
-different:unix,1
-different:taking,1
-different:subject,1
+shared:44,1
+shared:75,1
+different:widget,1
+shared:66,1
+shared:64,1
+shared:617,1
+shared:600,1
+shared:59,1
+shared:according,1
+shared:accident,1
+shared:accepting,1
+shared:addresses,1

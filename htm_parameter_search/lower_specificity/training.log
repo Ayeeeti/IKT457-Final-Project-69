@@ -1,0 +1,181 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.45
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+Training binary document matrix: (9051, 3000)
+Validation binary document matrix: (2263, 3000)
+Test binary document matrix: (7532, 3000)
+Training documents used in pairs: 8927
+Validation documents used in pairs: 1331
+Test documents used in pairs: 1745
+Training pair feature matrix: (20000, 6000)
+Training pair label shape: (20000,)
+Validation pair feature matrix: (1000, 6000)
+Validation pair label shape: (1000,)
+Test pair feature matrix: (1000, 6000)
+Test pair label shape: (1000,)
+Training pair balance [negative, positive]: [10000 10000]
+Validation pair balance [negative, positive]: [500 500]
+Test pair balance [negative, positive]: [500 500]
+Number of unique test pairs: 1000
+Total number of generated test pairs: 1000
+Final pair representation: [shared words | different words]
+Using relational features: [shared | different]
+Training: (20000, 6000) (20000,)
+Validation: (1000, 6000) (1000,)
+Testing: (1000, 6000) (1000,)
+
+s=20.0, clauses=20, T=128, alternatives=64, seed=42, append_negated=True
+Hierarchy: ((0, 6000), (3, 64), (1, 2))
+
+C:\Users\ayebe\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\PyHierarchicalTsetlinMachineCUDA\tm.py:155: UserWarning: The CUDA compiler succeeded, but said the following:
+kernel.cu
+
+  mod_update = SourceModule(parameters + kernels.code_header + kernels.code_update, no_extern_c=True)
+C:\Users\ayebe\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\PyHierarchicalTsetlinMachineCUDA\tm.py:194: UserWarning: The CUDA compiler succeeded, but said the following:
+kernel.cu
+
+  mod_clauses = SourceModule(parameters + kernels.code_clauses, no_extern_c=True)
+epoch 1: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 2: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 3: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 4: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 5: Validation_accuracy=0.4980, Validation_macro_f1=0.3342
+epoch 6: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 7: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 8: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 9: Validation_accuracy=0.5020, Validation_macro_f1=0.3378
+epoch 10: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 11: Validation_accuracy=0.5160, Validation_macro_f1=0.3695
+epoch 12: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 13: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 14: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 15: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 16: Validation_accuracy=0.4990, Validation_macro_f1=0.3347
+epoch 17: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 18: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 19: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 20: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 21: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 22: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 23: Validation_accuracy=0.5250, Validation_macro_f1=0.3866
+epoch 24: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 25: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 26: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 27: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 28: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 29: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 30: Validation_accuracy=0.4960, Validation_macro_f1=0.3316
+epoch 31: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 32: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 33: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 34: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 35: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 36: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 37: Validation_accuracy=0.5370, Validation_macro_f1=0.4148
+epoch 38: Validation_accuracy=0.5750, Validation_macro_f1=0.4936
+epoch 39: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 40: Validation_accuracy=0.5020, Validation_macro_f1=0.3378
+epoch 41: Validation_accuracy=0.5430, Validation_macro_f1=0.4250
+epoch 42: Validation_accuracy=0.5010, Validation_macro_f1=0.3373
+epoch 43: Validation_accuracy=0.5130, Validation_macro_f1=0.3616
+epoch 44: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 45: Validation_accuracy=0.5050, Validation_macro_f1=0.3443
+epoch 46: Validation_accuracy=0.5000, Validation_macro_f1=0.3369
+epoch 47: Validation_accuracy=0.5900, Validation_macro_f1=0.5119
+epoch 48: Validation_accuracy=0.5240, Validation_macro_f1=0.3876
+epoch 49: Validation_accuracy=0.5110, Validation_macro_f1=0.3590
+epoch 50: Validation_accuracy=0.5810, Validation_macro_f1=0.5017
+epoch 51: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 52: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 53: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 54: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 55: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 56: Validation_accuracy=0.6200, Validation_macro_f1=0.6003
+epoch 57: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 58: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 59: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 60: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 61: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 62: Validation_accuracy=0.5150, Validation_macro_f1=0.3674
+epoch 63: Validation_accuracy=0.4840, Validation_macro_f1=0.4226
+epoch 64: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 65: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 66: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 67: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 68: Validation_accuracy=0.5080, Validation_macro_f1=0.4437
+epoch 69: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 70: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 71: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 72: Validation_accuracy=0.5030, Validation_macro_f1=0.3400
+epoch 73: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 74: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 75: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 76: Validation_accuracy=0.4970, Validation_macro_f1=0.3320
+epoch 77: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 78: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 79: Validation_accuracy=0.4980, Validation_macro_f1=0.3342
+epoch 80: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 81: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 82: Validation_accuracy=0.5260, Validation_macro_f1=0.3916
+epoch 83: Validation_accuracy=0.5810, Validation_macro_f1=0.4968
+epoch 84: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 85: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 86: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 87: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 88: Validation_accuracy=0.6170, Validation_macro_f1=0.5618
+epoch 89: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 90: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 91: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 92: Validation_accuracy=0.5010, Validation_macro_f1=0.3356
+epoch 93: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 94: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 95: Validation_accuracy=0.5000, Validation_macro_f1=0.3503
+epoch 96: Validation_accuracy=0.5090, Validation_macro_f1=0.4526
+epoch 97: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 98: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+epoch 99: Validation_accuracy=0.6060, Validation_macro_f1=0.5427
+epoch 100: Validation_accuracy=0.5000, Validation_macro_f1=0.3333
+
+best_epoch=56
+best_validation_accuracy=0.6200
+best_validation_macro_f1=0.6003
+Checkpoint validation metrics verified.
+
+train_accuracy=0.6096
+train_macro_f1=0.5865
+
+test_accuracy=0.5830
+test_macro_f1=0.5568
+confusion_matrix:
+[[413  87]
+ [330 170]]
+Run summary saved to C:\Users\ayebe\IKT457-Final-Project-69\htm_parameter_search\results.csv
+
+Creating clause visualizations...
+
+CLASS 0 - Different Category
+shared:clipper: 21 inclusions
+shared:encryption: 20 inclusions
+shared:chip: 15 inclusions
+shared:team: 13 inclusions
+shared:gun: 13 inclusions
+shared:windows: 12 inclusions
+shared:key: 12 inclusions
+shared:sale: 11 inclusions
+shared:hockey: 10 inclusions
+shared:god: 9 inclusions
+
+CLASS 1 - Same Category
+shared:key: 26 inclusions
+shared:clipper: 21 inclusions
+shared:encryption: 18 inclusions
+shared:chip: 16 inclusions
+shared:sale: 14 inclusions
+shared:windows: 12 inclusions
+shared:hockey: 11 inclusions
+shared:dod: 10 inclusions
+shared:god: 10 inclusions
+shared:israel: 9 inclusions
+
+Clause visualizations saved to: C:\Users\ayebe\IKT457-Final-Project-69\htm_parameter_search\lower_specificity\clause_visualizations
