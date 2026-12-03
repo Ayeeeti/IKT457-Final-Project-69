@@ -111,9 +111,7 @@ def visualize_clauses(
         used_features = np.flatnonzero(total_usage > 0)
 
         if len(used_features) == 0:
-            print(
-                f"No included literals found for class {class_id}."
-            )
+            print(f"No included literals found for class {class_id}.")
             continue
 
         # Select the most frequently included relational features.
@@ -150,22 +148,12 @@ def visualize_clauses(
         # ---------------------------------------------------------
         # Save total feature usage as CSV
         # ---------------------------------------------------------
-        feature_csv_path = (
-            output_path
-            / f"class_{class_id}_feature_usage.csv"
-        )
+        feature_csv_path = (output_path/ f"class_{class_id}_feature_usage.csv")
 
-        with feature_csv_path.open(
-            "w",
-            newline="",
-            encoding="utf-8",
-        ) as csv_file:
+        with feature_csv_path.open("w", newline="", encoding="utf-8",) as csv_file:
             writer = csv.writer(csv_file)
 
-            writer.writerow([
-                "feature",
-                "total_inclusions",
-            ])
+            writer.writerow(["feature", "total_inclusions",])
 
             for feature_id in sorted_features:
                 writer.writerow([
@@ -423,23 +411,9 @@ def main():
         "[shared | different]"
     )
 
-    print(
-        "Training:",
-        X_train.shape,
-        y_train.shape,
-    )
-
-    print(
-        "Validation:",
-        X_val.shape,
-        y_val.shape,
-    )
-
-    print(
-        "Testing:",
-        X_test.shape,
-        y_test.shape,
-    )
+    print("Training:", X_train.shape, y_train.shape)
+    print("Validation:", X_val.shape, y_val.shape)
+    print("Testing:", X_test.shape, y_test.shape)
 
     # Hierarchy:
     # input features -> OR alternatives -> two learned concepts
@@ -466,8 +440,6 @@ def main():
         seed=args.seed,
     )
 
-    print()
-
     print(
         f"s={args.s}, "
         f"clauses={args.clauses}, "
@@ -480,8 +452,6 @@ def main():
         "Hierarchy:",
         hierarchy,
     )
-
-    print()
 
     best_f1 = -1
     best_accuracy = -1
@@ -572,43 +542,15 @@ def main():
 
     print()
 
-    print(
-        f"train_accuracy="
-        f"{accuracy_score(y_train, train_predictions):.4f}"
-    )
-
-    print(
-        f"train_macro_f1="
-        f"{f1_score(y_train, train_predictions, average='macro'):.4f}"
-    )
+    print(f"train_accuracy=" f"{accuracy_score(y_train, train_predictions):.4f}")
+    print(f"train_macro_f1=" f"{f1_score(y_train, train_predictions, average='macro'):.4f}")
 
     # Final evaluation on the held-out test set.
-    test_predictions = model.predict(
-        X_test
-    )
-
-    print()
-
-    print(
-        f"test_accuracy="
-        f"{accuracy_score(y_test, test_predictions):.4f}"
-    )
-
-    print(
-        f"test_macro_f1="
-        f"{f1_score(y_test, test_predictions, average='macro'):.4f}"
-    )
-
-    print(
-        "confusion_matrix:"
-    )
-
-    print(
-        confusion_matrix(
-            y_test,
-            test_predictions,
-            labels=[0, 1],
-        )
+    test_predictions = model.predict(X_test)
+    print(f"test_accuracy=" f"{accuracy_score(y_test, test_predictions):.4f}")
+    print(f"test_macro_f1=" f"{f1_score(y_test, test_predictions, average='macro'):.4f}")
+    print("confusion_matrix:")
+    print(confusion_matrix(y_test, test_predictions, labels=[0, 1],)
     )
 
     # Get the vocabulary that was fitted only on the training documents.
