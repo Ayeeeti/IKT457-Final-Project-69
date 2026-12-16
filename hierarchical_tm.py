@@ -1,6 +1,9 @@
 import argparse
 import csv
+import math
+from datetime import datetime, timezone
 from pathlib import Path
+from time import perf_counter
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -27,6 +30,9 @@ from pair_generation import (
 def relational_feature_name(feature_id, feature_names):
     vocabulary_size = len(feature_names)
 
+    if feature_id >= 2 * vocabulary_size:
+        return "NOT " + relational_feature_name(feature_id - 2 * vocabulary_size, feature_names)
+
     if feature_id < vocabulary_size:
         return f"shared:{feature_names[feature_id]}"
 
@@ -49,7 +55,8 @@ def visualize_clauses(
         1: "same_category",
     }
 
-    total_features = len(feature_names) * 2
+    input_features = len(feature_names) * 2
+    total_features = input_features * (2 if model.append_negated else 1)
 
     print()
     print("Creating clause visualizations...")
@@ -67,6 +74,7 @@ def visualize_clauses(
         feature_map = tm.map_ta_id_to_feature_id()
 
         number_of_clauses = literals.shape[0]
+        clause_weights = tm.save()["clause_weights"].reshape(-1)
 
         # Count how often every relational feature is included in each clause.
         feature_usage = np.zeros(
@@ -83,6 +91,12 @@ def visualize_clauses(
                 component_ids,
                 literal_ids,
             ]
+            # The backend maps both literal polarities to the same input feature.
+            # Give negated literals their own columns in the summaries and plots.
+            if tm.append_negated:
+                mapped_features = mapped_features + (
+                    literal_ids >= literals.shape[2] // 2
+                ) * input_features
 
             np.add.at(
                 feature_usage[clause_id],
@@ -97,9 +111,7 @@ def visualize_clauses(
         used_features = np.flatnonzero(total_usage > 0)
 
         if len(used_features) == 0:
-            print(
-                f"No included literals found for class {class_id}."
-            )
+            print(f"No included literals found for class {class_id}.")
             continue
 
         # Select the most frequently included relational features.
@@ -136,22 +148,12 @@ def visualize_clauses(
         # ---------------------------------------------------------
         # Save total feature usage as CSV
         # ---------------------------------------------------------
-        feature_csv_path = (
-            output_path
-            / f"class_{class_id}_feature_usage.csv"
-        )
+        feature_csv_path = (output_path/ f"class_{class_id}_feature_usage.csv")
 
-        with feature_csv_path.open(
-            "w",
-            newline="",
-            encoding="utf-8",
-        ) as csv_file:
+        with feature_csv_path.open("w", newline="", encoding="utf-8",) as csv_file:
             writer = csv.writer(csv_file)
 
-            writer.writerow([
-                "feature",
-                "total_inclusions",
-            ])
+            writer.writerow(["feature", "total_inclusions",])
 
             for feature_id in sorted_features:
                 writer.writerow([
@@ -214,7 +216,7 @@ def visualize_clauses(
 
                 writer.writerow([
                     clause_id,
-                    tm.get_clause_weight(clause_id),
+                    int(clause_weights[clause_id]),
                     int(clause_usage.sum()),
                     "; ".join(clause_top_features),
                 ])
@@ -378,10 +380,18 @@ def main():
         help="Random seed"
     )
 
+    parser.add_argument("--append-negated", action="store_true", help="Include negated relational features")
+    parser.add_argument("--results-csv", type=Path, default=Path("htm_results.csv"), help="Append one summary row per completed run")
     args = parser.parse_args()
 
     if args.epochs < 1:
         parser.error("Number of epochs must be positive.")
+    if min(args.clauses, args.threshold, args.alternatives) < 1:
+        parser.error("Clauses, threshold, and alternatives must be positive.")
+    if not math.isfinite(args.s) or args.s < 1:
+        parser.error("s must be finite and at least 1.")
+    if not 0 <= args.seed < 2**32 - 1:
+        parser.error("Seed must be between 0 and 4294967294.")
 
     np.random.seed(args.seed)
 
@@ -401,23 +411,9 @@ def main():
         "[shared | different]"
     )
 
-    print(
-        "Training:",
-        X_train.shape,
-        y_train.shape,
-    )
-
-    print(
-        "Validation:",
-        X_val.shape,
-        y_val.shape,
-    )
-
-    print(
-        "Testing:",
-        X_test.shape,
-        y_test.shape,
-    )
+    print("Training:", X_train.shape, y_train.shape)
+    print("Validation:", X_val.shape, y_val.shape)
+    print("Testing:", X_test.shape, y_test.shape)
 
     # Hierarchy:
     # input features -> OR alternatives -> two learned concepts
@@ -439,19 +435,17 @@ def main():
         s=args.s,
         number_of_state_bits=8,
         boost_true_positive_feedback=0,
-        append_negated=False,
+        append_negated=args.append_negated,
         hierarchy_structure=hierarchy,
         seed=args.seed,
     )
-
-    print()
 
     print(
         f"s={args.s}, "
         f"clauses={args.clauses}, "
         f"T={args.threshold}, "
         f"alternatives={args.alternatives}, "
-        f"seed={args.seed}"
+        f"seed={args.seed}, append_negated={args.append_negated}"
     )
 
     print(
@@ -459,21 +453,22 @@ def main():
         hierarchy,
     )
 
-    print()
-
     best_f1 = -1
     best_accuracy = -1
     best_epoch = 0
     best_state = None
+    training_seconds = 0.0
 
     for epoch in range(
         1,
         args.epochs + 1,
     ):
+        training_start = perf_counter()
         model.fit(
             X_train,
             y_train,
         )
+        training_seconds += perf_counter() - training_start
 
         val_predictions = model.predict(
             X_val
@@ -529,6 +524,17 @@ def main():
             best_state
         )
 
+    restored_predictions = model.predict(X_val)
+    restored_f1 = f1_score(y_val, restored_predictions, average="macro")
+    restored_accuracy = accuracy_score(y_val, restored_predictions)
+    if not (np.isclose(restored_f1, best_f1, rtol=0, atol=1e-12)
+            and np.isclose(restored_accuracy, best_accuracy, rtol=0, atol=1e-12)):
+        raise RuntimeError(
+            f"Checkpoint verification failed. Expected validation F1 {best_f1:.8f} "
+            f"and accuracy {best_accuracy:.8f}, got {restored_f1:.8f} and {restored_accuracy:.8f}."
+        )
+    print("Checkpoint validation metrics verified.")
+
     # Evaluate the selected model on the training set.
     train_predictions = model.predict(
         X_train
@@ -536,46 +542,57 @@ def main():
 
     print()
 
-    print(
-        f"train_accuracy="
-        f"{accuracy_score(y_train, train_predictions):.4f}"
-    )
-
-    print(
-        f"train_macro_f1="
-        f"{f1_score(y_train, train_predictions, average='macro'):.4f}"
-    )
+    print(f"train_accuracy=" f"{accuracy_score(y_train, train_predictions):.4f}")
+    print(f"train_macro_f1=" f"{f1_score(y_train, train_predictions, average='macro'):.4f}")
 
     # Final evaluation on the held-out test set.
-    test_predictions = model.predict(
-        X_test
-    )
-
-    print()
-
-    print(
-        f"test_accuracy="
-        f"{accuracy_score(y_test, test_predictions):.4f}"
-    )
-
-    print(
-        f"test_macro_f1="
-        f"{f1_score(y_test, test_predictions, average='macro'):.4f}"
-    )
-
-    print(
-        "confusion_matrix:"
-    )
-
-    print(
-        confusion_matrix(
-            y_test,
-            test_predictions,
-            labels=[0, 1],
-        )
+    test_predictions = model.predict(X_test)
+    print(f"test_accuracy=" f"{accuracy_score(y_test, test_predictions):.4f}")
+    print(f"test_macro_f1=" f"{f1_score(y_test, test_predictions, average='macro'):.4f}")
+    print("confusion_matrix:")
+    print(confusion_matrix(y_test, test_predictions, labels=[0, 1],)
     )
 
     # Get the vocabulary that was fitted only on the training documents.
+    # Leaf components describe capacity, rather than GPU memory consumption.
+    result = {
+        "completed_utc": datetime.now(timezone.utc).isoformat(),
+        "epochs": args.epochs,
+        "clauses_per_class": args.clauses,
+        "threshold": args.threshold,
+        "s": args.s,
+        "alternatives": args.alternatives,
+        "concepts": 2,
+        "state_bits": 8,
+        "seed": args.seed,
+        "append_negated": args.append_negated,
+        "features": X_train.shape[1],
+        "training_pairs": len(y_train),
+        "validation_pairs": len(y_val),
+        "test_pairs": len(y_test),
+        "leaf_components_per_class": args.clauses * args.alternatives * 2,
+        "best_epoch": best_epoch,
+        "validation_accuracy": best_accuracy,
+        "validation_macro_f1": best_f1,
+        "train_accuracy": accuracy_score(y_train, train_predictions),
+        "train_macro_f1": f1_score(y_train, train_predictions, average="macro"),
+        "test_accuracy": accuracy_score(y_test, test_predictions),
+        "test_macro_f1": f1_score(y_test, test_predictions, average="macro"),
+        "training_seconds": training_seconds,
+    }
+    args.results_csv.parent.mkdir(parents=True, exist_ok=True)
+    with args.results_csv.open("a+", newline="", encoding="utf-8") as results_file:
+        results_file.seek(0)
+        existing_header = next(csv.reader(results_file), None)
+        if existing_header is not None and existing_header != list(result):
+            raise ValueError("Results CSV has a different schema. Choose another --results-csv path.")
+        results_file.seek(0, 2)
+        writer = csv.DictWriter(results_file, fieldnames=list(result))
+        if existing_header is None:
+            writer.writeheader()
+        writer.writerow(result)
+    print(f"Run summary saved to {args.results_csv.resolve()}")
+
     feature_names = vectorizer.get_feature_names_out()
 
     # Visualize and save the learned clauses from the selected best model.
