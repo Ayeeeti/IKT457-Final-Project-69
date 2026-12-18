@@ -39,7 +39,7 @@ Install the Python dependencies directly in your chosen environment:
 python -m pip install numpy scipy scikit-learn matplotlib pycuda "PyHierarchicalTsetlinMachineCUDA>=0.3.3"
 ```
 
-> **Installation note:** At the time of writing, `requirements.txt` contains a self-reference (`-r requirements.txt`) and does not explicitly list Matplotlib. The direct installation command above avoids that recursive manifest. See the [CAIR CUDA implementation](https://github.com/cair/PyHierarchicalTsetlinMachineCUDA) for additional backend setup guidance. For the Windows batch launcher, substitute `py -3.14 -m pip` for `python -m pip`.
+> **Installation note:** The direct installation command above avoids that recursive manifest. See the [CAIR CUDA implementation](https://github.com/cair/PyHierarchicalTsetlinMachineCUDA) for additional backend setup guidance. For the Windows batch launcher, substitute `py -3.14 -m pip` for `python -m pip`.
 
 Check the dataset or run preprocessing independently (no GPU required):
 
