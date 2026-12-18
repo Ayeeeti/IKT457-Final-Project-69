@@ -1,0 +1,12 @@
+feature,total_inclusions
+NOT different:windows,5
+NOT different:sale,2
+NOT shared:windows,2
+shared:windows,2
+NOT different:people,1
+NOT different:government,1
+NOT different:little,1
+NOT different:god,1
+NOT shared:people,1
+different:people,1
+shared:god,1

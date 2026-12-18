@@ -1,0 +1,12 @@
+feature,total_inclusions
+NOT shared:people,3
+NOT shared:windows,2
+NOT different:team,1
+NOT different:car,1
+NOT shared:god,1
+different:windows,1
+different:way,1
+different:team,1
+different:people,1
+different:god,1
+different:bike,1
