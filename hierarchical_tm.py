@@ -330,7 +330,7 @@ def visualize_clauses(
     print(
         f"Clause visualizations saved to: "
         f"{output_path.resolve()}"
-    )
+    )   
 
 
 def main():

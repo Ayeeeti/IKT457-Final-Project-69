@@ -42,12 +42,21 @@ test_data = fetch_20newsgroups(
 X_train_texts = [normalize_text(text) for text in train_data.data]
 X_test_texts = [normalize_text(text) for text in test_data.data]
 
+# Preserve the official test partition. Keep one training source per
+# nonempty normalized text before stratification, even across categories.
+test_texts = set(X_test_texts)
+unique_sources = {}
+for index, text in enumerate(X_train_texts):
+    if text and text not in test_texts:
+        unique_sources.setdefault(text, index)
+
 # Split documents before creating pairs or fitting the vocabulary.
+source_indices = np.asarray(list(unique_sources.values()), dtype=int)
 train_document_indices, val_document_indices = train_test_split(
-    np.arange(len(X_train_texts)),
+    source_indices,
     test_size=0.2,
     random_state=42,
-    stratify=train_data.target,
+    stratify=train_data.target[source_indices],
 )
 
 # The document splits must not share source-document indices
@@ -55,6 +64,9 @@ assert len(set(train_document_indices).intersection(val_document_indices)) == 0
 
 X_fit_texts = [X_train_texts[i] for i in train_document_indices]
 X_val_texts = [X_train_texts[i] for i in val_document_indices]
+
+assert set(X_fit_texts).isdisjoint(X_val_texts)
+assert test_texts.isdisjoint(X_fit_texts + X_val_texts)
 
 # Fit the vocabulary only on training documents.
 X_train_docs = vectorizer.fit_transform(X_fit_texts)
@@ -345,43 +357,3 @@ print(
 print(
     "Final pair representation: [shared words | different words]"
 )
-
-
-'''
-Preprocessing:
-- Lowercasing text
-- Removing URLs, punctuation, and extra whitespace
-- Removing non-alphanumeric characters
-- Removing headers, footers, and quoted text
-- Converting text into binary features using CountVectorizer
-- Using a 1000-word vocabulary
-- Removing English stop words
-- Using min_df=5
-- Fitting the vocabulary only on the training split
-- Filtering documents with no vocabulary words
-- Generating balanced positive and negative document pairs
-'''
-
-'''
-Base feature representation:
-- Each document is represented by a binary vector of length 1000
-- A document pair is initially represented as:
-  [Document A | Document B]
-- This gives 2000 binary features
-
-The initial pair representation is then transformed into:
-[shared words | different words]
-
-where:
-- shared = Document A AND Document B
-- different = Document A XOR Document B
-
-The relational representation is exported as:
-- X_train_pairs
-- X_val_pairs
-- X_test_pairs
-
-This means both the Vanilla Tsetlin Machine and the
-Hierarchical Tsetlin Machine receive the same relational
-feature representation.
-'''
