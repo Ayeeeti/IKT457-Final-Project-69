@@ -42,10 +42,8 @@ The final input vector is `[shared words | different words]` and contains up to 
 | [pair_generation.py](pair_generation.py) | Shared preprocessing, document splitting, pair generation and relational feature construction. |
 | [vanilla_TM.py](vanilla_TM.py) | VTM training, evaluation, parameter sweeps, checkpointing and clause visualization. |
 | [hierarchical_tm.py](hierarchical_tm.py) | HTM training, evaluation, model selection, CSV logging and clause visualization. |
-| [run_vanilla_TM_cuda.bat](run_vanilla_TM_cuda.bat) | Windows launcher for initializing the Visual Studio C++ development environment and running VTM with Python 3.14. |
 | [requirements.txt](requirements.txt), [requirements-cuda.txt](requirements-cuda.txt) | Dependency manifests (see installation note below). |
 | [htm_parameter_search_results.csv](htm_parameter_search_results.csv) | Previously recorded HTM hyperparameter comparison. |
-| [htm_results.csv](htm_results.csv) | Additional recorded HTM runs. |
 | [clause_visualizations/](clause_visualizations/) | Saved HTM feature usage charts, heatmaps and CSV summaries. |
 | [clause_visualizations_VTM/](clause_visualizations_VTM/) | Saved VTM feature usage charts, heatmaps and CSV summaries. |
 
